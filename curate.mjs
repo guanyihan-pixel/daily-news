@@ -254,7 +254,10 @@ async function translateText(text) {
   for (const translate of [translateViaMyMemory, translateViaGoogle]) {
     for (let attempt = 0; attempt < 2; attempt += 1) {
       try {
-        return await translate(text)
+        const result = await translate(text)
+        // Some providers answer 200 with the source text when they give up.
+        if (!/[\u3400-\u9fff]/.test(result)) throw new Error('no chinese in result')
+        return result
       } catch (error) {
         lastError = error
         await sleep(500 * (attempt + 1))
@@ -271,10 +274,16 @@ async function translateText(text) {
  */
 async function translateItems(items, log) {
   const out = []
+  let translated = 0
+  let wanted = 0
   for (const item of items) {
     const next = { ...item }
     try {
-      if (needsTranslation(next.title)) next.title = clip(await translateText(next.title), 80)
+      if (needsTranslation(next.title)) {
+        wanted += 1
+        next.title = clip(await translateText(next.title), 80)
+        translated += 1
+      }
       if (needsTranslation(next.summary)) next.summary = clip(await translateText(next.summary), 120)
     } catch (error) {
       log(`curate: translate skipped (${error instanceof Error ? error.message : error})`)
@@ -282,6 +291,7 @@ async function translateItems(items, log) {
     await sleep(400)
     out.push(next)
   }
+  if (wanted > 0) log(`curate: translated ${translated}/${wanted} headlines`)
   return out
 }
 
