@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T05:18:53.387Z",
+  "generatedAt": "2026-12-03T13:50:17.028Z",
   "timeZone": "Asia/Shanghai",
   "llm": {
     "used": false,
@@ -9,7 +9,7 @@
     "error": "no api key"
   },
   "stats": {
-    "candidates": 525,
+    "candidates": 526,
     "feeds": 18,
     "feedTotal": 18,
     "domestic": 10,
@@ -19,166 +19,166 @@
   "sections": {
     "domestic": [
       {
-        "title": "成都人丨黄山：先理解人，再造机器人",
-        "category": "科技",
-        "summary": "山的人生像她的名字一样，始终在向上攀登。",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15404111.html",
-        "publishedAt": "2026-12-03T05:16:47.000Z"
-      },
-      {
-        "title": "中科智云发布X-Brain工业具身智能模型",
-        "category": "科技",
-        "summary": "36氪获悉，12月2日，在2026工信部专精特新大会上，中科智云正式发布基于X-Brain工业具身智能模型的面向干散货码头作业场景的整体解决方案，以自研工业世界模型为核心，联动AI智能卸船机、AI智能堆取料机（斗轮机）与AI智能清仓机器人…",
-        "source": "36氪",
-        "url": "https://36kr.com/newsflashes/4096039976567298?f=rss",
-        "publishedAt": "2026-12-03T05:07:19.000Z"
-      },
-      {
-        "title": "DIOR短片的AI争议背后，品牌们是否需要一位“AI审美总监”？",
-        "category": "科技",
-        "summary": "人们抗拒的从来不上AI技术本身，而是AI之下的“敷衍”与“不真”。",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15404080.html",
-        "publishedAt": "2026-12-03T05:04:22.000Z"
-      },
-      {
-        "title": "“iOS输入法 文字恐怖谷”热搜第一，苹果客服回应",
-        "category": "军事安全",
-        "summary": "",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15404087.html",
-        "publishedAt": "2026-12-03T04:59:50.000Z"
-      },
-      {
-        "title": "AI互动影游，剃头挑子一头热？",
-        "category": "科技",
-        "summary": "互动影游爆款，并不爆在互动。",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15404005.html",
-        "publishedAt": "2026-12-03T04:57:25.000Z"
-      },
-      {
-        "title": "蔚来李斌：高端轿车市场存在品牌与产品供给缺口",
+        "title": "专家学者聚首广州 关注RCEP规则推广与澜湄中小企业发展",
         "category": "经济金融",
-        "summary": "36氪获悉，12月2日，蔚来创始人、董事长、CEO李斌在三季度财报发布后的媒体沟通会上表示，高端轿车市场存在品牌与产品供给缺口，叠加消费趋势转变，为全新ET5T带来了市场机会。李斌表示，轿车凭借低重心具备操控优势，长期兼顾商务和家庭用车。…",
-        "source": "36氪",
-        "url": "https://36kr.com/newsflashes/4096002580988675?f=rss",
-        "publishedAt": "2026-12-03T04:40:08.000Z"
+        "summary": "中新网广州12月3日电 (记者 王坚)第四届中国—东盟经济关系研讨会2日在广州举行。会议由广州粤港澳大湾区研究院(GIG)主办，围绕“推广RCEP规则，促进澜湄区域中小企业发展”展开，邀请专家学者等从政策、研究、投资与企业四个层面研讨如何…",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742319.shtml",
+        "publishedAt": "2026-12-03T13:45:39.000Z"
       },
       {
-        "title": "马斯克：SpaceX 发射了上万颗卫星还没有看到外星人踪迹，他们不来地球可能是嫌人类太原始",
+        "title": "浙江成立首个特种机器人安全与创新联合体",
+        "category": "经济金融",
+        "summary": "中新网杭州12月3日电(奚金燕)12月3日，浙江省特种设备安全发展与创新服务大会暨特种机器人安全与创新联合体成立大会在杭州召开。来自国家市场监管总局特设局、中国特检院、省级有关部门，以及高校、企业代表齐聚一堂，共商安全发展与创新服务大计。",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742316.shtml",
+        "publishedAt": "2026-12-03T13:42:27.000Z"
+      },
+      {
+        "title": "2026粤港澳院士峰会·全国重点实验室技术成果大湾区对接大会在穗举行",
+        "category": "政治外交",
+        "summary": "中新社广州12月3日电 (记者 王坚)2026粤港澳院士峰会·全国重点实验室技术成果大湾区对接大会3日在广州举行。",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742312.shtml",
+        "publishedAt": "2026-12-03T13:40:21.000Z"
+      },
+      {
+        "title": "国星宇航：联合中国电信完成首次智传网调用太空算力，将词元流上传至卫星",
         "category": "科技",
-        "summary": "IT之家 12 月 3 日消息，SpaceX 公司 CEO 埃隆 · 马斯克表示， 他和他的团队并未发现任何关于外星生命存在的证据 。 IT之家注意到，Tablet Magazine 于 12 月 1 日放出了一段采访视频，在谈到外星人相…",
+        "summary": "IT之家 12 月 3 日消息，12 月 3 日，国星宇航宣布，其联合中国电信人工智能研究院（TeleAI）在“星算”计划算力卫星上完成智传网（AI Flow）首次调用太空算力。 据官方公布信息，此次试验实现了太空算力对“词元流”的在轨解…",
         "source": "IT之家",
-        "url": "https://www.ithome.com/1/036/231.htm",
-        "publishedAt": "2026-12-03T04:34:19.000Z"
+        "url": "https://www.ithome.com/1/036/617.htm",
+        "publishedAt": "2026-12-03T13:36:05.000Z"
       },
       {
-        "title": "英飞凌与欧菲光iToF 3D视觉方案落地启元人形机器人",
+        "title": "DeepSeek发布AI系统性风险管理政策",
         "category": "科技",
-        "summary": "近日，英飞凌与欧菲光在3D视觉领域取得新的业务进展。基于英飞凌REAL3™ iToF技术打造的3D视觉感知方案，已成功应用于人形机器人，并正式搭载于全新发布的启元人形机器人，助力其实现更加精准、可靠的空间感知。",
+        "summary": "12月3日，DeepSeek官网对外披露《DeepSeek AI系统性风险管理政策摘要》，发布日期为2026年12月。 DeepSeek表示，随着人工智能技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用人工智能模型可能…",
         "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15404043.html",
-        "publishedAt": "2026-12-03T04:25:09.000Z"
+        "url": "https://www.jiemian.com/article/15406714.html",
+        "publishedAt": "2026-12-03T13:35:56.000Z"
       },
       {
-        "title": "世界经济论坛：未来五年AI将重塑数百万个工作岗位",
-        "category": "经济金融",
-        "summary": "世界经济论坛周四发布的报告称，总体而言，雇主预计到2032年全球将新增2.17亿个就业岗位，同时有1.28亿个岗位消失，净增加8900万个岗位。其中，人工智能预计将创造约1900万个新增岗位，同时导致1800万个岗位消失，成为推动就业市场…",
-        "source": "36氪",
-        "url": "https://36kr.com/newsflashes/4095988904231425?f=rss",
-        "publishedAt": "2026-12-03T04:23:16.000Z"
-      },
-      {
-        "title": "百度在广东成立智能云科技公司，注册资本500万",
+        "title": "谢娜AI写真风波：赔偿责任归摄影师，谢娜是否“全身而退”要看这一点",
         "category": "科技",
+        "summary": "中新网北京12月3日电(记者 郎朗)近日，谢娜晒出的一组街拍照被指存在AI盗图争议，引起公众关注。",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742301.shtml",
+        "publishedAt": "2026-12-03T13:34:43.000Z"
+      },
+      {
+        "title": "具身智能 营创未来：浦东以全链条营商生态加速人形机器人落地",
+        "category": "经济金融",
+        "summary": "浦东张江是上海布局具身智能的核心承载区，这里已集聚 200 余家具身智能相关产业链企业，逐步形成从核心零部件、控制系统、整机研发到场景应用的产业链条。",
+        "source": "界面新闻",
+        "url": "https://www.jiemian.com/article/15406679.html",
+        "publishedAt": "2026-12-03T13:28:25.000Z"
+      },
+      {
+        "title": "“从算力到片场：AI影视长片制作主题沙龙”在京举行",
+        "category": "经济金融",
+        "summary": "中新网北京12月3日电 12月1日至3日，由中国互联网协会、世界数据组织共同主办的2026(第二届)“人工智能+”产业生态大会在北京中关村展示中心举办。大会以“务实推动智能经济发展”为宗旨，以“打造智能经济新形态、培育规模应用新范式”为主…",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742291.shtml",
+        "publishedAt": "2026-12-03T13:27:24.000Z"
+      },
+      {
+        "title": "丰田目标到 2031 财年末削减 8 万亿日元现金储备：提升股东回报与研发支出",
+        "category": "经济金融",
+        "summary": "IT之家 12 月 3 日消息，《日经亚洲》当地时间今日报道称，丰田汽车目标到 2031 财年末（2031 年 3 月）将其用于应对紧急情况的 现金储备规模从上一财年末的 15 万亿日元削减至 7 万亿日元 。 报道指出，这里提到的“现金…",
+        "source": "IT之家",
+        "url": "https://www.ithome.com/1/036/615.htm",
+        "publishedAt": "2026-12-03T13:24:43.000Z"
+      },
+      {
+        "title": "拟15.2亿元受让苏州鼎芯20%股权，剑桥科技收到上交所问询函",
+        "category": "经济金融",
         "summary": "",
         "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15404038.html",
-        "publishedAt": "2026-12-03T04:23:10.000Z"
+        "url": "https://www.jiemian.com/article/15406661.html",
+        "publishedAt": "2026-12-03T13:12:06.000Z"
       }
     ],
     "world": [
       {
-        "title": "俄罗斯发射“联盟-2.1b”运载火箭，搭载多个军用航天器",
+        "title": "Thailand ready to become Russian agricultural products reexport hub",
         "category": "科技",
-        "summary": "当地时间12月3日，俄罗斯国防部通报称，俄空天军当天从阿尔汉格尔斯克州的普列谢茨克航天发射场发射一枚“联盟-2.1b”运载火箭。火箭搭载了多个为俄国防部服务的航天器。（央视新闻）",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15404155.html",
-        "publishedAt": "2026-12-03T05:14:14.000Z"
-      },
-      {
-        "title": "尼泊尔认定3915名泥石流灾害失踪人员遇难",
-        "category": "灾害与社会",
-        "summary": "中新社加德满都12月3日电 (记者 崔楠)尼泊尔国家减少灾害风险管理局当地时间12月2日晚宣布，尼泊尔政府依法认定今年8月26日泥石流灾害中失踪的3915人遇难。其中，3292人为尼泊尔公民，623人为外国人。",
-        "source": "中国新闻网",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741903.shtml",
-        "publishedAt": "2026-12-03T05:08:29.000Z"
-      },
-      {
-        "title": "英国宣布制裁参与俄“黎明”卫星系统研发的企业",
-        "category": "经济金融",
-        "summary": "中新网12月3日电 英国外交部2日发布声明称，将对涉及俄罗斯卫星系统研发及海外军工采购网络的16家实体和一名个人实施制裁，其中包括5家参与研发俄罗斯“黎明”卫星系统的企业。",
-        "source": "中国新闻网",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741906.shtml",
-        "publishedAt": "2026-12-03T05:03:59.000Z"
-      },
-      {
-        "title": "Gov't aims to expand local EV production to 2 million units a year by 2030: PM",
-        "category": "科技",
-        "summary": "SEOUL, Dec. 3 (Yonhap) -- The government aims to expand local electric vehicle (...",
-        "source": "韩联社",
-        "url": "https://en.yna.co.kr/view/AEN20261203006300315",
-        "publishedAt": "2026-12-03T05:01:42.000Z"
-      },
-      {
-        "title": "(LEAD) Hyundai completes EV-only plant in S. Korea",
-        "category": "科技",
-        "summary": "SEOUL, Dec. 3 (Yonhap) -- Hyundai Motor Co. said Thursday it has completed a 2.6...",
-        "source": "韩联社",
-        "url": "https://en.yna.co.kr/view/AEN20261203003651320",
-        "publishedAt": "2026-12-03T04:23:54.000Z"
-      },
-      {
-        "title": "世界银行下调菲律宾2026年经济增长预期至2.5%",
-        "category": "经济金融",
-        "summary": "中新网马尼拉12月3日电 世界银行2日发布最新《菲律宾经济更新报告》，将菲律宾2026年经济增长预期从此前的3.7%下调至2.5%，为新冠疫情以来的最低水平。该行指出，能源和航运成本上涨、公共投资项目延迟、国内需求疲软，以及厄尔尼诺现象和…",
-        "source": "中国新闻网",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741877.shtml",
-        "publishedAt": "2026-12-03T04:22:17.000Z"
-      },
-      {
-        "title": "日本熊本县熊本地区发生4.5级地震",
-        "category": "灾害与社会",
-        "summary": "",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15404019.html",
-        "publishedAt": "2026-12-03T04:12:53.000Z"
-      },
-      {
-        "title": "亚马逊、苹果、微软等联署：敦促加速后量子密码升级",
-        "category": "科技",
-        "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文就向后量子密码学（PQC）过渡发表联合声明：强烈支持美国政府发布的指导意见，该意见敦促各组织转向采用美国国家标准与技术研究院（NIST）后量子密码学（…",
-        "source": "36氪",
-        "url": "https://36kr.com/newsflashes/4095950854849027?f=rss",
-        "publishedAt": "2026-12-03T03:52:29.000Z"
-      },
-      {
-        "title": "Ukraine’s economy in trouble, unclear whether Europe will be able to finance it…",
-        "category": "科技",
-        "summary": "The winter is going to be a disaster in cities like Kiev, American political scientist and University of Chicago profes…",
+        "summary": "According to head of the Agroexport federal center Ilya Ilyushin, it can help process, reexport or export ready-made pr…",
         "source": "塔斯社",
-        "url": "https://tass.com/economy/2228639",
-        "publishedAt": "2026-12-03T03:50:00.000Z"
+        "url": "https://tass.com/economy/2229031",
+        "publishedAt": "2026-12-03T13:09:23.000Z"
       },
       {
-        "title": "护士扎针手抖不用愁：韩国研发 AI 辅助采血机器人技术，静脉识别准确率超九成",
-        "category": "科技",
-        "summary": "IT之家 12 月 3 日消息，据韩国《东亚日报》2 日报道，韩国研究团队开发出一项 AI 辅助采血机器人核心技术。AI 负责识别手臂静脉， 确定最佳采血位置和针头插入方向 ，再由机器人精准操控针头。这项技术有望实现 采血自动化 ，减轻医…",
+        "title": "印尼总统称发现价值逾2000亿美元稀土资源",
+        "category": "政治外交",
+        "summary": "印度尼西亚总统普拉博沃12月3日说，印尼近期发现价值超过2000亿美元的稀土资源。印尼希望借助新亚洲论坛吸引国际资本，推动关键矿产开发和产业链升级。（新华财经）",
+        "source": "界面新闻",
+        "url": "https://www.jiemian.com/article/15406643.html",
+        "publishedAt": "2026-12-03T13:03:56.000Z"
+      },
+      {
+        "title": "Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作",
+        "category": "经济金融",
+        "summary": "IT之家 12 月 3 日消息，美国人工智能企业 Anthropic 今日表示，计划于 2027 年初在印度设立一家前沿 AI 应用实验室， 进一步扩大与印度政府部门 、 研究机构及非营利组织的合作 。 Anthropic 表示，该实验室…",
         "source": "IT之家",
-        "url": "https://www.ithome.com/1/036/204.htm",
-        "publishedAt": "2026-12-03T03:33:09.000Z"
+        "url": "https://www.ithome.com/1/036/602.htm",
+        "publishedAt": "2026-12-03T12:50:54.000Z"
+      },
+      {
+        "title": "美国11月企业公布裁员计划增多，但裁员规模仍低于去年同期",
+        "category": "经济金融",
+        "summary": "职业转型咨询机构挑战者・格雷・克里斯马斯（Challenger，Gray&Christmas）的数据显示，美国雇主上月公布裁员超75000人，同比去年增长6%；公布裁员人数同样环比走高。不过今年1‑11月累计公布裁员达692510人，远低…",
+        "source": "36氪",
+        "url": "https://36kr.com/newsflashes/4096478979310849?f=rss",
+        "publishedAt": "2026-12-03T12:45:47.000Z"
+      },
+      {
+        "title": "Rapidus推迟部分尖端芯片量产时间表",
+        "category": "科技",
+        "summary": "日本芯片制造商Rapidus公司周四表示，由于AI进步导致潜在客户寻求技术要求更高的规格，该公司已将一些尖端芯片的计划量产开始时间推迟到2028财年或更晚。（财联社）",
+        "source": "36氪",
+        "url": "https://36kr.com/newsflashes/4096454003229961?f=rss",
+        "publishedAt": "2026-12-03T12:15:24.000Z"
+      },
+      {
+        "title": "美元对冲成本升至八个月新高，市场警惕重磅数据及美联储决议引发剧烈波动",
+        "category": "经济金融",
+        "summary": "12月3日，在美国一系列重要经济数据公布及美联储下周作出利率决议之前，外汇交易员纷纷加大对美元汇率波动的对冲力度，推动相关期权对冲成本升至八个月以来最高水平。尽管强劲的美国经济数据持续支撑美元上涨，但市场对美元涨势能否延续已表现出一定的谨…",
+        "source": "36氪",
+        "url": "https://36kr.com/newsflashes/4096447575672072?f=rss",
+        "publishedAt": "2026-12-03T12:08:53.000Z"
+      },
+      {
+        "title": "US places detained Russian journalist in immigration detention center near Wash…",
+        "category": "科技",
+        "summary": "No additional information has been provided, including the reasons for his detention",
+        "source": "塔斯社",
+        "url": "https://tass.com/world/2228963",
+        "publishedAt": "2026-12-03T11:47:34.000Z"
+      },
+      {
+        "title": "Asterix goes to Africa, Romeo Beckham hits the court and Michael Caine remember…",
+        "category": "科技",
+        "summary": "On this week's arts24 French film show, we pay tribute to British screen legend Michael Caine, who has died at 93, and …",
+        "source": "France 24",
+        "url": "https://www.france24.com/en/tv-shows/arts24/20261203-asterix-goes-to-africa-romeo-beckham-hits-the-court-and-michael-caine-remembered",
+        "publishedAt": "2026-12-03T11:46:07.000Z"
+      },
+      {
+        "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+        "category": "科技",
+        "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks…",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+        "publishedAt": "2026-12-03T11:44:42.000Z"
+      },
+      {
+        "title": "Suspension of imports of certain Georgian beverages to Russia is temporary — di…",
+        "category": "科技",
+        "summary": "Maria Zakharova added that Russia has informed Georgia in detail of the steps necessary to lift restrictions",
+        "source": "塔斯社",
+        "url": "https://tass.com/politics/2228953",
+        "publishedAt": "2026-12-03T11:40:08.000Z"
       }
     ]
   }
