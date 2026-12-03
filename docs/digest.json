@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T13:50:17.028Z",
+  "generatedAt": "2026-12-03T14:01:17.430Z",
   "timeZone": "Asia/Shanghai",
   "llm": {
     "used": false,
@@ -9,15 +9,57 @@
     "error": "no api key"
   },
   "stats": {
-    "candidates": 526,
-    "feeds": 18,
+    "candidates": 489,
+    "feeds": 17,
     "feedTotal": 18,
     "domestic": 10,
     "world": 10
   },
-  "feedErrors": [],
+  "feedErrors": [
+    "界面新闻: fetch failed"
+  ],
   "sections": {
     "domestic": [
+      {
+        "title": "从“2026年十大流行语”看中国经济新动能",
+        "category": "经济金融",
+        "summary": "语言是时代的传感器。12月1日，《咬文嚼字》编辑部发布“2026年十大流行语”，其中词元、中国购物开箱(China Haul)、一人公司等流行语反映出中国经济发展的新变化、新特点、新动能。",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742325.shtml",
+        "publishedAt": "2026-12-03T13:53:18.000Z"
+      },
+      {
+        "title": "泰国启动“100泰铢游泰国”项目提振旅游市场",
+        "category": "经济金融",
+        "summary": "中新社曼谷12月3日电(王茜 李映民)泰国国家旅游局3日启动“100泰铢游泰国”促销项目，鼓励民众在工作日出游，带动国内旅游消费。活动联合全国170多家旅游相关企业，涉及酒店、度假村、餐饮、旅游景点及活动、健康与美容服务等领域。",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742295.shtml",
+        "publishedAt": "2026-12-03T13:48:41.000Z"
+      },
+      {
+        "title": "俄军空袭乌克兰首都基辅致5死29伤",
+        "category": "军事安全",
+        "summary": "中新社北京12月3日电 基辅消息：当地时间12月3日，俄军对乌克兰首都基辅市发动新一轮空袭，导致该市奥博隆区一处购物中心起火，截至目前已经造成5人死亡、29人受伤。",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742274.shtml",
+        "publishedAt": "2026-12-03T13:48:11.000Z"
+      },
+      {
+        "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+        "category": "科技",
+        "summary": "IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《 DeepSeek AI 系统性风险管理政策摘要 》文件。 文件提到，随着人工智能技术与创新的快速发展，模型能力大幅跃升。越来越…",
+        "source": "IT之家",
+        "url": "https://www.ithome.com/1/036/622.htm",
+        "publishedAt": "2026-12-03T13:47:50.000Z"
+      },
+      {
+        "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布",
+        "category": "科技",
+        "summary": "IT之家 12 月 3 日消息，据微信公众号“XR Vision”今日爆料，小米 AI 眼镜二代将于 12 月 10 日发布，定名为小米 AI 眼镜 Pro，外观与一代产品差别不大。 据介绍，该产品支持 4 阵列麦克风 + 骨传导麦克风，…",
+        "source": "IT之家",
+        "url": "https://www.ithome.com/1/036/621.htm",
+        "publishedAt": "2026-12-03T13:45:40.000Z"
+      },
       {
         "title": "专家学者聚首广州 关注RCEP规则推广与澜湄中小企业发展",
         "category": "经济金融",
@@ -51,55 +93,23 @@
         "publishedAt": "2026-12-03T13:36:05.000Z"
       },
       {
-        "title": "DeepSeek发布AI系统性风险管理政策",
-        "category": "科技",
-        "summary": "12月3日，DeepSeek官网对外披露《DeepSeek AI系统性风险管理政策摘要》，发布日期为2026年12月。 DeepSeek表示，随着人工智能技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用人工智能模型可能…",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15406714.html",
-        "publishedAt": "2026-12-03T13:35:56.000Z"
-      },
-      {
         "title": "谢娜AI写真风波：赔偿责任归摄影师，谢娜是否“全身而退”要看这一点",
         "category": "科技",
         "summary": "中新网北京12月3日电(记者 郎朗)近日，谢娜晒出的一组街拍照被指存在AI盗图争议，引起公众关注。",
         "source": "中国新闻网",
         "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742301.shtml",
         "publishedAt": "2026-12-03T13:34:43.000Z"
-      },
-      {
-        "title": "具身智能 营创未来：浦东以全链条营商生态加速人形机器人落地",
-        "category": "经济金融",
-        "summary": "浦东张江是上海布局具身智能的核心承载区，这里已集聚 200 余家具身智能相关产业链企业，逐步形成从核心零部件、控制系统、整机研发到场景应用的产业链条。",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15406679.html",
-        "publishedAt": "2026-12-03T13:28:25.000Z"
-      },
-      {
-        "title": "“从算力到片场：AI影视长片制作主题沙龙”在京举行",
-        "category": "经济金融",
-        "summary": "中新网北京12月3日电 12月1日至3日，由中国互联网协会、世界数据组织共同主办的2026(第二届)“人工智能+”产业生态大会在北京中关村展示中心举办。大会以“务实推动智能经济发展”为宗旨，以“打造智能经济新形态、培育规模应用新范式”为主…",
-        "source": "中国新闻网",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742291.shtml",
-        "publishedAt": "2026-12-03T13:27:24.000Z"
-      },
-      {
-        "title": "丰田目标到 2031 财年末削减 8 万亿日元现金储备：提升股东回报与研发支出",
-        "category": "经济金融",
-        "summary": "IT之家 12 月 3 日消息，《日经亚洲》当地时间今日报道称，丰田汽车目标到 2031 财年末（2031 年 3 月）将其用于应对紧急情况的 现金储备规模从上一财年末的 15 万亿日元削减至 7 万亿日元 。 报道指出，这里提到的“现金…",
-        "source": "IT之家",
-        "url": "https://www.ithome.com/1/036/615.htm",
-        "publishedAt": "2026-12-03T13:24:43.000Z"
-      },
-      {
-        "title": "拟15.2亿元受让苏州鼎芯20%股权，剑桥科技收到上交所问询函",
-        "category": "经济金融",
-        "summary": "",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15406661.html",
-        "publishedAt": "2026-12-03T13:12:06.000Z"
       }
     ],
     "world": [
+      {
+        "title": "Amid conflict in Ukraine the West is preparing provocations in Kaliningrad, exp…",
+        "category": "科技",
+        "summary": "The West is using the Ukrainian conflict as a smokescreen to prepare a provocation under the Ukrainian flag, Andrey Mar…",
+        "source": "塔斯社",
+        "url": "https://tass.com/world/2229085",
+        "publishedAt": "2026-12-03T13:49:28.000Z"
+      },
       {
         "title": "Thailand ready to become Russian agricultural products reexport hub",
         "category": "科技",
@@ -107,14 +117,6 @@
         "source": "塔斯社",
         "url": "https://tass.com/economy/2229031",
         "publishedAt": "2026-12-03T13:09:23.000Z"
-      },
-      {
-        "title": "印尼总统称发现价值逾2000亿美元稀土资源",
-        "category": "政治外交",
-        "summary": "印度尼西亚总统普拉博沃12月3日说，印尼近期发现价值超过2000亿美元的稀土资源。印尼希望借助新亚洲论坛吸引国际资本，推动关键矿产开发和产业链升级。（新华财经）",
-        "source": "界面新闻",
-        "url": "https://www.jiemian.com/article/15406643.html",
-        "publishedAt": "2026-12-03T13:03:56.000Z"
       },
       {
         "title": "Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作",
