@@ -211,11 +211,22 @@ function needsTranslation(text) {
 }
 
 /**
- * Translate one string to Chinese through the public Google endpoint. No key is
- * involved, so it is used only when the model path is unavailable.
+ * Keyless translators, tried in order. Both are public endpoints, so failures
+ * are expected and simply fall through to the next provider.
  * @param {string} text @returns {Promise<string>}
  */
-async function translateText(text) {
+async function translateViaMyMemory(text) {
+  const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=en|zh-CN`
+  const response = await fetch(url, { signal: AbortSignal.timeout(9000) })
+  if (!response.ok) throw new Error(`mymemory ${response.status}`)
+  const data = await response.json()
+  const out = String(data?.responseData?.translatedText ?? '').trim()
+  if (out === '' || /MYMEMORY WARNING|QUERY LENGTH LIMIT|INVALID/i.test(out)) throw new Error('mymemory empty')
+  return out
+}
+
+/** @param {string} text @returns {Promise<string>} */
+async function translateViaGoogle(text) {
   const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=${encodeURIComponent(text)}`
   const response = await fetch(url, { signal: AbortSignal.timeout(9000) })
   if (!response.ok) throw new Error(`translate ${response.status}`)
@@ -224,6 +235,28 @@ async function translateText(text) {
   const joined = parts.map(part => (Array.isArray(part) ? part[0] : '')).join('').trim()
   if (joined === '') throw new Error('translate empty')
   return joined
+}
+
+/** @param {number} ms @returns {Promise<void>} */
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
+
+/**
+ * Translate one string to Chinese, retrying across providers.
+ * @param {string} text @returns {Promise<string>}
+ */
+async function translateText(text) {
+  let lastError = new Error('translate failed')
+  for (const translate of [translateViaMyMemory, translateViaGoogle]) {
+    for (let attempt = 0; attempt < 2; attempt += 1) {
+      try {
+        return await translate(text)
+      } catch (error) {
+        lastError = error
+        await sleep(500 * (attempt + 1))
+      }
+    }
+  }
+  throw lastError
 }
 
 /**
@@ -241,6 +274,7 @@ async function translateItems(items, log) {
     } catch (error) {
       log(`curate: translate skipped (${error instanceof Error ? error.message : error})`)
     }
+    await sleep(400)
     out.push(next)
   }
   return out
