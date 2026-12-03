@@ -137,9 +137,9 @@ function numbered(items, max) {
 }
 
 /**
- * Call the DeepSeek chat API once and return its parsed JSON.
+ * Call the DeepSeek chat API once and return its parsed JSON plus token usage.
  * @param {{key: string, model: string, prompt: string}} options
- * @returns {Promise<Record<string, unknown>>}
+ * @returns {Promise<{data: Record<string, unknown>, usage: {prompt: number, completion: number, cached: number}}>}
  */
 async function callModel({ key, model, prompt }) {
   const response = await fetch('https://api.deepseek.com/chat/completions', {
@@ -170,7 +170,12 @@ async function callModel({ key, model, prompt }) {
   const start = content.indexOf('{')
   const end = content.lastIndexOf('}')
   if (start < 0 || end <= start) throw new Error('模型返回里没有 JSON')
-  return JSON.parse(content.slice(start, end + 1))
+  const usage = {
+    prompt: Number(body?.usage?.prompt_tokens ?? 0),
+    completion: Number(body?.usage?.completion_tokens ?? 0),
+    cached: Number(body?.usage?.prompt_cache_hit_tokens ?? 0),
+  }
+  return { data: JSON.parse(content.slice(start, end + 1)), usage }
 }
 
 /**
@@ -331,11 +336,16 @@ export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 1
   ].join('\n')
 
   try {
-    const raw = await callModel({ key: apiKey, model, prompt })
+    const { data: raw, usage } = await callModel({ key: apiKey, model, prompt })
     const domestic = resolve(raw['国内'] ?? raw.domestic, cnCandidates, limit)
     const world = resolve(raw['国外'] ?? raw.world, worldCandidates, limit)
     if (domestic.length === 0 && world.length === 0) throw new Error('模型没有选出任何条目')
-    log(`curate: model returned ${domestic.length} domestic + ${world.length} world`)
+    const cost = (usage.prompt / 1_000_000) * 3 + (usage.completion / 1_000_000) * 6
+    log(
+      `curate: model returned ${domestic.length} domestic + ${world.length} world; ` +
+        `tokens in ${usage.prompt} (cached ${usage.cached}) out ${usage.completion}; ` +
+        `cost ¥${cost.toFixed(4)}`,
+    )
     return { sections: { domestic, world }, llm: { used: true, model } }
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error)
