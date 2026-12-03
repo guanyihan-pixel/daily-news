@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T14:01:17.430Z",
+  "generatedAt": "2026-12-03T14:04:42.582Z",
   "timeZone": "Asia/Shanghai",
   "llm": {
     "used": false,
@@ -9,7 +9,7 @@
     "error": "no api key"
   },
   "stats": {
-    "candidates": 489,
+    "candidates": 484,
     "feeds": 17,
     "feedTotal": 18,
     "domestic": 10,
@@ -20,6 +20,14 @@
   ],
   "sections": {
     "domestic": [
+      {
+        "title": "东南亚特色农产品借海南冬交会探路中国市场",
+        "category": "经济金融",
+        "summary": "中新社海口12月3日电 (记者 张茜翼)咖啡豆的焦香、榴莲的甜香、香料的辛香，在同一座展馆里交织。2026年第29届中国(海南)国际热带农产品冬季交易会(简称“冬交会”)3日在海口开幕，东南亚客商把“家乡风味”带到中国市场。",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742303.shtml",
+        "publishedAt": "2026-12-03T13:55:42.000Z"
+      },
       {
         "title": "从“2026年十大流行语”看中国经济新动能",
         "category": "经济金融",
@@ -91,29 +99,21 @@
         "source": "IT之家",
         "url": "https://www.ithome.com/1/036/617.htm",
         "publishedAt": "2026-12-03T13:36:05.000Z"
-      },
-      {
-        "title": "谢娜AI写真风波：赔偿责任归摄影师，谢娜是否“全身而退”要看这一点",
-        "category": "科技",
-        "summary": "中新网北京12月3日电(记者 郎朗)近日，谢娜晒出的一组街拍照被指存在AI盗图争议，引起公众关注。",
-        "source": "中国新闻网",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742301.shtml",
-        "publishedAt": "2026-12-03T13:34:43.000Z"
       }
     ],
     "world": [
       {
-        "title": "Amid conflict in Ukraine the West is preparing provocations in Kaliningrad, exp…",
+        "title": "在乌克兰冲突之际，西方正在加里宁格勒策划挑衅行动，例如……",
         "category": "科技",
-        "summary": "The West is using the Ukrainian conflict as a smokescreen to prepare a provocation under the Ukrainian flag, Andrey Mar…",
+        "summary": "安德烈·马尔表示，西方正在利用乌克兰冲突作为烟幕，准备在乌克兰旗号下进行挑衅……",
         "source": "塔斯社",
         "url": "https://tass.com/world/2229085",
         "publishedAt": "2026-12-03T13:49:28.000Z"
       },
       {
-        "title": "Thailand ready to become Russian agricultural products reexport hub",
+        "title": "泰国准备成为俄罗斯农产品再出口枢纽",
         "category": "科技",
-        "summary": "According to head of the Agroexport federal center Ilya Ilyushin, it can help process, reexport or export ready-made pr…",
+        "summary": "据俄罗斯联邦农业出口中心负责人Ilya Ilyushin表示，该中心可以帮助加工、再出口或出口成品……",
         "source": "塔斯社",
         "url": "https://tass.com/economy/2229031",
         "publishedAt": "2026-12-03T13:09:23.000Z"
@@ -151,33 +151,33 @@
         "publishedAt": "2026-12-03T12:08:53.000Z"
       },
       {
-        "title": "US places detained Russian journalist in immigration detention center near Wash…",
+        "title": "美国将一名被拘留的俄罗斯记者关押在华盛顿附近的移民拘留中心……",
         "category": "科技",
-        "summary": "No additional information has been provided, including the reasons for his detention",
+        "summary": "未提供任何其他信息，包括其被拘留的原因。",
         "source": "塔斯社",
         "url": "https://tass.com/world/2228963",
         "publishedAt": "2026-12-03T11:47:34.000Z"
       },
       {
-        "title": "Asterix goes to Africa, Romeo Beckham hits the court and Michael Caine remember…",
+        "title": "阿斯泰利克斯前往非洲，罗密欧·贝克汉姆登上球场，迈克尔·凯恩回忆……",
         "category": "科技",
-        "summary": "On this week's arts24 French film show, we pay tribute to British screen legend Michael Caine, who has died at 93, and …",
+        "summary": "在本周的arts24法国电影节目中，我们将向93岁去世的英国银幕传奇人物迈克尔·凯恩致敬，并……",
         "source": "France 24",
         "url": "https://www.france24.com/en/tv-shows/arts24/20261203-asterix-goes-to-africa-romeo-beckham-hits-the-court-and-michael-caine-remembered",
         "publishedAt": "2026-12-03T11:46:07.000Z"
       },
       {
-        "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+        "title": "马可·卢比奥表示，俄乌战争可能会蔓延到其他国家",
         "category": "科技",
-        "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks…",
+        "summary": "国务卿马可·鲁比奥警告称，随着无人机袭击的升级，俄罗斯对乌克兰的战争可能会蔓延到其境外……",
         "source": "NPR",
         "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
         "publishedAt": "2026-12-03T11:44:42.000Z"
       },
       {
-        "title": "Suspension of imports of certain Georgian beverages to Russia is temporary — di…",
+        "title": "暂停向俄罗斯进口某些格鲁吉亚饮料是临时措施——",
         "category": "科技",
-        "summary": "Maria Zakharova added that Russia has informed Georgia in detail of the steps necessary to lift restrictions",
+        "summary": "玛丽亚·扎哈罗娃补充说，俄罗斯已向格鲁吉亚详细通报了取消限制措施所需采取的步骤。",
         "source": "塔斯社",
         "url": "https://tass.com/politics/2228953",
         "publishedAt": "2026-12-03T11:40:08.000Z"
