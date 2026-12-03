@@ -7,6 +7,9 @@
  * @module dsh-daily-news-cloud/feeds
  */
 
+import { get as httpGet } from 'node:http'
+import { get as httpsGet } from 'node:https'
+
 /**
  * `pool` decides which side of the digest a headline can appear on:
  * - `cn`      a China-only feed, always domestic
@@ -122,6 +125,41 @@ export function parseFeed(xml) {
 }
 
 /**
+ * Download one URL as text with node's core http client.
+ *
+ * `fetch` is deliberately avoided here: on some Node builds a server that
+ * truncates a chunked body makes the bundled parser trip an internal
+ * assertion, which kills the whole process instead of failing one feed.
+ * @param {string} url @param {{timeoutMs?: number, headers?: Record<string, string>, redirects?: number}} options
+ * @returns {Promise<string>}
+ */
+function httpText(url, { timeoutMs = 15000, headers = {}, redirects = 5 } = {}) {
+  return new Promise((resolve, reject) => {
+    const client = url.startsWith('https:') ? httpsGet : httpGet
+    const request = client(url, { headers }, response => {
+      const status = response.statusCode ?? 0
+      const location = response.headers.location
+      if (status >= 300 && status < 400 && location && redirects > 0) {
+        response.resume()
+        resolve(httpText(new URL(location, url).toString(), { timeoutMs, headers, redirects: redirects - 1 }))
+        return
+      }
+      if (status < 200 || status >= 300) {
+        response.resume()
+        reject(new Error(`HTTP ${status}`))
+        return
+      }
+      const chunks = []
+      response.on('data', chunk => chunks.push(chunk))
+      response.on('end', () => resolve(Buffer.concat(chunks).toString('utf8')))
+      response.on('error', reject)
+    })
+    request.setTimeout(timeoutMs, () => request.destroy(new Error('timeout')))
+    request.on('error', reject)
+  })
+}
+
+/**
  * Fetch every feed and flatten the results.
  *
  * Feeds are fetched in small batches: eighteen simultaneous requests from a CI
@@ -136,28 +174,17 @@ export async function collectFeeds({ hours = 30, timeoutMs = 15000, batchSize = 
   for (let start = 0; start < FEEDS.length; start += batchSize) {
     const batch = FEEDS.slice(start, start + batchSize)
     const settled = await Promise.allSettled(batch.map(async feed => {
-      // A manual timer instead of AbortSignal.timeout: the timeout signal can
-      // fire while the body stream is already draining, which trips an
-      // assertion inside the runtime's fetch implementation on some Node
-      // versions. Clearing it once the body is read keeps that race out.
-      const controller = new AbortController()
-      const timer = setTimeout(() => controller.abort(), timeoutMs)
-      try {
-        const response = await fetch(feed.url, {
-          signal: controller.signal,
-          redirect: 'follow',
-          headers: {
-            'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36 dsh-daily-news-cloud/1.0',
-            accept: 'application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.8',
-          },
-        })
-        if (!response.ok) throw new Error(`HTTP ${response.status}`)
-        const items = parseFeed(await response.text())
-        if (items.length === 0) throw new Error('no items in feed')
-        return { feed, items }
-      } finally {
-        clearTimeout(timer)
-      }
+      const text = await httpText(feed.url, {
+        timeoutMs,
+        headers: {
+          'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36 dsh-daily-news-cloud/1.0',
+          accept: 'application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.8',
+          'accept-encoding': 'identity',
+        },
+      })
+      const items = parseFeed(text)
+      if (items.length === 0) throw new Error('no items in feed')
+      return { feed, items }
     }))
     results.push(...settled)
   }
