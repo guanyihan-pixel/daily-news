@@ -30,7 +30,7 @@ const RULES = [
   '- id：候选条目的编号（列表行首数字），必须原样照抄。',
   '- title：中文标题，不超过 34 个字，准确、具体、不夸大。',
   '- category：只能是 政治外交 / 军事安全 / 经济金融 / 科技 / 灾害与社会 之一。',
-  '- summary：1-2 句中文摘要，40-80 个字，只陈述事实。',
+  '- summary：2-4 句中文摘要，120-280 个字，只陈述事实。',
   '',
   '只输出一个 JSON 对象，不要 markdown 代码块或解释：',
   '{"国内":[{"id":3,"title":"…","category":"…","summary":"…"}],"国外":[{"id":7,…}]}',
@@ -120,7 +120,7 @@ function heuristicSection(pool, limit) {
   return ranked.slice(0, limit).map(item => ({
     title: clip(item.title, 80),
     category: inferCategory(`${item.title} ${item.summary}`),
-    summary: clip(item.summary, 120),
+    summary: clip(item.summary, 300),
     source: item.source,
     url: item.url,
     publishedAt: item.publishedAt,
@@ -130,7 +130,7 @@ function heuristicSection(pool, limit) {
 /** @param {object[]} items @param {number} max @returns {string} */
 function numbered(items, max) {
   return items.slice(0, max).map((item, index) => {
-    const description = clip(item.summary ?? '', 120)
+    const description = clip(item.summary ?? '', 300)
     const when = item.publishedAt === null ? '' : ` | 时间 ${item.publishedAt}`
     return `${index + 1}. [${item.pool}] ${item.title}${description === '' ? '' : ` | 摘要 ${description}`} | 来源 ${item.source} | 链接 ${item.url}${when}`
   }).join('\n')
@@ -196,7 +196,7 @@ function resolve(raw, candidates, limit) {
     out.push({
       title: clip(title, 80),
       category,
-      summary: clip(typeof entry.summary === 'string' ? entry.summary : (primary?.summary ?? ''), 240),
+      summary: clip(typeof entry.summary === 'string' ? entry.summary : (primary?.summary ?? ''), 300),
       source: primary?.source ?? '综合',
       url: primary?.url ?? '',
       publishedAt: primary?.publishedAt ?? null,
@@ -284,7 +284,7 @@ async function translateItems(items, log) {
         next.title = clip(await translateText(next.title), 80)
         translated += 1
       }
-      if (needsTranslation(next.summary)) next.summary = clip(await translateText(next.summary), 120)
+      if (needsTranslation(next.summary)) next.summary = clip(await translateText(next.summary), 300)
     } catch (error) {
       log(`curate: translate skipped (${error instanceof Error ? error.message : error})`)
     }
