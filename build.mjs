@@ -1,0 +1,145 @@
+/**
+ * Build entry for the cloud edition.
+ *
+ *   node build.mjs
+ *
+ * Writes the static site into ./docs: one page per day, an index for today, an
+ * archive, a JSON feed, the web-app manifest, and the icons. Designed to run
+ * unattended in GitHub Actions once a day; it exits non-zero only when nothing
+ * could be collected, so a bad morning leaves the previous day published.
+ *
+ * Environment:
+ *   DEEPSEEK_API_KEY  optional — enables model curation
+ *   DEEPSEEK_MODEL    optional — defaults to deepseek-chat
+ *   NEWS_LIMIT        optional — items per section, default 10
+ *
+ * @module dsh-daily-news-cloud/build
+ */
+
+import { copyFile, mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { collectFeeds } from './feeds.mjs'
+import { curate } from './curate.mjs'
+import { manifest, renderArchive, renderDay } from './render.mjs'
+
+const HERE = dirname(fileURLToPath(import.meta.url))
+const OUT = join(HERE, 'docs')
+const ASSETS = join(HERE, 'assets')
+const TIME_ZONE = 'Asia/Shanghai'
+
+/** @param {...unknown} parts */
+function log(...parts) {
+  console.log('[build]', ...parts)
+}
+
+/** @returns {string} today's date in the digest time zone. */
+function today() {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: TIME_ZONE }).format(new Date())
+}
+
+/**
+ * One collection attempt, with a single retry for transient network/runtime
+ * trouble — a cron that publishes nothing is worse than one that takes two
+ * minutes.
+ * @returns {Promise<{items: object[], errors: string[], feedCount: number}>}
+ */
+async function collectWithRetry() {
+  try {
+    return await collectFeeds({ hours: 30 })
+  } catch (error) {
+    log('collection failed, retrying once:', error instanceof Error ? error.message : String(error))
+    await new Promise(resolve => setTimeout(resolve, 4000))
+    return await collectFeeds({ hours: 30 })
+  }
+}
+
+/**
+ * Write one file, creating parent directories.
+ * @param {string} path @param {string} content
+ */
+async function write(path, content) {
+  await mkdir(dirname(path), { recursive: true })
+  await writeFile(path, content, 'utf8')
+}
+
+/** @returns {Promise<string[]>} every `YYYY-MM-DD.html` already published, newest first. */
+async function publishedDates() {
+  try {
+    const files = await readdir(OUT)
+    return files
+      .map(file => /^(\d{4}-\d{2}-\d{2})\.html$/.exec(file)?.[1])
+      .filter(Boolean)
+      .sort()
+      .reverse()
+  } catch {
+    return []
+  }
+}
+
+async function main() {
+  const date = today()
+  log('date', date)
+
+  const { items, errors, feedCount } = await collectWithRetry()
+  log(`feeds ${feedCount}/18, candidates ${items.length}, errors ${errors.length}`)
+  if (errors.length > 0) log('feed errors:', errors.slice(0, 5).join(' | '))
+  if (items.length === 0) {
+    console.error('[build] no candidates at all — refusing to publish an empty page')
+    process.exit(2)
+  }
+
+  const limit = Number(process.env.NEWS_LIMIT ?? 10)
+  const { sections, llm } = await curate({
+    items,
+    apiKey: process.env.DEEPSEEK_API_KEY,
+    model: process.env.DEEPSEEK_MODEL ?? 'deepseek-chat',
+    limit,
+    log,
+  })
+  log(`sections: domestic ${sections.domestic.length}, world ${sections.world.length}, llm ${llm.used ? llm.model : 'heuristic'}`)
+
+  const digest = {
+    version: 1,
+    date,
+    generatedAt: new Date().toISOString(),
+    timeZone: TIME_ZONE,
+    llm,
+    stats: {
+      candidates: items.length,
+      feeds: feedCount,
+      feedTotal: 18,
+      domestic: sections.domestic.length,
+      world: sections.world.length,
+    },
+    feedErrors: errors,
+    sections,
+  }
+
+  const previousDates = (await publishedDates()).filter(existing => existing !== date)
+  const previous = previousDates[0] ?? null
+
+  await write(join(OUT, `${date}.html`), renderDay({
+    digest,
+    date,
+    isToday: true,
+    archiveHref: 'archive.html',
+    previous: previous === null ? null : { date: previous, href: `${previous}.html` },
+  }))
+  await write(join(OUT, 'index.html'), await readFile(join(OUT, `${date}.html`), 'utf8'))
+  await write(join(OUT, 'archive.html'), renderArchive({ dates: [date, ...previousDates] }))
+  await write(join(OUT, 'digest.json'), `${JSON.stringify(digest, null, 2)}\n`)
+  await write(join(OUT, 'manifest.webmanifest'), manifest())
+
+  for (const icon of ['icon-180.png', 'icon-192.png', 'icon-512.png']) {
+    try {
+      await copyFile(join(ASSETS, icon), join(OUT, icon))
+    } catch {
+      log(`icon missing: ${icon}`)
+    }
+  }
+
+  log('wrote', join(OUT, 'index.html'))
+}
+
+await main()
