@@ -85,6 +85,7 @@ const STYLE = `
   p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
   .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
   .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
   .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
            background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
   .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
@@ -148,9 +149,9 @@ export function renderDay({ digest, date, isToday, archiveHref, previous }) {
       const meta = [item.source, clock(item.publishedAt)].filter(Boolean)
       return `<article>
   <span class="chip" style="color:${color};background:${color}1f">${esc(item.category)}</span>
-  <h3>${item.url ? `<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a>` : esc(item.title)}</h3>
+  <h3>${esc(item.title)}</h3>
   ${item.summary ? `<p class="sum">${esc(item.summary)}</p>` : ''}
-  ${meta.length ? `<p class="meta">${meta.map(esc).join('<i>·</i>')}</p>` : ''}
+  ${meta.length || item.url ? `<p class="meta">${meta.map(esc).join('<i>·</i>')}${item.url ? `<a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">原文 ↗</a>` : ''}</p>` : ''}
 </article>`
     }).join('\n')
     return `<section id="${section.id}">
