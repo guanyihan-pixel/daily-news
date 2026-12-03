@@ -202,6 +202,51 @@ function resolve(raw, candidates, limit) {
 }
 
 /**
+ * True when the text is mostly Latin letters, i.e. worth translating.
+ * @param {string} text @returns {boolean}
+ */
+function needsTranslation(text) {
+  const letters = (text.match(/[A-Za-z]/g) ?? []).length
+  return letters >= 8 && letters / Math.max(1, text.length) > 0.35
+}
+
+/**
+ * Translate one string to Chinese through the public Google endpoint. No key is
+ * involved, so it is used only when the model path is unavailable.
+ * @param {string} text @returns {Promise<string>}
+ */
+async function translateText(text) {
+  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=${encodeURIComponent(text)}`
+  const response = await fetch(url, { signal: AbortSignal.timeout(9000) })
+  if (!response.ok) throw new Error(`translate ${response.status}`)
+  const data = await response.json()
+  const parts = Array.isArray(data?.[0]) ? data[0] : []
+  const joined = parts.map(part => (Array.isArray(part) ? part[0] : '')).join('').trim()
+  if (joined === '') throw new Error('translate empty')
+  return joined
+}
+
+/**
+ * Translate a section in place; failures keep the original text.
+ * @param {CuratedItem[]} items @param {(...parts: unknown[]) => void} log
+ * @returns {Promise<CuratedItem[]>}
+ */
+async function translateItems(items, log) {
+  const out = []
+  for (const item of items) {
+    const next = { ...item }
+    try {
+      if (needsTranslation(next.title)) next.title = clip(await translateText(next.title), 80)
+      if (needsTranslation(next.summary)) next.summary = clip(await translateText(next.summary), 120)
+    } catch (error) {
+      log(`curate: translate skipped (${error instanceof Error ? error.message : error})`)
+    }
+    out.push(next)
+  }
+  return out
+}
+
+/**
  * Curate the candidate pool into the two sections.
  * @param {{items: object[], apiKey?: string, model?: string, limit?: number, maxCandidates?: number, log?: (...parts: unknown[]) => void}} options
  * @returns {Promise<{sections: {domestic: CuratedItem[], world: CuratedItem[]}, llm: {used: boolean, model: string, error?: string}}>}
@@ -222,17 +267,23 @@ export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 1
   const cnCandidates = cnPool.slice(0, maxCandidates)
   const worldCandidates = worldPool.slice(0, maxCandidates)
 
-  const fallback = () => ({
-    sections: {
-      domestic: heuristicSection(cnPool, limit),
-      world: heuristicSection(worldPool, limit),
-    },
-    llm: { used: false, model: '', error: 'no api key' },
-  })
+  const fallback = async () => {
+    const domestic = heuristicSection(cnPool, limit)
+    const world = heuristicSection(worldPool, limit)
+    if (process.env.TRANSLATE === 'off') {
+      return { sections: { domestic, world }, llm: { used: false, model: '', error: 'no api key' } }
+    }
+    const translatedWorld = await translateItems(world, log)
+    const translatedDomestic = await translateItems(domestic, log)
+    return {
+      sections: { domestic: translatedDomestic, world: translatedWorld },
+      llm: { used: false, model: '', error: 'no api key' },
+    }
+  }
 
   if (!apiKey) {
     log('curate: no DEEPSEEK_API_KEY, using the heuristic ranking')
-    return fallback()
+    return await fallback()
   }
 
   const prompt = [
@@ -255,7 +306,7 @@ export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 1
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error)
     log(`curate: model path failed (${message}); falling back`)
-    const result = fallback()
+    const result = await fallback()
     result.llm = { used: false, model: '', error: message }
     return result
   }
