@@ -28,6 +28,7 @@ const RULES = [
   '6. 国内最多 10 条、国外最多 20 条；国内宁缺毋滥，重要新闻不够就少给几条，不要拿小事凑数。',
   '7. 「国外」的选稿重点：美国、欧盟、日本、英国等主要大国的政治外交与军事动向；美联储、欧洲央行、日本央行的货币政策；苹果、英伟达、英特尔、微软、OpenAI、台积电、三星等前沿科技公司的重要进展；俄乌、中东等重大冲突与安全事件。王室绯闻、明星八卦、博览会开幕、旅游推介这类软新闻不选。',
   '8. 国家领导人会面、谈判、峰会、通话、联合声明，以及开战、停火、空袭、政变这类重大事件，优先级最高，必须优先入选并排在前面。',
+  '9. 硬新闻必收（命中就选，不许以“地方性”“不够典型”为由排除）：元首会晤与联合声明、央行利率决议（加息/降息/降准）、中央文件与部委印发的新规、开战停火空袭政变与重大恐袭、判终身监禁或死刑的重大案件、地震海啸台风等重大灾害。',
   '',
   '每条输出字段：',
   '- id：候选条目的编号（列表行首数字），必须原样照抄。',
@@ -40,6 +41,7 @@ const RULES = [
 ].join('\n')
 
 const CATEGORY_HINTS = [
+  { category: '法治', pattern: /判决|宣判|罪名|谋杀|终身监禁|检察机关|起诉|法院|裁决|上诉|批捕|终身监禁/i },
   { category: '经济金融', pattern: /经济|金融|股|市场|央行|利率|汇率|贸易|关税|通胀|GDP|楼市|房价|财政|投资|企业|银行|债|油价|金价|ETF|基金/i },
   { category: '科技', pattern: /科技|芯片|半导体|人工智能|AI|机器人|航天|卫星|火箭|疫苗|药物|算法|互联网|大模型|手机|操作系统|量子|新能源/i },
   { category: '军事安全', pattern: /军|军事|导弹|战舰|航母|演习|战争|停火|冲突|袭击|国防|安全|核|恐怖/i },
@@ -191,13 +193,20 @@ function score(item) {
 }
 
 /**
- * Local fallback: rank, dedupe, categorise, and keep the feed description as a
- * short summary.
+ * Headlines that need no editorial judgement: if one of these happened today it
+ * belongs on the page and near the top. The model does not get to veto them.
+ */
+const MUST_INCLUDE = /(?:习近平|特朗普|普京|拜登|马克龙|泽连斯基|莫迪)[^。]{0,24}(?:会面|会谈|会见|峰会|通话|联合声明)|宣战|开战|停火协议|停火生效|空袭|政变|恐袭|加息|降息|降准|LPR|中央文件|中办[、和]?国办|国务院印发|中办印发|部委印发|判终身监禁|判处死刑|宣告无罪|最高检发布|市场监管总局[、和]财政部|地震|海啸|台风登陆|特大事故|坠机|矿难/
+
+/**
+ * Heuristic section: must-include headlines first, then everything else by score.
  * @param {object[]} pool @param {number} limit @returns {CuratedItem[]}
  */
 function heuristicSection(pool, limit) {
   const ranked = mergeDuplicates([...pool].sort((left, right) => score(right) - score(left)))
-  return ranked.slice(0, limit).map(item => ({
+  const must = ranked.filter(item => MUST_INCLUDE.test(item.title))
+  const rest = ranked.filter(item => !MUST_INCLUDE.test(item.title))
+  return [...must, ...rest].slice(0, limit).map(item => ({
     title: clip(item.title, 80),
     category: inferCategory(`${item.title} ${item.summary}`),
     summary: clip(item.summary, 300),
