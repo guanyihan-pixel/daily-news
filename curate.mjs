@@ -25,7 +25,7 @@ const RULES = [
   '3. 权威性优先：同类事件里优先选中国政府网、新华社、人民日报等官方口径；自媒体解读、股票行情、公司公告优先级最低。',
   '4. 同一事件只保留一条最有代表性的；多家媒体报道同一事件时合并为一条。',
   '5. 软文、抽奖、广告、活动预告、娱乐八卦、单纯赛事比分不要选。',
-  '6. 每部分最多 10 条，宁缺毋滥。',
+  '6. 国内最多 10 条、国外最多 15 条；国内宁缺毋滥，重要新闻不够就少给几条，不要拿小事凑数。',
   '',
   '每条输出字段：',
   '- id：候选条目的编号（列表行首数字），必须原样照抄。',
@@ -60,7 +60,7 @@ const CHINA_SIGNAL = /中国|中方|我国|国内|全国|国家|中央|国务院
  * matter as much as foreign states: "Meta 与苹果关系缓和" is world news even
  * though it never names a country.
  */
-const FOREIGN_SIGNAL = /美国|美方|美联储|白宫|五角大楼|国会|参议院|众议院|俄罗斯|俄军|俄方|乌克兰|日本|韩国|朝鲜|印度|巴基斯坦|以色列|伊朗|英国|法国|德国|欧盟|北约|联合国|菲律宾|越南|泰国|尼泊尔|缅甸|叙利亚|土耳其|巴西|阿根廷|墨西哥|加拿大|澳大利亚|新西兰|非洲|欧洲|中东|当地时间|海外|塞尔维亚|武契奇|匈牙利|波兰|荷兰|西班牙|意大利|瑞士|瑞典|挪威|丹麦|芬兰|奥地利|比利时|葡萄牙|希腊|埃及|南非|沙特|阿联酋|卡塔尔|伊拉克|阿富汗|印度尼西亚|印尼|马来西亚|新加坡|柬埔寨|蒙古|哈萨克斯坦|智利|秘鲁|委内瑞拉|古巴|哥伦比亚|Meta|苹果|谷歌|微软|OpenAI|英伟达|特斯拉|亚马逊|三星|台积电|高通|波音|空客|路透社|法新社|美联社|彭博社/
+const FOREIGN_SIGNAL = /美国|美方|美联储|白宫|五角大楼|国会|参议院|众议院|俄罗斯|俄军|俄方|乌克兰|日本|韩国|朝鲜|印度|巴基斯坦|以色列|伊朗|英国|法国|德国|欧盟|北约|联合国|菲律宾|越南|泰国|尼泊尔|缅甸|叙利亚|土耳其|巴西|阿根廷|墨西哥|加拿大|澳大利亚|新西兰|非洲|欧洲|中东地区|当地时间|海外|塞尔维亚|武契奇|匈牙利|波兰|荷兰|西班牙|意大利|瑞士|瑞典|挪威|丹麦|芬兰|奥地利|比利时|葡萄牙|希腊|埃及|南非|沙特|阿联酋|卡塔尔|伊拉克|阿富汗|印度尼西亚|印尼|马来西亚|新加坡|柬埔寨|蒙古|哈萨克斯坦|智利|秘鲁|委内瑞拉|古巴|哥伦比亚|Meta|苹果|谷歌|微软|OpenAI|英伟达|特斯拉|亚马逊|三星|台积电|高通|波音|空客|路透社|法新社|美联社|彭博社/
 
 /** Editorial weight of a source; official desks outrank aggregators. */
 const SOURCE_AUTHORITY = { 中国政府网: 3, 中国新闻网: 2, 界面新闻: 2 }
@@ -101,7 +101,14 @@ function mergeDuplicates(items) {
   const kept = []
   for (const item of items) {
     const key = titleKey(item.title)
-    const index = kept.findIndex(existing => similarity(titleKey(existing.title), key) > 0.62)
+    // Same opening words ("印度央行…" three times) is the same story from one
+    // desk, even when the wording diverges too much for the bigram score.
+    const head = key.slice(0, 4)
+    const index = kept.findIndex(existing => {
+      const other = titleKey(existing.title)
+      if (head.length === 4 && other.slice(0, 4) === head) return true
+      return similarity(other, key) > 0.62
+    })
     // Same event from several desks: keep the one an editor would have picked.
     if (index === -1) kept.push(item)
     else if (score(item) > score(kept[index])) kept[index] = item
@@ -313,13 +320,22 @@ async function translateItems(items, log) {
  * @param {{items: object[], apiKey?: string, model?: string, limit?: number, maxCandidates?: number, log?: (...parts: unknown[]) => void}} options
  * @returns {Promise<{sections: {domestic: CuratedItem[], world: CuratedItem[]}, llm: {used: boolean, model: string, error?: string}}>}
  */
-export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 10, maxCandidates = 45, log = () => {} }) {
+export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 10, worldLimit = 15, maxCandidates = 45, log = () => {} }) {
+/** Terms that can only be about China itself, strong enough to outweigh a foreign actor. */
+const HARD_CHINA = /中国|中方|我国|国务院|习近平|李强|政治局|全国人大|全国政协|海关总署|商务部|财政部|证监会|发改委|工信部|统计局|市场监管总局|人民银行|中央经济/
+
   const isDomestic = item => {
+    // A Chinese desk's world feed sometimes carries plain domestic stories
+    // (weather over 中东部); a China marker wins over the feed's own label.
+    if ((item.pool === 'world' || item.pool === 'tech-en') && CHINA_SIGNAL.test(item.title) && !FOREIGN_SIGNAL.test(item.title)) return true
     if (item.pool === 'world' || item.pool === 'tech-en') return false
     const text = `${item.title} ${item.summary}`
     // Chinese-language copy is the norm for the domestic desks; English copy is
     // never a domestic story even when the feed is a Chinese outlet.
     if (!/[\u4e00-\u9fff]/.test(item.title)) return false
+    // A foreign actor outranks generic financial vocabulary: 印度央行 is world
+    // news even though 央行 sits in the China word list.
+    if (FOREIGN_SIGNAL.test(item.title) && !HARD_CHINA.test(item.title)) return false
     // Headline first, summary second: summaries mention 中国 for context and used
     // to pull foreign stories onto the domestic side.
     if (CHINA_SIGNAL.test(item.title)) return true
@@ -336,7 +352,7 @@ export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 1
 
   const fallback = async () => {
     const domestic = heuristicSection(cnPool, limit)
-    const world = heuristicSection(worldPool, limit)
+    const world = heuristicSection(worldPool, worldLimit)
     if (process.env.TRANSLATE === 'off') {
       return { sections: { domestic, world }, llm: { used: false, model: '', error: 'no api key' } }
     }
@@ -366,7 +382,7 @@ export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 1
   try {
     const { data: raw, usage } = await callModel({ key: apiKey, model, prompt })
     const domestic = resolve(raw['国内'] ?? raw.domestic, cnCandidates, limit)
-    const world = resolve(raw['国外'] ?? raw.world, worldCandidates, limit)
+    const world = resolve(raw['国外'] ?? raw.world, worldCandidates, worldLimit)
     if (domestic.length === 0 && world.length === 0) throw new Error('模型没有选出任何条目')
     const cost = (usage.prompt / 1_000_000) * 3 + (usage.completion / 1_000_000) * 6
     log(
