@@ -36,6 +36,11 @@ export const FEEDS = [
   { id: 'yna', pool: 'world', source: '韩联社', url: 'https://en.yna.co.kr/RSS/news.xml' },
   { id: 'tass', pool: 'world', source: '塔斯社', url: 'https://tass.com/rss/v2.xml' },
   { id: 'ars-technica', pool: 'tech-en', source: 'Ars Technica', url: 'https://feeds.arstechnica.com/arstechnica/index' },
+  { id: 'wsj-world', pool: 'world', source: '华尔街日报', url: 'https://feeds.a.dj.com/rss/RSSWorldNews.xml' },
+  { id: 'cnbc-top', pool: 'world', source: 'CNBC', url: 'https://www.cnbc.com/id/100003114/device/rss/rss.html' },
+  { id: 'cnbc-tech', pool: 'tech-en', source: 'CNBC', url: 'https://www.cnbc.com/id/19854910/device/rss/rss.html' },
+  { id: 'defense-news', pool: 'world', source: 'Defense News', url: 'https://www.defensenews.com/arc/outboundfeeds/rss/' },
+  { id: 'war-zone', pool: 'world', source: 'The War Zone', url: 'https://www.thedrive.com/the-war-zone/feed' },
   // —— 科技 ——
   { id: 'ithome', pool: 'tech-cn', source: 'IT之家', url: 'https://www.ithome.com/rss/' },
   { id: '36kr', pool: 'tech-cn', source: '36氪', url: 'https://www.36kr.com/feed' },
