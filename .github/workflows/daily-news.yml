@@ -1,10 +1,15 @@
 name: daily-news
 
-# Builds the digest once a day and publishes it from docs/ on main.
-# 00:00 UTC is 08:00 in Asia/Shanghai (CST, no DST).
+# 每天出一期页面。cron 里写的是 UTC：00:00 UTC = 北京 08:00。
+#
+# 为什么改成每小时跑一次：
+# GitHub 的 schedule 不是准点闹钟 —— 高峰期会延迟，某一次还可能整天直接被丢掉
+# （2026-12-04 那天的 00:00 UTC 就是这样，08:00 的页面根本没生成）。
+# 所以改成每小时都来试一次，靠下面的"今天已经有了就跳过"保证一天只真正生成一次：
+# 早上那次漏了，下一个整点自动补上；早上那次准了，后面 23 次都只是空跑十几秒。
 on:
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -17,14 +22,31 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
+      # 幂等闸门：今天（北京时区）的页面已经在仓库里了，就直接收工。
+      - name: Check whether today's page already exists
+        id: guard
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          echo "今天（Asia/Shanghai）：$TODAY"
+          if [ -f "docs/${TODAY}.html" ]; then
+            echo "docs/${TODAY}.html 已存在，今天不再生成"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "还没有 docs/${TODAY}.html，开始生成"
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.guard.outputs.skip == 'false'
         with:
           node-version: 20
 
       - name: Build the page
+        if: steps.guard.outputs.skip == 'false'
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-chat' }}
@@ -34,6 +56,7 @@ jobs:
       # Pages serves the committed docs/ directory, so every day stays as an
       # archive page and the site history is plain git history.
       - name: Publish
+        if: steps.guard.outputs.skip == 'false'
         run: |
           git config user.name 'daily-news[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -41,6 +64,6 @@ jobs:
           if git diff --cached --quiet; then
             echo 'nothing new to publish'
           else
-            git commit -m "news: $(date -u +%Y-%m-%d)"
+            git commit -m "news: $(TZ=Asia/Shanghai date +%Y-%m-%d)"
             git push
           fi
