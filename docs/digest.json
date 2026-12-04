@@ -1,18 +1,26 @@
 {
   "version": 1,
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T05:18:15.062Z",
+  "generatedAt": "2026-12-04T05:30:26.269Z",
   "timeZone": "Asia/Shanghai",
   "llm": {
     "used": false,
     "model": "editor-picks"
   },
   "stats": {
-    "candidates": 594,
+    "candidates": 598,
     "feeds": 24,
     "feedTotal": 18,
     "domestic": 10,
-    "world": 20
+    "world": 20,
+    "coverage": {
+      "政治外交": 5,
+      "经济金融": 6,
+      "科技": 9,
+      "法治": 2,
+      "社会民生": 1,
+      "军事安全": 7
+    }
   },
   "feedErrors": [],
   "sections": {
