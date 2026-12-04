@@ -91,7 +91,7 @@ async function main() {
   }
 
   const limit = Number(process.env.NEWS_LIMIT ?? 10)
-  const worldLimit = Number(process.env.NEWS_LIMIT_WORLD ?? 15)
+  const worldLimit = Number(process.env.NEWS_LIMIT_WORLD ?? 20)
   const { sections, llm } = await curate({
     items,
     apiKey: process.env.DEEPSEEK_API_KEY,
