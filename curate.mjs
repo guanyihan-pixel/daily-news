@@ -27,6 +27,7 @@ const RULES = [
   '5. 软文、抽奖、广告、活动预告、娱乐八卦、单纯赛事比分不要选。',
   '6. 国内最多 10 条、国外最多 20 条；国内宁缺毋滥，重要新闻不够就少给几条，不要拿小事凑数。',
   '7. 「国外」的选稿重点：美国、欧盟、日本、英国等主要大国的政治外交与军事动向；美联储、欧洲央行、日本央行的货币政策；苹果、英伟达、英特尔、微软、OpenAI、台积电、三星等前沿科技公司的重要进展；俄乌、中东等重大冲突与安全事件。王室绯闻、明星八卦、博览会开幕、旅游推介这类软新闻不选。',
+  '8. 国家领导人会面、谈判、峰会、通话、联合声明，以及开战、停火、空袭、政变这类重大事件，优先级最高，必须优先入选并排在前面。',
   '',
   '每条输出字段：',
   '- id：候选条目的编号（列表行首数字），必须原样照抄。',
@@ -74,6 +75,12 @@ const WORLD_FOCUS = /美国|白宫|美联储|特朗普|欧盟|欧洲央行|日�
 
 /** World-side soft news: royalty, celebrities, trade fairs — not what a digest leads with. */
 const WORLD_NOISE = /王室|王妃|王子|公主|明星|选美|博览会|旅游|美食|婚礼|名媛|宠物|时装周|论坛|商会|露宿|街头艺术|节庆/
+
+/**
+ * Leader-level diplomacy and security escalations: the stories a desk reader
+ * actually opens the page for, whatever industry beat they displace.
+ */
+const TOP_SUMMIT = /(?:习近平|特朗普|普京|拜登|马克龙|默茨|斯塔默|泽连斯基|莫迪|李在明|石破茂|高市早苗|黄循财|埃尔多安|王储|外长|国务卿|国防部长)[^。]{0,30}(?:会面|会谈|会见|峰会|通话|访问|共同出席|联合声明|签署|同框)/
 
 /** @param {string} text @returns {string} */
 function inferCategory(text) {
@@ -173,6 +180,9 @@ function score(item) {
   if (SOURCE_AUTHORITY[item.source] !== undefined) value += SOURCE_AUTHORITY[item.source] * 1.6
   if (IMPORTANT.test(item.title)) value += 3
   if (NOISE.test(item.title)) value -= 6
+  // A heads-of-state meeting or a live escalation outranks any industry beat.
+  if (TOP_SUMMIT.test(item.title)) value += 7
+  if (/战争|空袭|政变|恐袭|停火|和谈|冲突升级/.test(item.title)) value += 4
   if (item.pool === 'world' || item.pool === 'tech-en') {
     if (WORLD_FOCUS.test(item.title)) value += 2.5
     if (WORLD_NOISE.test(item.title)) value -= 5
