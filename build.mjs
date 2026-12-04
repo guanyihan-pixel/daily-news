@@ -128,9 +128,23 @@ async function main() {
     })
   log(`sections: domestic ${sections.domestic.length}, world ${sections.world.length}, llm ${llm.used ? llm.model : 'heuristic'}`)
 
+  /**
+   * Custom picks carry free-form labels; fold them into the buckets the footer
+   * reports so the coverage line stays readable.
+   * @param {string} label @returns {string}
+   */
+  const coverageBucket = label => {
+    if (/军事|俄乌|中东|美俄|冲突|国防|战争/.test(label)) return '军事安全'
+    if (/科技|半导体|制造|科研|科学|网络|AI|航天/.test(label)) return '科技'
+    if (/金融|经济|贸易|货币|外贸|基建|市场|企业/.test(label)) return '经济金融'
+    if (/法治|判决|司法/.test(label)) return '法治'
+    if (/民生|社会|灾害|气候/.test(label)) return '社会民生'
+    return '政治外交'
+  }
+
   const coverage = {}
   for (const item of [...sections.domestic, ...sections.world]) {
-    const key = item.category || '未分类'
+    const key = coverageBucket(item.category)
     coverage[key] = (coverage[key] ?? 0) + 1
   }
 
