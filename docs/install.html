@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-title" content="每日要闻">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>把「每日要闻」装到手机</title>
+<style>
+  :root {
+    --page: #f4f5f7; --card: #ffffff; --ink: #1d2129; --muted: #5b6270;
+    --faint: #8b93a1; --line: #e5e7eb; --accent: #4d6bfe;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #14161a; --card: #1b1e24; --ink: #e8eaee; --muted: #a6adba;
+      --faint: #7c8492; --line: #2a2e36; --accent: #7a90ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px 18px 56px; background: var(--page); color: var(--ink);
+    font: 16px/1.65 -apple-system, "SF Pro SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 560px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 24px; letter-spacing: -0.01em; }
+  .lead { margin: 0 0 22px; color: var(--muted); font-size: 15px; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 18px 18px 6px; margin-bottom: 16px;
+  }
+  h2 { margin: 0 0 12px; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+  h2 .os { font-size: 12px; font-weight: 500; color: var(--faint); }
+  ol { margin: 0; padding-left: 22px; }
+  li { margin: 0 0 10px; color: var(--ink); font-size: 15px; }
+  li b { color: var(--accent); font-weight: 600; }
+  .tip {
+    margin: 4px 0 14px; padding: 12px 14px; border-radius: 12px;
+    background: color-mix(in srgb, var(--accent) 9%, transparent);
+    color: var(--muted); font-size: 14px;
+  }
+  .url {
+    display: flex; gap: 8px; align-items: center; margin: 0 0 14px;
+    padding: 12px 14px; border: 1px dashed var(--line); border-radius: 12px;
+    font-size: 14px; color: var(--muted); word-break: break-all;
+  }
+  button {
+    flex: none; border: 0; border-radius: 10px; padding: 8px 14px; cursor: pointer;
+    background: var(--accent); color: #fff; font-size: 14px; font-weight: 600;
+  }
+  button:active { opacity: .8; }
+  footer { margin-top: 26px; text-align: center; color: var(--faint); font-size: 13px; }
+  footer a { color: var(--faint); }
+</style>
+</head>
+<body>
+<main>
+  <h1>把「每日要闻」装到手机</h1>
+  <p class="lead">装在主屏幕上，图标、全屏、每天自动更新，和 App 用起来一样，不用下载、不用注册、不花钱。</p>
+
+  <section>
+    <h2>先把网址发给对方 <span class="os">或直接复制</span></h2>
+    <div class="url">
+      <span id="link">https://guanyihan-pixel.github.io/daily-news/</span>
+      <button id="copy" type="button">复制</button>
+    </div>
+    <div class="tip">用手机自带浏览器打开这个网址，按下面步骤操作，大约 15 秒。</div>
+  </section>
+
+  <section>
+    <h2>iPhone / iPad <span class="os">Safari</span></h2>
+    <ol>
+      <li>用 <b>Safari</b> 打开上面的网址（必须是 Safari，微信里点开不行）</li>
+      <li>点屏幕底部中间的 <b>分享</b> 按钮（方框带向上箭头）</li>
+      <li>在菜单里往下滑，点 <b>添加到主屏幕</b></li>
+      <li>右上角点 <b>添加</b>，图标就出现在桌面上了</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>安卓 <span class="os">Chrome / Edge</span></h2>
+    <ol>
+      <li>用 <b>Chrome</b> 打开上面的网址</li>
+      <li>点右上角 <b>三个点</b></li>
+      <li>点 <b>添加到主屏幕</b>（有的机型叫「安装应用」）</li>
+      <li>确认后，桌面上就有图标了</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>装好之后</h2>
+    <ol>
+      <li>每天早上 8 点自动更新，打开就是当天的最新内容</li>
+      <li>底部「全部日期」可以回看以前任何一天</li>
+      <li>每条新闻点「原文 ↗」可以看来源</li>
+    </ol>
+    <div class="tip">在微信里直接打开网址会显示不全，一定要用浏览器打开再添加。</div>
+  </section>
+
+  <footer><a href="./">回到今天的要闻</a></footer>
+</main>
+<script>
+  const btn = document.getElementById('copy')
+  const text = document.getElementById('link').textContent.trim()
+  btn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(text)
+      btn.textContent = '已复制'
+    } catch {
+      const range = document.createRange()
+      range.selectNodeContents(document.getElementById('link'))
+      const sel = window.getSelection()
+      sel.removeAllRanges()
+      sel.addRange(range)
+      btn.textContent = '长按复制'
+    }
+    setTimeout(() => { btn.textContent = '复制' }, 2000)
+  })
+</script>
+</body>
+</html>
