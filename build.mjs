@@ -11,7 +11,8 @@
  * Environment:
  *   DEEPSEEK_API_KEY  optional — enables model curation
  *   DEEPSEEK_MODEL    optional — defaults to deepseek-chat
- *   NEWS_LIMIT        optional — items per section, default 10
+ *   NEWS_LIMIT        optional — domestic items, default 10
+ *   NEWS_LIMIT_WORLD  optional — world items, default 15
  *
  * @module dsh-daily-news-cloud/build
  */
@@ -90,11 +91,13 @@ async function main() {
   }
 
   const limit = Number(process.env.NEWS_LIMIT ?? 10)
+  const worldLimit = Number(process.env.NEWS_LIMIT_WORLD ?? 15)
   const { sections, llm } = await curate({
     items,
     apiKey: process.env.DEEPSEEK_API_KEY,
     model: process.env.DEEPSEEK_MODEL ?? 'deepseek-chat',
     limit,
+    worldLimit,
     log,
   })
   log(`sections: domestic ${sections.domestic.length}, world ${sections.world.length}, llm ${llm.used ? llm.model : 'heuristic'}`)
