@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-04 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-04 · 共 21 条 · 12-04 13:54 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>5</b></a><a href="#world"><span>国外</span> <b>16</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>5 条</span></h2>
+  <article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>创业板指跌逾4%，沪深两市成交额破1.5万亿</h3>
+  <p class="sum">12月4日A股显著下挫，创业板指跌幅超过4%，恒生科技指数跌幅扩大至2%，恒生指数跌1%。沪深两市成交额突破1.5万亿元，显示放量下跌。AI算力硬件、CPO、铜箔覆铜板、固态电池等板块集体走弱，天孚通信、长飞光纤光缆等个股大幅下跌。</p>
+  <p class="meta">界面新闻<i>·</i>13:44<a href="https://www.jiemian.com/article/15409251.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>两部门出台办法整治涉企乱收费</h3>
+  <p class="sum">两部门印发办法，向涉企乱收费“亮剑”，推进企业减负。办法分类梯次设置提醒敦促、行政约谈、责令改正、限期退还、警告和罚款等处理处罚方式，充实监管手段，保障有效执法。此举旨在规范涉企收费行为，减轻企业负担。</p>
+  <p class="meta">界面新闻<i>·</i>13:21<a href="https://www.jiemian.com/article/15409105.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>水利部启动珠江流域枯水期首次压咸补淡补水</h3>
+  <p class="sum">今年10月以来珠江流域降雨显著偏少，珠江河口咸潮上溯逐渐活跃。水利部珠江水利委员会联合调度西江大藤峡、长洲水利枢纽及北江飞来峡水利枢纽，自12月5日起实施2026-2027年度珠江流域枯水期首次压咸补淡集中补水，计划12月12日结束，以保障珠江河口地区供水安全。</p>
+  <p class="meta">界面新闻<i>·</i>13:19<a href="https://www.jiemian.com/article/15409090.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>年内已有11张支付牌照注销</h3>
+  <p class="sum">支付行业年内清退节奏持续加快。人民银行官网近日更新已注销许可机构名单，成都摩宝网络科技有限公司支付牌照被正式注销，备注为“不予续展，到期退出”。至此，年内已有11张支付牌照注销，反映监管对支付行业持续收紧、加速出清。</p>
+  <p class="meta">中国新闻网<i>·</i>13:50<a href="https://www.chinanews.com.cn/cj/2026/12-04/10742657.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>茅台王子酒上线以来首度下调官方零售价</h3>
+  <p class="sum">53度500ml茅台王子酒（酱香经典2026版）在i茅台零售价降至218元/瓶，下调40元，为该产品上线以来首次下调官方零售价。已有商家收到调价通知，产品销售合同价同步调整并取消渠道补贴。茅台表示此次调价是按“随行就市”的市场化价格机制，促进供需适配、量价平衡。</p>
+  <p class="meta">36氪<i>·</i>13:40<a href="https://36kr.com/newsflashes/4097488340567047?f=rss" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>16 条</span></h2>
+  <article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>印度央行意外加息50个基点至6%</h3>
+  <p class="sum">印度央行12月4日将基准利率上调50个基点至6%，高于市场预期的5.75%，前值为5.50%。印度央行行长表示，通胀预期上升、厄尔尼诺现象及强劲经济活动对通胀前景构成上行风险，10月零售通胀已达6.09%。同时将2027财年实际GDP增长预期由7.1%上调至7.5%。</p>
+  <p class="meta">36氪<i>·</i>12:38<a href="https://36kr.com/newsflashes/4097427322701058?f=rss" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>韩国KOSPI200期货跌超5%触发卖出熔断</h3>
+  <p class="sum">12月4日韩国股市大幅下挫，KOSPI200期货跌超5%，韩国交易所启动卖出侧Sidecar机制，暂停KOSDAQ程序化卖盘。KOSPI指数跌幅扩大至4%，报5297.48点，SK海力士跌超5%，三星电子跌超4%。同日日经225指数跌破60000点，日内跌2.62%。</p>
+  <p class="meta">界面新闻<i>·</i>13:45<a href="https://www.jiemian.com/article/15409264.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>美议员推动立法禁止中国车企进入美国市场</h3>
+  <p class="sum">美国国会议员准备就一项禁止中国汽车制造商进入美国市场的法案进行投票。若法案生效，将阻止中国车企进入全球第二大汽车市场。此举正值中美关系紧张加剧之际，被视为美国在汽车产业领域对华设限的进一步升级。</p>
+  <p class="meta">CNBC<i>·</i>11:51<a href="https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>OpenAI第四季度营收未达内部目标</h3>
+  <p class="sum">据《华尔街日报》援引知情人士消息，OpenAI第四季度营收未能跟上内部目标，加大公司在可能上市前改善财务状况的压力。自第三季度末以来销售额增长乏力，很大程度上受最新模型GPT-6.2推出后市场反响平平影响。截至11月底，OpenAI年化营收约500亿美元，与两个月前基本持平。</p>
+  <p class="meta">IT之家<i>·</i>11:13<a href="https://www.ithome.com/1/036/840.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>黄仁勋出席美参议院听证会接受质询</h3>
+  <p class="sum">英伟达首席执行官黄仁勋12月3日出席美国参议院银行委员会公开听证会，持续超过3小时。两党议员围绕其个人问题、英伟达商业往来及相关国家安全风险密集追问，部分议员提问引发关注。这是美国国会针对AI芯片巨头及其对华业务审查的又一动作。</p>
+  <p class="meta">IT之家<i>·</i>13:08<a href="https://www.ithome.com/1/036/896.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>武契奇所属政党决定不参加塞尔维亚总统选举</h3>
+  <p class="sum">塞尔维亚前总统武契奇所属的塞尔维亚前进党12月3日在贝尔格莱德召开会议，经表决一致决定不参加将于本月27日举行的总统选举。这一决定使塞尔维亚政局走向更趋复杂，外界关注该党后续政治布局及选举格局变化。</p>
+  <p class="meta">中国新闻网<i>·</i>11:49<a href="https://www.chinanews.com.cn/gj/2026/12-04/10742593.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>委内瑞拉反对派人物结束流亡回国</h3>
+  <p class="sum">委内瑞拉前总统候选人冈萨雷斯·乌鲁蒂亚在流亡两年后于12月3日返回国内，受到支持者欢迎，支持者视其为2024年大选合法获胜者。其回国正值委内瑞拉在美国相关局势后经历政治过渡之际，可能对该国政治走向产生影响。</p>
+  <p class="meta">France 24<i>·</i>11:49<a href="https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>美方称欧洲安全框架议题取得进展</h3>
+  <p class="sum">美国总统特使威特科夫与库什纳12月3日在华盛顿会见英国、法国和德国国家安全顾问，讨论欧洲安全框架议题。库什纳称美方在该议题上取得进展。此次会晤涉及俄乌冲突背景下的欧洲安全安排，相关磋商仍在推进。</p>
+  <p class="meta">塔斯社<i>·</i>11:25<a href="https://tass.com/world/2229353" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>瑞萨拟700亿日元收购夏普三重二厂改建晶圆厂</h3>
+  <p class="sum">据《日经亚洲》报道，瑞萨电子拟斥资700亿日元收购夏普位于日本三重县的第二工厂，将已停产的电视LCD面板厂改造为半导体晶圆厂。瑞萨计划建设12英寸半导体前端生产线，生产电源管理芯片、存储模组接口芯片等泛AI关联产业所需芯片，改造可大幅缩短前期建设用时。</p>
+  <p class="meta">36氪<i>·</i>12:30<a href="https://36kr.com/newsflashes/4097419635426304?f=rss" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>DoorDash数据泄露，美加澳新用户信息被窃</h3>
+  <p class="sum">美国最大外卖平台DoorDash披露，未经授权者利用AI工具获取了美国、加拿大、澳大利亚和新西兰用户的实际地址及联系信息。公司于11月发现此次泄露，已切断未授权访问并修复受影响系统，向执法部门报告并聘请独立网络安全公司协助加固。泄露信息主要为姓名、邮箱、电话及配送地址。</p>
+  <p class="meta">IT之家<i>·</i>12:22<a href="https://www.ithome.com/1/036/887.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>俄罗斯与缅甸在安达曼海完成联合海军演习</h3>
+  <p class="sum">俄罗斯与缅甸海军在安达曼海完成为期数天的联合演习，双方演练战术机动、通信、联合编队组成，并对模拟敌方编队实施模拟海战。此次演习凸显俄缅军事合作持续深化，也受到地区安全观察人士关注。</p>
+  <p class="meta">塔斯社<i>·</i>12:25<a href="https://tass.com/defense/2229359" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>伊朗官员称准备对美新攻击作出痛苦回应</h3>
+  <p class="sum">伊朗政治人物阿马尼表示，伊朗军事领导层已发出所有必要警告，伊朗准备对美国的新攻击作出“痛苦回应”。此番表态出现在美伊紧张关系持续之际，反映双方对抗态势未见缓和。</p>
+  <p class="meta">塔斯社<i>·</i>11:53<a href="https://tass.com/world/2229357" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>特朗普称不知俄记者在美被拘留</h3>
+  <p class="sum">俄罗斯驻华盛顿大使馆称，美国国土安全部12月2日在华盛顿拘留俄罗斯记者阿金琴科。美国总统特朗普表示对此事不知情。事件涉及俄媒体人员在美境遇，可能给本已紧张的美俄关系增添新的摩擦点。</p>
+  <p class="meta">塔斯社<i>·</i>12:58<a href="https://tass.com/world/2229363" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>白宫拒透露特朗普是否签署涉爱泼斯坦法案</h3>
+  <p class="sum">美国白宫12月3日拒绝透露总统特朗普是否计划签署涉及已故富商爱泼斯坦的新法案，表示将对国会通过的法案开展“评估审查”。该法案在国会通过后引发广泛关注，签署与否成为美国政坛焦点。</p>
+  <p class="meta">中国新闻网<i>·</i>11:00<a href="https://www.chinanews.com.cn/gj/2026/12-04/10742587.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>韩联参议长提名人主张调整韩美联合军演</h3>
+  <p class="sum">韩国联合参谋本部议长提名人表示，在朝鲜、中国、俄罗斯合作加深的背景下，有必要改变韩美联合军演方式。此番表态涉及韩国军事战略与同盟协调，反映东北亚安全格局变化对韩美防务合作的影响。</p>
+  <p class="meta">韩联社<i>·</i>13:28<a href="https://en.yna.co.kr/view/AEN20261204001751315" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>韩国拟十年投入逾100万亿韩元扩建铁路</h3>
+  <p class="sum">韩国交通部门表示，计划未来十年投入超过100万亿韩元（约合756亿美元），用于扩建首尔大都市圈铁路网，并连接各地产业枢纽。该计划旨在提升区域交通连通性与产业布局效率，是韩国大规模基础设施投资的一部分。</p>
+  <p class="meta">36氪<i>·</i>13:09<a href="https://36kr.com/newsflashes/4097457355769095?f=rss" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：经济金融 7 · 政治外交 6 · 科技 4 · 军事安全 3 · 社会民生 1</p>
+<div class="foot"><a href="2026-12-03.html">前一天 2026-12-03</a><a href="archive.html">全部日期</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
