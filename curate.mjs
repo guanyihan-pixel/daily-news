@@ -21,10 +21,11 @@ const RULES = [
   '',
   '选择标准：',
   '1. 只保留具有公共影响力的事件：政策与政治动向、外交与安全、重大经济金融与市场事件、重要科技进展、重大灾害与事故、引发广泛关注的社会事件。',
-  '2. 「国内」指发生在中国大陆及港澳台的事件；其余全部归入「国外」。',
-  '3. 同一事件只保留一条最有代表性的；多家媒体报道同一事件时合并为一条。',
-  '4. 软文、抽奖、广告、活动预告、娱乐八卦、单纯赛事比分不要选。',
-  '5. 每部分最多 10 条，宁缺毋滥。',
+  '2. 「国内」指发生在中国大陆及港澳台的事件，主体必须是中国或与中国直接相关；外国政府、外国公司、国际组织的事，即使由国内媒体报道，也归入「国外」。',
+  '3. 权威性优先：同类事件里优先选中国政府网、新华社、人民日报等官方口径；自媒体解读、股票行情、公司公告优先级最低。',
+  '4. 同一事件只保留一条最有代表性的；多家媒体报道同一事件时合并为一条。',
+  '5. 软文、抽奖、广告、活动预告、娱乐八卦、单纯赛事比分不要选。',
+  '6. 每部分最多 10 条，宁缺毋滥。',
   '',
   '每条输出字段：',
   '- id：候选条目的编号（列表行首数字），必须原样照抄。',
@@ -45,19 +46,27 @@ const CATEGORY_HINTS = [
 ]
 
 /** Copy that is almost always promotional rather than news. */
-const NOISE = /涨停|跌停|ETF|净值|基金|券商晨会|评级|目标价|发布会预告|抽奖|福利|优惠|直播预告|招股|申购|中签|彩票/
+const NOISE = /涨停|跌停|ETF|净值|基金|券商晨会|评级|目标价|发布会预告|抽奖|福利|优惠|直播预告|招股|申购|中签|彩票|午评|收评|早评|盘前|盘中|开盘|收盘|飘绿|飘红|涨超|跌超|涨逾|跌逾|涨幅|跌幅|个股|行情|龙虎榜|概念股|异动|指数集体/
 
 /**
- * Signals that a headline from the mixed 中国新闻网 scroll feed is about China.
- * Only that firehose needs the test: the other feeds already declare a side.
+ * Signals that a headline is about China. Applied headline-first: a summary
+ * mentioning "中国" for context must not drag a foreign story to the domestic
+ * side, which is how Meta and 苹果 pieces used to leak in.
  */
-const CHINA_SIGNAL = /中国|中方|北京|上海|天津|重庆|广东|江苏|浙江|山东|河南|四川|湖北|湖南|福建|安徽|河北|陕西|辽宁|吉林|黑龙江|江西|山西|云南|贵州|广西|海南|甘肃|青海|宁夏|新疆|西藏|内蒙古|香港|澳门|台湾|国务院|中央|全国|习近平|李强|央行|人民币|A股|沪深|阿里|腾讯|百度|字节|华为|小米|蔚来|比亚迪|京东|美团|拼多多|网易|滴滴|宁德时代|中芯|大疆|小红书|微博|知乎|快手|成都|深圳|广州|杭州|南京|武汉|西安|苏州|长沙|合肥|青岛|厦门|宁波|无锡|郑州|济南|福州|昆明|贵阳|南宁|海口|兰州|银川|西宁|乌鲁木齐|拉萨|呼和浩特|沈阳|长春|哈尔滨|石家庄|太原/
+const CHINA_SIGNAL = /中国|中方|我国|国内|全国|国家|中央|国务院|人大|政协|两会|十五五|十四五|北京|上海|天津|重庆|广东|江苏|浙江|山东|河南|四川|湖北|湖南|福建|安徽|河北|陕西|辽宁|吉林|黑龙江|江西|山西|云南|贵州|广西|海南|甘肃|青海|宁夏|新疆|西藏|内蒙古|香港|澳门|台湾|华北|华东|华南|华中|西南|西北|东北|江南|江淮|黄淮|京津冀|长三角|珠三角|成渝|中东部|习近平|李强|政治局|发改委|工信部|商务部|财政部|证监会|央行|人民银行|统计局|卫健委|教育部|交通部|农业农村部|国资委|外汇局|海关总署|应急管理部|市场监管总局|最高人民法院|最高人民检察院|公安部|纪委|反腐|约谈|人民币|A股|沪深|港交所|阿里|腾讯|百度|字节|华为|小米|蔚来|比亚迪|京东|美团|拼多多|网易|滴滴|宁德时代|中芯|大疆|小红书|微博|知乎|快手|成都|深圳|广州|杭州|南京|武汉|西安|苏州|长沙|合肥|青岛|厦门|宁波|无锡|郑州|济南|福州|昆明|贵阳|南宁|海口|兰州|银川|西宁|乌鲁木齐|拉萨|呼和浩特|沈阳|长春|哈尔滨|石家庄|太原/
 
 /**
- * Places and actors that mark a headline as foreign. Used to move a story out
- * of the domestic side when the Chinese firehose carries world news.
+ * Places, actors and companies that mark a headline as foreign. Foreign firms
+ * matter as much as foreign states: "Meta 与苹果关系缓和" is world news even
+ * though it never names a country.
  */
-const FOREIGN_SIGNAL = /美国|美方|俄罗斯|俄军|乌克兰|日本|韩国|朝鲜|印度|巴基斯坦|以色列|伊朗|英国|法国|德国|欧盟|北约|联合国|菲律宾|越南|泰国|尼泊尔|缅甸|叙利亚|土耳其|巴西|阿根廷|墨西哥|加拿大|澳大利亚|新西兰|非洲|欧洲|中东|白宫|五角大楼|路透社|法新社|美联社/
+const FOREIGN_SIGNAL = /美国|美方|美联储|白宫|五角大楼|国会|参议院|众议院|俄罗斯|俄军|俄方|乌克兰|日本|韩国|朝鲜|印度|巴基斯坦|以色列|伊朗|英国|法国|德国|欧盟|北约|联合国|菲律宾|越南|泰国|尼泊尔|缅甸|叙利亚|土耳其|巴西|阿根廷|墨西哥|加拿大|澳大利亚|新西兰|非洲|欧洲|中东|当地时间|海外|塞尔维亚|武契奇|匈牙利|波兰|荷兰|西班牙|意大利|瑞士|瑞典|挪威|丹麦|芬兰|奥地利|比利时|葡萄牙|希腊|埃及|南非|沙特|阿联酋|卡塔尔|伊拉克|阿富汗|印度尼西亚|印尼|马来西亚|新加坡|柬埔寨|蒙古|哈萨克斯坦|智利|秘鲁|委内瑞拉|古巴|哥伦比亚|Meta|苹果|谷歌|微软|OpenAI|英伟达|特斯拉|亚马逊|三星|台积电|高通|波音|空客|路透社|法新社|美联社|彭博社/
+
+/** Editorial weight of a source; official desks outrank aggregators. */
+const SOURCE_AUTHORITY = { 中国政府网: 3, 中国新闻网: 2, 界面新闻: 2 }
+
+/** Officialdom and macro data are what a "重要新闻" digest is expected to lead with. */
+const IMPORTANT = /习近平|李强|政治局|国务院|常务会议|两会|人大|政协|央行|人民银行|降准|降息|LPR|证监会|财政部|发改委|统计局|市场监管总局|CPI|PPI|GDP|PMI|进出口|外贸|十五五|规划|改革|部署|印发|通知|政策|监管|约谈|处罚|反腐|落马|外长|国防部|人民币|汇率|楼市|房地产|就业|物价|粮食|能源/
 
 /** @param {string} text @returns {string} */
 function inferCategory(text) {
@@ -92,8 +101,10 @@ function mergeDuplicates(items) {
   const kept = []
   for (const item of items) {
     const key = titleKey(item.title)
-    const duplicate = kept.find(existing => similarity(titleKey(existing.title), key) > 0.62)
-    if (duplicate === undefined) kept.push(item)
+    const index = kept.findIndex(existing => similarity(titleKey(existing.title), key) > 0.62)
+    // Same event from several desks: keep the one an editor would have picked.
+    if (index === -1) kept.push(item)
+    else if (score(item) > score(kept[index])) kept[index] = item
   }
   return kept
 }
@@ -106,6 +117,8 @@ function score(item) {
   const ageHours = item.timestamp === 0 ? 12 : Math.min(30, Math.max(0, (Date.now() - item.timestamp) / 3_600_000))
   let value = 10 - ageHours / 3
   if (CATEGORY_HINTS.some(hint => hint.pattern.test(item.title))) value += 2
+  if (SOURCE_AUTHORITY[item.source] !== undefined) value += SOURCE_AUTHORITY[item.source] * 1.6
+  if (IMPORTANT.test(item.title)) value += 3
   if (NOISE.test(item.title)) value -= 6
   return value
 }
@@ -302,14 +315,19 @@ async function translateItems(items, log) {
  */
 export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 10, maxCandidates = 45, log = () => {} }) {
   const isDomestic = item => {
+    if (item.pool === 'world' || item.pool === 'tech-en') return false
     const text = `${item.title} ${item.summary}`
-    const foreign = FOREIGN_SIGNAL.test(text)
-    if (item.pool === 'world') return false
-    if (item.pool === 'tech-en') return false
-    if (item.pool === 'cn') return !foreign || CHINA_SIGNAL.test(text)
-    if (item.pool === 'tech-cn') return !foreign || CHINA_SIGNAL.test(text)
-    // mixed: the Chinese firehose, decide by what the headline is about
-    return CHINA_SIGNAL.test(text) && !(foreign && !CHINA_SIGNAL.test(text))
+    // Chinese-language copy is the norm for the domestic desks; English copy is
+    // never a domestic story even when the feed is a Chinese outlet.
+    if (!/[\u4e00-\u9fff]/.test(item.title)) return false
+    // Headline first, summary second: summaries mention 中国 for context and used
+    // to pull foreign stories onto the domestic side.
+    if (CHINA_SIGNAL.test(item.title)) return true
+    if (FOREIGN_SIGNAL.test(item.title)) return false
+    if (CHINA_SIGNAL.test(text)) return true
+    // No China marker and a clear foreign actor: world news carried by a Chinese
+    // desk (Meta, 苹果, 白宫 …). Everything else stays domestic.
+    return !FOREIGN_SIGNAL.test(text)
   }
   const cnPool = items.filter(isDomestic)
   const worldPool = items.filter(item => !isDomestic(item))
