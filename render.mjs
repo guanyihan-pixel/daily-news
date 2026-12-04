@@ -171,6 +171,7 @@ export function renderDay({ digest, date, isToday, archiveHref, previous }) {
   const foot = [
     previous ? `<a href="${esc(previous.href)}">前一天 ${esc(previous.date)}</a>` : '',
     archiveHref ? `<a href="${esc(archiveHref)}">全部日期</a>` : '',
+    '<a href="install.html">装到手机</a>',
     '<span class="right">每天 08:00 云端更新</span>',
   ].filter(Boolean).join('')
 
