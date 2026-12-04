@@ -89,6 +89,7 @@ const STYLE = `
   .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
            background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
   .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
   .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
           color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
   .foot .right { margin-left: auto; }
@@ -173,6 +174,14 @@ export function renderDay({ digest, date, isToday, archiveHref, previous }) {
     '<span class="right">每天 08:00 云端更新</span>',
   ].filter(Boolean).join('')
 
+  const coverage = digest.stats?.coverage
+  const coverageLine = coverage && Object.keys(coverage).length > 0
+    ? `<p class="cover">今日覆盖：${Object.entries(coverage)
+      .sort((left, right) => right[1] - left[1])
+      .map(([name, count]) => `${esc(name)} ${count}`)
+      .join(' · ')}</p>`
+    : ''
+
   return shell({
     title: `${date} 今日要闻`,
     body: `<div class="top">
@@ -182,6 +191,7 @@ export function renderDay({ digest, date, isToday, archiveHref, previous }) {
 </div>
 <div class="wrap">
 ${body}
+${coverageLine}
 <div class="foot">${foot}</div>
 </div>`,
   })
