@@ -25,7 +25,8 @@ const RULES = [
   '3. 权威性优先：同类事件里优先选中国政府网、新华社、人民日报等官方口径；自媒体解读、股票行情、公司公告优先级最低。',
   '4. 同一事件只保留一条最有代表性的；多家媒体报道同一事件时合并为一条。',
   '5. 软文、抽奖、广告、活动预告、娱乐八卦、单纯赛事比分不要选。',
-  '6. 国内最多 10 条、国外最多 15 条；国内宁缺毋滥，重要新闻不够就少给几条，不要拿小事凑数。',
+  '6. 国内最多 10 条、国外最多 20 条；国内宁缺毋滥，重要新闻不够就少给几条，不要拿小事凑数。',
+  '7. 「国外」的选稿重点：美国、欧盟、日本、英国等主要大国的政治外交与军事动向；美联储、欧洲央行、日本央行的货币政策；苹果、英伟达、英特尔、微软、OpenAI、台积电、三星等前沿科技公司的重要进展；俄乌、中东等重大冲突与安全事件。王室绯闻、明星八卦、博览会开幕、旅游推介这类软新闻不选。',
   '',
   '每条输出字段：',
   '- id：候选条目的编号（列表行首数字），必须原样照抄。',
@@ -68,6 +69,12 @@ const SOURCE_AUTHORITY = { 中国政府网: 3, 中国新闻网: 2, 界面新闻:
 /** Officialdom and macro data are what a "重要新闻" digest is expected to lead with. */
 const IMPORTANT = /习近平|李强|政治局|国务院|常务会议|两会|人大|政协|央行|人民银行|降准|降息|LPR|证监会|财政部|发改委|统计局|市场监管总局|CPI|PPI|GDP|PMI|进出口|外贸|十五五|规划|改革|部署|印发|通知|政策|监管|约谈|处罚|反腐|落马|外长|国防部|人民币|汇率|楼市|房地产|就业|物价|粮食|能源/
 
+/** What the world side should lead with: major powers, chip/AI giants, live conflicts. */
+const WORLD_FOCUS = /美国|白宫|美联储|特朗普|欧盟|欧洲央行|日本|日本央行|英国|德国|法国|北约|俄乌|俄罗斯|乌克兰|中东地区|以色列|伊朗|苹果|英伟达|英特尔|微软|OpenAI|谷歌|台积电|三星|特斯拉|亚马逊|半导体|芯片|人工智能|导弹|军演|关税|制裁|央行/
+
+/** World-side soft news: royalty, celebrities, trade fairs — not what a digest leads with. */
+const WORLD_NOISE = /王室|王妃|王子|公主|明星|选美|博览会|旅游|美食|婚礼|名媛|宠物|时装周|论坛|商会|露宿|街头艺术|节庆/
+
 /** @param {string} text @returns {string} */
 function inferCategory(text) {
   for (const hint of CATEGORY_HINTS) if (hint.pattern.test(text)) return hint.category
@@ -94,6 +101,37 @@ function similarity(left, right) {
 }
 
 /**
+ * Longest run of characters two headlines share. Three desks rewriting
+ * "日本即将在北海道部署远程导弹" keep the phrase itself, so a long common
+ * run means one event wearing three different openings.
+ * @param {string} left @param {string} right @returns {number}
+ */
+function longestSharedRun(left, right) {
+  const a = left.replace(/[\s\u3000]+/g, '')
+  const b = right.replace(/[\s\u3000]+/g, '')
+  let best = 0
+  let previous = new Array(b.length + 1).fill(0)
+  for (let i = 1; i <= a.length; i += 1) {
+    const current = new Array(b.length + 1).fill(0)
+    for (let j = 1; j <= b.length; j += 1) {
+      if (a[i - 1] === b[j - 1]) {
+        current[j] = previous[j - 1] + 1
+        if (current[j] > best) best = current[j]
+      }
+    }
+    previous = current
+  }
+  return best
+}
+
+/**
+ * Who a world headline is about, and what it is about. Two desks covering the
+ * same actor's same move ("日本 … 部署远程导弹" three ways) share both.
+ */
+const ENTITY_MENTION = /日本|美国|英国|欧盟|德国|法国|印度|俄罗斯|乌克兰|以色列|伊朗|韩国|朝鲜|土耳其|巴西|加拿大|澳大利亚|特朗普|拜登|黄仁勋|库克|马斯克|奥特曼|英伟达|苹果|英特尔|微软|台积电|三星|谷歌|OpenAI|北约|联合国|美联储|欧洲央行|日本央行/
+const TOPIC_MENTION = /导弹|军演|部署|战争|冲突|袭击|空袭|制裁|关税|出口管制|芯片|半导体|人工智能|AI|听证会|加息|降息|通胀|法案|选举|大选|财报|裁员|反垄断|罢工/
+
+/**
  * Merge near-duplicate headlines, preferring the earliest copy.
  * @param {object[]} items @returns {object[]}
  */
@@ -104,10 +142,18 @@ function mergeDuplicates(items) {
     // Same opening words ("印度央行…" three times) is the same story from one
     // desk, even when the wording diverges too much for the bigram score.
     const head = key.slice(0, 4)
+    const actors = item.title.match(ENTITY_MENTION) ?? []
+    const topics = item.title.match(TOPIC_MENTION) ?? []
     const index = kept.findIndex(existing => {
       const other = titleKey(existing.title)
       if (head.length === 4 && other.slice(0, 4) === head) return true
-      return similarity(other, key) > 0.62
+      if (similarity(other, key) > 0.62) return true
+      if (longestSharedRun(existing.title, item.title) >= 8) return true
+      // Same actor plus same kind of move: one event, several rewrites.
+      if (actors.length === 0 || topics.length === 0) return false
+      const sameActor = actors.some(name => existing.title.includes(name))
+      const sameTopic = topics.some(topic => existing.title.includes(topic))
+      return sameActor && sameTopic
     })
     // Same event from several desks: keep the one an editor would have picked.
     if (index === -1) kept.push(item)
@@ -127,6 +173,10 @@ function score(item) {
   if (SOURCE_AUTHORITY[item.source] !== undefined) value += SOURCE_AUTHORITY[item.source] * 1.6
   if (IMPORTANT.test(item.title)) value += 3
   if (NOISE.test(item.title)) value -= 6
+  if (item.pool === 'world' || item.pool === 'tech-en') {
+    if (WORLD_FOCUS.test(item.title)) value += 2.5
+    if (WORLD_NOISE.test(item.title)) value -= 5
+  }
   return value
 }
 
