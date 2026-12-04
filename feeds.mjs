@@ -19,7 +19,8 @@ import { get as httpsGet } from 'node:https'
  * - `mixed`   a general firehose (中国新闻网滚动); routed per item by keywords
  */
 export const FEEDS = [
-  // —— 国内 ——
+  // —— 国内：权威口径优先（国务院文件） ——
+  { id: 'gov-cn', pool: 'cn', source: '中国政府网', url: 'http://www.gov.cn/pushinfo/v150203/rss.xml' },
   { id: 'chinanews-scroll', pool: 'mixed', source: '中国新闻网', url: 'https://www.chinanews.com.cn/rss/scroll-news.xml' },
   { id: 'chinanews-china', pool: 'cn', source: '中国新闻网', url: 'https://www.chinanews.com.cn/rss/china.xml' },
   { id: 'chinanews-finance', pool: 'cn', source: '中国新闻网', url: 'https://www.chinanews.com.cn/rss/finance.xml' },
@@ -206,7 +207,9 @@ export async function collectFeeds({ hours = 30, timeoutMs = 15000, batchSize = 
       if (seen.has(key)) continue
       seen.add(key)
       const timestamp = item.publishedAt === null ? 0 : Date.parse(item.publishedAt)
-      if (timestamp !== 0 && timestamp < since) continue
+      // Undated items are how archive feeds leak 2022 stories into today's digest.
+      if (timestamp === 0) continue
+      if (timestamp < since) continue
       if (item.title.replace(/\s+/g, '').length < 4) continue
       items.push({
         title: clip(item.title, 160),
