@@ -78,6 +78,27 @@ async function publishedDates() {
   }
 }
 
+/**
+ * Load a hand-picked edition.
+ * @param {string} path @returns {Promise<{sections: {domestic: object[], world: object[]}, llm: {used: boolean, model: string}}>}
+ */
+async function readPicks(path) {
+  const picks = JSON.parse(await readFile(path, 'utf8'))
+  const clean = list => (list ?? []).map(entry => ({
+    id: entry.id ?? entry.title,
+    title: entry.title,
+    summary: entry.summary ?? '',
+    category: entry.category,
+    url: entry.url ?? '',
+    source: entry.source ?? '编辑精选',
+  }))
+  log(`picks: domestic ${clean(picks.domestic).length}, world ${clean(picks.world).length}`)
+  return {
+    sections: { domestic: clean(picks.domestic), world: clean(picks.world) },
+    llm: { used: false, model: 'editor-picks' },
+  }
+}
+
 async function main() {
   const date = today()
   log('date', date)
@@ -92,14 +113,19 @@ async function main() {
 
   const limit = Number(process.env.NEWS_LIMIT ?? 10)
   const worldLimit = Number(process.env.NEWS_LIMIT_WORLD ?? 20)
-  const { sections, llm } = await curate({
-    items,
-    apiKey: process.env.DEEPSEEK_API_KEY,
-    model: process.env.DEEPSEEK_MODEL ?? 'deepseek-chat',
-    limit,
-    worldLimit,
-    log,
-  })
+  // An editor can hand-pick the day (NEWS_PICKS=path/to/picks.json). The rules
+  // remain the default; this is the escape hatch for a day that deserves a
+  // human read rather than a keyword score.
+  const { sections, llm } = process.env.NEWS_PICKS
+    ? await readPicks(process.env.NEWS_PICKS)
+    : await curate({
+      items,
+      apiKey: process.env.DEEPSEEK_API_KEY,
+      model: process.env.DEEPSEEK_MODEL ?? 'deepseek-chat',
+      limit,
+      worldLimit,
+      log,
+    })
   log(`sections: domestic ${sections.domestic.length}, world ${sections.world.length}, llm ${llm.used ? llm.model : 'heuristic'}`)
 
   const digest = {
