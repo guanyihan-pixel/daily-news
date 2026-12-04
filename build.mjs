@@ -128,6 +128,12 @@ async function main() {
     })
   log(`sections: domestic ${sections.domestic.length}, world ${sections.world.length}, llm ${llm.used ? llm.model : 'heuristic'}`)
 
+  const coverage = {}
+  for (const item of [...sections.domestic, ...sections.world]) {
+    const key = item.category || '未分类'
+    coverage[key] = (coverage[key] ?? 0) + 1
+  }
+
   const digest = {
     version: 1,
     date,
@@ -140,6 +146,7 @@ async function main() {
       feedTotal: 18,
       domestic: sections.domestic.length,
       world: sections.world.length,
+      coverage,
     },
     feedErrors: errors,
     sections,
