@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Curation: turn a pile of headlines into two short sections.
  *
  * Preferred path is the DeepSeek chat API (`DEEPSEEK_API_KEY` in the Actions
@@ -29,6 +29,8 @@ const RULES = [
   '7. 「国外」的选稿重点：美国、欧盟、日本、英国等主要大国的政治外交与军事动向；美联储、欧洲央行、日本央行的货币政策；苹果、英伟达、英特尔、微软、OpenAI、台积电、三星等前沿科技公司的重要进展；俄乌、中东等重大冲突与安全事件。王室绯闻、明星八卦、博览会开幕、旅游推介这类软新闻不选。',
   '8. 国家领导人会面、谈判、峰会、通话、联合声明，以及开战、停火、空袭、政变这类重大事件，优先级最高，必须优先入选并排在前面。',
   '9. 硬新闻必收（命中就选，不许以“地方性”“不够典型”为由排除）：元首会晤与联合声明、央行利率决议（加息/降息/降准）、中央文件与部委印发的新规、开战停火空袭政变与重大恐袭、判终身监禁或死刑的重大案件、地震海啸台风等重大灾害。',
+  '10. 严禁用行情稿凑数：指数涨跌、成交额、开盘收盘、个股异动、概念板块、大宗商品报价、酒类等消费品调价、券商评级调整，一律不选，即使候选里有。',
+  '11. 「国内」尽量装满：够 10 条就选 10 条；只有确实不足 8 条时才少给。部委新规、中央文件、重大司法判决、科技突破、重大民生政策优先，不要因为觉得“不够重大”而漏掉。',
   '',
   '每条输出字段：',
   '- id：候选条目的编号（列表行首数字），必须原样照抄。',
@@ -389,7 +391,7 @@ async function translateItems(items, log) {
  * @param {{items: object[], apiKey?: string, model?: string, limit?: number, maxCandidates?: number, log?: (...parts: unknown[]) => void}} options
  * @returns {Promise<{sections: {domestic: CuratedItem[], world: CuratedItem[]}, llm: {used: boolean, model: string, error?: string}}>}
  */
-export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 10, worldLimit = 15, maxCandidates = 45, log = () => {} }) {
+export async function curate({ items, apiKey, model = 'deepseek-chat', limit = 10, worldLimit = 15, maxCandidates = 70, log = () => {} }) {
 /** Terms that can only be about China itself, strong enough to outweigh a foreign actor. */
 const HARD_CHINA = /中国|中方|我国|国务院|习近平|李强|政治局|全国人大|全国政协|海关总署|商务部|财政部|证监会|发改委|工信部|统计局|市场监管总局|人民银行|中央经济/
 
@@ -416,8 +418,10 @@ const HARD_CHINA = /中国|中方|我国|国务院|习近平|李强|政治局|�
   }
   const cnPool = items.filter(isDomestic)
   const worldPool = items.filter(item => !isDomestic(item))
-  const cnCandidates = cnPool.slice(0, maxCandidates)
-  const worldCandidates = worldPool.slice(0, maxCandidates)
+  /** Feed order is arbitrary; show the model the highest-scoring slice. */
+  const ranked = pool => pool.map(item => ({ item, value: score(item) })).sort((a, b) => b.value - a.value).map(entry => entry.item)
+  const cnCandidates = ranked(cnPool).slice(0, maxCandidates)
+  const worldCandidates = ranked(worldPool).slice(0, maxCandidates)
 
   const fallback = async () => {
     const domestic = heuristicSection(cnPool, limit)
