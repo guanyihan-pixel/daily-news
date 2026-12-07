@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-08 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-08 · 共 30 条 · 12-08 00:57 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>20</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中央政治局会议定调2027年经济工作</h3>
+  <p class="sum">中共中央政治局12月7日召开会议，分析研究2027年经济工作，释放重要政策信号。会议提出推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场，为明年经济工作定下基调。</p>
+  <p class="meta">中国新闻网<i>·</i>19:14<a href="https://www.chinanews.com.cn/cj/2026/12-07/10744409.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中俄举行第二十一轮战略安全磋商</h3>
+  <p class="sum">俄罗斯联邦安全会议秘书绍伊古12月7日晚抵京，出席中俄有关机制性会议。中共中央政治局委员、中央外办主任王毅同绍伊古举行中俄第二十一轮战略安全磋商，中共中央政治局委员、中央政法委书记陈文清同其举行中俄执法安全合作机制第十一次会议。</p>
+  <p class="meta">中国新闻网<i>·</i>00:20<a href="https://www.chinanews.com.cn/gn/2026/12-08/10744586.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中俄蒙将举行三国安全事务高级代表会晤</h3>
+  <p class="sum">中国外交部发言人12月7日宣布，中共中央政治局委员、中央外办主任王毅将在北京同俄罗斯联邦安全会议秘书绍伊古、蒙古国家安全委员会秘书宾巴扎尔格勒共同举行中俄蒙三国安全事务高级代表会晤。</p>
+  <p class="meta">中国新闻网<i>·</i>00:20<a href="https://www.chinanews.com.cn/gn/2026/12-08/10744585.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中德举行第九轮外交与安全战略对话</h3>
+  <p class="sum">12月7日，中共中央政治局委员、外交部长王毅在北京同德国外长瓦德富尔举行第九轮中德外交与安全战略对话，就双边关系及共同关心的国际和地区问题交换意见。</p>
+  <p class="meta">中国新闻网<i>·</i>22:58<a href="https://www.chinanews.com.cn/gn/2026/12-07/10744574.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>法国外长巴罗将于12月10日至11日访华</h3>
+  <p class="sum">中国外交部发言人12月7日宣布，应中共中央政治局委员、外交部长王毅邀请，法国欧洲和外交部长巴罗将于12月10日至11日访华，中方介绍了此访期待。</p>
+  <p class="meta">中国新闻网<i>·</i>21:24<a href="https://www.chinanews.com.cn/gn/2026/12-07/10744520.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>中国央行黄金储备连续25个月增持</h3>
+  <p class="sum">中国央行12月7日公布的官方储备资产数据显示，11月末黄金储备报7894万盎司，较10月增加64万盎司，为连续第25个月增持黄金。</p>
+  <p class="meta">中国新闻网<i>·</i>21:16<a href="https://www.chinanews.com.cn/cj/2026/12-07/10744517.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>中国首次为重复使用火箭制定标准</h3>
+  <p class="sum">中国首次为重复使用运载火箭制定标准。重复使用运载火箭是发展新质生产力、建设航天强国的关键基础设施，相关标准的出台有助于规范并推动该领域发展。</p>
+  <p class="meta">界面新闻<i>·</i>22:46<a href="https://www.jiemian.com/article/15418218.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>新能源汽车动力电池拟配“身份证”全链条监管</h3>
+  <p class="sum">新能源汽车动力电池拟配备“身份证”，形成从生产到回收的全链条监管体系，以加强动力电池溯源管理，提升安全与回收利用水平。</p>
+  <p class="meta">中国新闻网<i>·</i>17:16<a href="https://www.chinanews.com.cn/cj/2026/12-07/10744333.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>江西全南一企业被指偷排稀土废液 官方通报</h3>
+  <p class="sum">有网民反映江西赣州全南县一企业涉嫌偷排稀土生产废液，废液经约200米路径汇入桃江。当地生态环境局通报称已成立联合调查组，相关涉嫌人员被控制，偷排行为已被制止，涉案车辆被查扣，将依法依规严肃处理。</p>
+  <p class="meta">界面新闻<i>·</i>22:12<a href="https://www.jiemian.com/article/15418820.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>中国团队揭示大模型自发形成类人“情绪地图”</h3>
+  <p class="sum">中国科学院自动化研究所12月7日发布消息，该所神经计算与脑机交互团队与合作者研究揭示，多模态大语言模型无需任何情绪标签监督，仅凭大规模相似性判断就能自发形成一张类人“情绪地图”。</p>
+  <p class="meta">中国新闻网<i>·</i>21:06<a href="https://www.chinanews.com.cn/sh/2026/12-07/10744498.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>20 条</span></h2>
+  <article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美联储预计12月9日加息25个基点</h3>
+  <p class="sum">据CNBC报道，美联储预计将在12月会议上把基准利率上调25个基点，市场普遍预期此次加息。报道分析了加息对借款人的影响。</p>
+  <p class="meta">CNBC<i>·</i>00:23<a href="https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>以军称哈马斯三名高级指挥官在空袭中丧生</h3>
+  <p class="sum">以色列军方声明称，以方当地时间6日在加沙城发动空袭，除打死哈马斯军事部门负责人纳菲兹·萨比赫外，另有三名高级指挥官在同一次空袭中丧生。</p>
+  <p class="meta">中国新闻网<i>·</i>19:19<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744430.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>泽连斯基访英争取支持 俄乌继续互袭</h3>
+  <p class="sum">乌克兰总统泽连斯基6日访问英国，继续争取欧洲军事支持。同时俄乌双方继续袭击对方境内目标，乌武装部队总司令称已全面评估纵深打击行动，并制定削弱俄军事和经济潜力的目标清单。</p>
+  <p class="meta">中国新闻网<i>·</i>13:37<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744126.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>俄方称俄美乌三方会谈进程陷入停滞</h3>
+  <p class="sum">俄罗斯总统新闻秘书佩斯科夫12月7日表示，为解决乌克兰问题而举行的俄美乌三方会谈进程已陷入停滞，关于新年前举行新一轮会谈尚未达成协议。上一轮会谈11月11日在阿布扎比结束，各方在关键问题上仍存重大分歧。</p>
+  <p class="meta">界面新闻<i>·</i>22:44<a href="https://www.jiemian.com/article/15418860.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>英国将向乌克兰提供新一批“风暴之影”导弹</h3>
+  <p class="sum">英国将向乌克兰提供新一批“风暴之影”巡航导弹，继续加大对乌军事支持力度。</p>
+  <p class="meta">界面新闻<i>·</i>21:32<a href="https://www.jiemian.com/article/15418787.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>沙特利雅得地标建筑遭胡塞武装无人机袭击</h3>
+  <p class="sum">沙特阿拉伯首都利雅得地标性建筑费萨利亚塔当地时间6日遭也门胡塞武装无人机袭击，造成一定财产损失，未造成人员伤亡。</p>
+  <p class="meta">中国新闻网<i>·</i>14:02<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美国拒绝日本增产“爱国者”导弹请求</h3>
+  <p class="sum">据彭博社报道，美国已拒绝日本增产“爱国者”导弹的请求，并优先保障本国库存。</p>
+  <p class="meta">中国新闻网<i>·</i>19:25<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>日本多地议会要求坚持“无核三原则”</h3>
+  <p class="sum">据日本《朝日新闻》报道，自高市早苗政府成立以来，日本多个地方议会接连通过意见书，要求政府坚持“无核三原则”，2026年相关意见书已达280件，创历史新高。</p>
+  <p class="meta">中国新闻网<i>·</i>11:23<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744097.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>索马里拜多阿爆发武装冲突 至少40人死亡</h3>
+  <p class="sum">索马里南部城市拜多阿当地居民和部落长老7日透露，当地时间6日该地区爆发激烈武装冲突，交战双方为索马里联邦政府军队与效忠于前地方领导人的民兵武装，冲突已造成至少40人死亡。</p>
+  <p class="meta">中国新闻网<i>·</i>21:26<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744515.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>美参议院民主党领袖舒默不再寻求2028年连任</h3>
+  <p class="sum">美国民主党参议员查克·舒默12月6日在纽约表示，他将不再寻求2028年竞选连任联邦参议员。</p>
+  <p class="meta">中国新闻网<i>·</i>11:16<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744066.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美股正式开启23小时交易制</h3>
+  <p class="sum">美国股市12月6日正式开启23小时交易制，纳斯达克等主要交易所将交易时间延长至每天23小时、每周5个交易日。</p>
+  <p class="meta">中国新闻网<i>·</i>12:38<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744128.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>美国拟放宽商业火箭发射监管 2035年目标年发射1万次</h3>
+  <p class="sum">美国交通部计划公布两项联邦航空管理局监管规则调整提案，简化商业火箭发射审批流程。美国计划到2035年实现每年1万次获联邦许可的火箭发射，2030年阶段性目标为每年1000次。</p>
+  <p class="meta">36氪<i>·</i>19:35<a href="https://36kr.com/newsflashes/4102070620161287?f=rss" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>伊朗称最高领袖未授权开展核谈判</h3>
+  <p class="sum">伊朗方面表示，最高领袖未授权开展核谈判。</p>
+  <p class="meta">界面新闻<i>·</i>23:01<a href="https://www.jiemian.com/article/15418896.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>伊朗称一油轮在霍尔木兹海峡以东触雷起火</h3>
+  <p class="sum">伊朗方面称，一艘油轮在霍尔木兹海峡以东海域触雷起火。</p>
+  <p class="meta">界面新闻<i>·</i>23:27<a href="https://www.jiemian.com/article/15418948.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>荷兰鹿特丹港氢气管道泄漏起火 部分港区关闭</h3>
+  <p class="sum">荷兰鹿特丹港发生氢气管道泄漏起火事故，部分港区被迫关闭。</p>
+  <p class="meta">界面新闻<i>·</i>23:59<a href="https://www.jiemian.com/article/15418965.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>厄瓜多尔强降雨引发山体滑坡和洪水致多人死亡</h3>
+  <p class="sum">厄瓜多尔西北部强降雨引发山体滑坡和洪水，一处乡村社区的房屋被滑坡掩埋，造成同一家庭至少5名儿童死亡，救援人员救出其他家庭成员。</p>
+  <p class="meta">France 24<i>·</i>23:56<a href="https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>摩洛哥南部客车倾覆致10死45伤</h3>
+  <p class="sum">据当地媒体报道，摩洛哥南部西迪伊夫尼省12月6日发生一起长途客车倾覆事故，造成至少10人死亡、45人受伤，其中21人伤势严重。</p>
+  <p class="meta">中国新闻网<i>·</i>13:38<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744127.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>泰国曼谷及周边7府发布涨潮洪水预警</h3>
+  <p class="sum">泰国国家水资源办公室12月7日发布预警，受泰国湾及南部东北季风影响，12月8日至15日曼谷及周边7个府部分沿河低洼地区可能面临涨潮及河水上涨风险，相关部门需加强监测并做好防洪准备。</p>
+  <p class="meta">中国新闻网<i>·</i>22:56<a href="https://www.chinanews.com.cn/gj/2026/12-07/10744573.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>Meta旗下AI智能体应用Muse登陆欧盟App Store</h3>
+  <p class="sum">Meta旗下AI智能体应用Muse已登陆欧盟地区App Store。该应用今年9月在美国上线，11月进入英国市场，欧盟委员会此前表示Meta已通报其即将发布。</p>
+  <p class="meta">IT之家<i>·</i>22:42<a href="https://www.ithome.com/1/038/299.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>苹果海外推出iPhone分期购买新模式</h3>
+  <p class="sum">苹果已在南非等地区推出购买iPhone的“管理式融资”新模式，未来将扩展至更多市场。参与经销商可能与贷款机构合作提供分期服务，用户逾期不还款可能导致手机部分功能受限。</p>
+  <p class="meta">IT之家<i>·</i>23:13<a href="https://www.ithome.com/1/038/304.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：政治外交 9 · 军事安全 7 · 科技 5 · 社会民生 5 · 经济金融 4</p>
+<div class="foot"><a href="2026-12-07.html">前一天 2026-12-07</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
