@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-10 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-10 · 共 30 条 · 12-10 00:33 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>20</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>香港成立五年规划督导委员会 李家超主持</h3>
+  <p class="sum">香港特区政府12月9日宣布成立“香港五年规划督导委员会”，由行政长官李家超主持，亲自督导和监察《香港特别行政区经济和社会发展第一个五年规划（2026—2030年）》落实进度，统筹跨局跨部门协作，确保规划有效落实。这是香港首次以五年规划形式对接国家发展大局。</p>
+  <p class="meta">中国新闻网<i>·</i>22:41<a href="https://www.chinanews.com.cn/dwq/2026/12-09/10745851.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>上交所：抓紧研究出台更多增量政策 完善稳市机制</h3>
+  <p class="sum">12月9日，上交所召开市场专家座谈会，证券公司、基金公司、保险公司、外资机构及专家学者参会。上交所负责人表示，将落实国务院常务会议要求，按照证监会部署，坚持防风险、强监管、促高质量发展，逆周期调节与改革攻坚两手抓，会同有关方面抓紧研究出台更多增量政策，持续完善资本市场稳市机制。</p>
+  <p class="meta">中国新闻网<i>·</i>21:20<a href="https://www.chinanews.com.cn/cj/2026/12-09/10745796.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>国际调解院与中国政府签署东道国协议</h3>
+  <p class="sum">12月9日，国际调解院东道国协议签署仪式在香港举行，外交部副部长华春莹与国际调解院秘书长郑若骅代表双方签署协议。协议依据《国际调解院公约》特权与豁免条款，为这一全球首个专门以调解方式解决国际争端的政府间国际组织总部落户香港奠定制度和法律基础，助力香港打造国际调解之都。</p>
+  <p class="meta">界面新闻<i>·</i>22:25<a href="https://www.jiemian.com/article/15428308.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>全国生育保险参保达2.6亿人 灵活就业人员纳入</h3>
+  <p class="sum">国家医保局12月9日介绍，28个省份已出台本地生育保险政策文件，23个省份的216个统筹地区将灵活就业人员纳入生育保险覆盖范围，并全面落实由失业保险基金为领取失业保险金人员代缴职工医保（含生育保险）费政策。全国生育保险参保人数达2.6亿人，1至11月生育保险基金支出1243.67亿元。</p>
+  <p class="meta">中国新闻网<i>·</i>19:01<a href="https://www.chinanews.com.cn/gn/2026/12-09/10745674.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>赵乐际在“中立之友小组”议会领导人会议致辞</h3>
+  <p class="sum">应土库曼斯坦国民会议主席古尔马诺娃邀请，全国人大常委会委员长赵乐际12月9日在“中立之友小组”成员国议会领导人第三次会议上发表视频致辞。赵乐际在致辞中阐述中方对多边主义和议会合作的立场，强调支持中立国家在国际事务中发挥更大作用。</p>
+  <p class="meta">中国新闻网<i>·</i>21:55<a href="https://www.chinanews.com.cn/gn/2026/12-09/10745819.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>中央政治局会议研究2027年经济工作</h3>
+  <p class="sum">12月4日，中共中央在中南海召开党外人士座谈会，习近平总书记主持并发表重要讲话。12月7日，总书记又主持召开中央政治局会议，分析研究2027年经济工作，为明年经济政策定调。会议对做好明年经济工作提出明确要求，强调统筹发展和安全，推动经济持续回升向好。</p>
+  <p class="meta">中国新闻网<i>·</i>20:50<a href="https://www.chinanews.com.cn/gn/2026/12-09/10745698.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>南京经开区管委会原常务副主任杨有林被执行死刑</h3>
+  <p class="sum">记者从最高人民法院获悉，经最高法核准，12月9日上午，江苏省常州市中级人民法院依法对罪犯杨有林执行死刑。杨有林原任南京经济技术开发区管委会常务副主任，其案件经依法审理、核准程序后进入执行阶段。</p>
+  <p class="meta">中国新闻网<i>·</i>19:10<a href="https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>中柬“金龙—2026”联合演习落下帷幕</h3>
+  <p class="sum">当地时间12月9日，中国与柬埔寨“金龙—2026”联合演习陆空方向实兵综合演练在柬埔寨磅士卑省王家军联合军官学院顺利完成，随后举行闭幕仪式。此次联演检验了两军协同行动能力，进一步深化中柬两军务实合作。</p>
+  <p class="meta">中国新闻网<i>·</i>19:10<a href="https://www.chinanews.com.cn/gn/2026/12-09/10745707.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>市场监管总局印发电能表计量智慧管理工作指南</h3>
+  <p class="sum">市场监管总局近日印发《电能表计量智慧管理工作指南》，为供电企业开展电能表计量智慧管理、各地市场监管部门实施智慧监管提供工作指引。指南提出探索远程监管、移动监管、预警防控等非现场管理方式，推动电能表计量管理向事前预防、动态管控、闭环处置转变，事关居民电费计量准确。</p>
+  <p class="meta">中国新闻网<i>·</i>21:53<a href="https://www.chinanews.com.cn/cj/2026/12-09/10745723.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>国产多用途直升机AC332完成取证全部适航试飞</h3>
+  <p class="sum">在第十六届中国航展上，航空工业哈飞AC332负责人李生伟12月9日表示，中国自主研制的多用途民用直升机AC332两架原型机已完成取证所需全部适航试验试飞，相关取证文件均获中国民航局批准，预计2027年取得型号合格证。该机型将服务民用运输、应急救援等领域。</p>
+  <p class="meta">中国新闻网<i>·</i>21:28<a href="https://www.chinanews.com.cn/gn/2026/12-09/10745804.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>20 条</span></h2>
+  <article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>普京要求俄军继续打击乌军工综合体和后勤设施</h3>
+  <p class="sum">俄罗斯总统普京12月9日在听取俄武装力量总参谋长格拉西莫夫工作汇报时表示，俄军必须继续打击乌克兰军工综合体以及保障乌军运转的后勤设施。此番表态显示俄方将继续对乌后方目标施压，俄乌冲突短期内难见缓和迹象。</p>
+  <p class="meta">中国新闻网<i>·</i>22:34<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745847.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>阿富汗称对巴基斯坦发动报复性空袭致24人伤亡</h3>
+  <p class="sum">阿富汗国防部12月9日通过社交媒体表示，阿军方8日晚间对巴基斯坦俾路支省努什基地区发动报复性空袭，初步报告称袭击造成24名巴基斯坦情报和军事人员伤亡。此次跨境空袭使两国边境紧张局势进一步升级。</p>
+  <p class="meta">中国新闻网<i>·</i>12:59<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>以色列议会废除司法改革关键法律 内塔尼亚胡承压</h3>
+  <p class="sum">据美国有线电视新闻网报道，以色列议会12月9日以65票赞成、44票反对，通过废除内塔尼亚胡政府司法改革中一项关键法律的法案。此举对内塔尼亚胡构成“双重打击”，其总理职位同时面临挑战，以色列政坛进入关键阶段。</p>
+  <p class="meta">中国新闻网<i>·</i>19:48<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745737.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>以色列正直党与犹太宗教政党签署联合执政协议</h3>
+  <p class="sum">当地时间12月9日，埃森科特领导的以色列正直党与极端正统派犹太教政党圣经犹太教联盟签署联合执政协议。在议会废除司法改革关键法律、内塔尼亚胡面临挑战的背景下，新的执政联盟组合正在成形，以色列政局走向受到关注。</p>
+  <p class="meta">界面新闻<i>·</i>21:20<a href="https://www.jiemian.com/article/15428250.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>以官员称以黎将于10日举行新一轮军事层级会谈</h3>
+  <p class="sum">当地时间12月9日，以色列方面援引一名以官员表态称，以色列与黎巴嫩将于10日通过视频会议举行新一轮军事层级会谈。在以黎边境紧张持续的背景下，双方军事层面接触受到关注。</p>
+  <p class="meta">中国新闻网<i>·</i>20:26<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745748.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>加拿大央行将基准隔夜利率上调至2.75%</h3>
+  <p class="sum">加拿大央行12月9日宣布将基准隔夜利率上调至2.75%。这是加拿大货币政策的最新调整，反映其对通胀与经济形势的判断，将对加元汇率、房贷利率及北美金融市场产生直接影响。</p>
+  <p class="meta">界面新闻<i>·</i>22:46<a href="https://www.jiemian.com/article/15428354.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>韩国执政党提出弹劾最高法院院长动议</h3>
+  <p class="sum">韩国执政党共同民主党12月9日联合祖国革新党等政党，共同提出针对大法院（最高法院）院长曹喜大的弹劾动议案。此举加剧韩国行政与司法部门之间的紧张关系，后续国会表决进程受到关注。</p>
+  <p class="meta">中国新闻网<i>·</i>20:28<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745709.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>日本自民党总部及首相官邸遇袭案被告获刑15年</h3>
+  <p class="sum">据日本《朝日新闻》报道，东京地方法院12月9日对向日本自民党总部投掷燃烧瓶并开车冲撞首相官邸的被告人臼田敦伸作出判决，判处其15年监禁。该案因针对日本政治中枢，曾引发对政要安保的广泛讨论。</p>
+  <p class="meta">中国新闻网<i>·</i>20:27<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745706.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>日本广岛发生枪击案致两人死亡</h3>
+  <p class="sum">综合日媒报道，日本广岛市当地时间12月9日发生一起枪击事件，已造成两名男子死亡。案件涉及自制枪支，引发日本社会对治安和枪支管控问题的担忧。</p>
+  <p class="meta">中国新闻网<i>·</i>21:18<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745791.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>日本多个机场值机系统故障 大量航班取消</h3>
+  <p class="sum">当地时间12月9日下午，包括东京羽田机场在内的日本多个机场安检及登机口相关系统出现故障，造成当日大量航班取消。多家航空公司系统受影响，超百架次航班取消，旅客出行受到较大影响。</p>
+  <p class="meta">中国新闻网<i>·</i>21:50<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745818.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美2027财年国防授权法案删除“战争部”更名条款</h3>
+  <p class="sum">美国国会两党谈判代表12月8日公布拨款规模达1.15万亿美元的2027财年《国防授权法案》妥协版本，其中显示共和党政府寻求从法律上把国防部正式更名为“战争部”的条款已被删除。法案文本仍需国会两院表决通过。</p>
+  <p class="meta">中国新闻网<i>·</i>13:01<a href="https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>特朗普助手电邮美联储理事 施压要求降息</h3>
+  <p class="sum">据CNBC报道，特朗普助手娜塔莉·哈普向美联储理事发送电子邮件，传达特朗普对利率的看法并要求降息。报道称这显示总统正加大力度试图影响美联储决策，美联储独立性议题再度引发关注。</p>
+  <p class="meta">CNBC<i>·</i>23:29<a href="https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>美众院情报委员会将就中国间谍风险质询黄仁勋</h3>
+  <p class="sum">据CNBC报道，英伟达首席执行官黄仁勋将于本周四出席美国众议院情报委员会的闭门机密听证会，众院情报委员会主席克劳福德将就中国间谍风险等问题向其施压。此事涉及美国对华科技出口管制与安全审查。</p>
+  <p class="meta">CNBC<i>·</i>00:15<a href="https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>谷歌推出个人AI助手Gemini Minis</h3>
+  <p class="sum">当地时间12月9日，谷歌宣布推出Gemini Minis人工智能助手，采用团块状外观，可协助用户处理日常任务，并可在Google Workspace各款应用中使用。用户输入简单提示词即可将任务交给AI处理，标志谷歌正式入局个人AI助手赛道。</p>
+  <p class="meta">IT之家<i>·</i>23:01<a href="https://www.ithome.com/1/039/541.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>谷歌推出企业版Gemini智能体 支持OpenAI等模型</h3>
+  <p class="sum">谷歌12月9日在全球正式推出面向企业的Gemini智能体，除谷歌模型外还可调用OpenAI和Anthropic的模型。该智能体可在云端处理多步骤任务，嵌入Workspace并连接Microsoft 365、Salesforce、Slack等企业软件，员工关闭电脑后仍可继续工作。</p>
+  <p class="meta">IT之家<i>·</i>22:08<a href="https://www.ithome.com/1/039/527.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>谷歌首台商用本地量子计算机将进驻麻省理工</h3>
+  <p class="sum">谷歌12月9日宣布将在麻省理工学院新建的量子系统实验室部署首台商用本地量子计算机，由谷歌量子AI负责建造、部署和维护，预计明年启动安装。这是谷歌量子AI首次在外部部署量子计算系统，将供顶尖研究人员使用。</p>
+  <p class="meta">IT之家<i>·</i>22:22<a href="https://www.ithome.com/1/039/531.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>谷歌研究：13台量子计算机协同理论上21秒破解比特币私钥</h3>
+  <p class="sum">谷歌量子AI团队12月8日发布研究论文称，通过量子网络连接13台容错量子计算机，理论上可将破解比特币所用椭圆曲线私钥的时间缩短至约21秒，并将交易确认前遭量子攻击的成功概率从61.4%提高至96.6%。该研究引发对加密货币安全性的讨论。</p>
+  <p class="meta">IT之家<i>·</i>21:09<a href="https://www.ithome.com/1/039/513.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>英特尔预测2027年全球PC市场消费量下降约10%</h3>
+  <p class="sum">英特尔全球财务与投资者关系副总裁皮策12月8日表示，持续上涨的内存价格是PC市场疲软的重要原因，公司看不到短期内缓解迹象。英特尔预计2027年全球PC市场消费量同比下降约10%，继2026年下降约12%后连续两年两位数下滑。</p>
+  <p class="meta">IT之家<i>·</i>22:52<a href="https://www.ithome.com/1/039/539.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>马克龙宣布新建8座核反应堆 重振法国核电</h3>
+  <p class="sum">法国总统马克龙本周宣布新建8座核反应堆，其中两座选址于1977年曾发生致命抗议的核电站场址。报道称，在1973年石油危机推动下，法国与核电的关系历经大规模抗议和切尔诺贝利事故仍延续至今，马克龙押注法国继续青睐原子能。</p>
+  <p class="meta">France 24<i>·</i>00:10<a href="https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>德调查人员确认北溪爆炸案乌克兰破坏者身份</h3>
+  <p class="sum">据塔斯社报道，德国调查人员在汉堡高等法院听证会上读出涉嫌参与“北溪”天然气管道爆炸案的乌克兰破坏者姓名。该案涉及欧洲关键能源基础设施遭破坏，调查进展受到多方关注。</p>
+  <p class="meta">塔斯社<i>·</i>21:09<a href="https://tass.com/world/2231969" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：政治外交 7 · 科技 7 · 军事安全 6 · 经济金融 5 · 社会民生 5</p>
+<div class="foot"><a href="2026-12-09.html">前一天 2026-12-09</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
