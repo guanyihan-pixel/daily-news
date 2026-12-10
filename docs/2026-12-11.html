@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-11 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-11 · 共 30 条 · 12-11 01:21 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>20</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>中央经济工作会议定调明年财政货币政策</h3>
+  <p class="sum">中央经济工作会议12月9日至10日在北京举行。会议指出，做好明年经济工作，要实施更加积极有效的财政政策、适度宽松的货币政策。会议还就把握若干重大问题、扩大对外开放等作出部署，释放稳增长、稳预期信号。</p>
+  <p class="meta">中国新闻网<i>·</i>22:50<a href="https://www.chinanews.com.cn/cj/2026/12-10/10746558.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>习近平出席中央经济工作会议并发表重要讲话</h3>
+  <p class="sum">中央经济工作会议12月9日至10日在北京举行，中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。会议总结今年经济工作，部署明年任务，指出我国经济稳健前行，动能向新、结构向优态势更趋明显。</p>
+  <p class="meta">中国新闻网<i>·</i>21:02<a href="https://www.chinanews.com.cn/gn/2026/12-10/10746454.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>商务部就美涉华法案答问：坚决反对长臂管辖</h3>
+  <p class="sum">就美国国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本，中国商务部新闻发言人12月10日晚答记者问时表示，美方泛化国家安全、滥用出口管制、滥施“长臂管辖”，中方对此强烈不满、坚决反对。</p>
+  <p class="meta">中国新闻网<i>·</i>23:51<a href="https://www.chinanews.com.cn/cj/2026/12-10/10746586.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>商务部回应欧盟“多元化欧盟”一揽子方案</h3>
+  <p class="sum">就欧盟发布“多元化欧盟”一揽子方案，中国商务部新闻发言人12月10日晚答记者问时表示，中方将密切关注、持续评估欧方相关工具推进情况及对中方影响，并将坚决维护自身正当权益。</p>
+  <p class="meta">中国新闻网<i>·</i>23:52<a href="https://www.chinanews.com.cn/cj/2026/12-10/10746587.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>王毅会见慕尼黑安全会议主席伊辛格</h3>
+  <p class="sum">12月10日，中共中央政治局委员、外交部长王毅在北京会见慕尼黑安全会议主席伊辛格。双方就国际安全形势和中欧关系等议题交换意见。</p>
+  <p class="meta">中国新闻网<i>·</i>00:26<a href="https://www.chinanews.com.cn/gn/2026/12-11/10746605.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>中央财政安排5.23亿元支持牧区越冬</h3>
+  <p class="sum">财政部会同农业农村部下达中央财政农业生产防灾救灾资金5.23亿元，重点支持内蒙古、西藏、青海等8个牧区省区开展越冬饲草料储备，对购买、调运饲草料给予适当补助，助力畜牧业生产平稳越冬。</p>
+  <p class="meta">中国新闻网<i>·</i>19:48<a href="https://www.chinanews.com.cn/sh/2026/12-10/10746404.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>海南万宁发布暴雨红色预警 学校停课</h3>
+  <p class="sum">海南省万宁市气象台12月10日19时27分将暴雨橙色预警升级为红色。受对流云团影响，和乐镇过去12小时降雨量达232毫米，预计未来6小时多个乡镇仍将有30至80毫米降水，相关镇区各级各类学校停课。</p>
+  <p class="meta">中国新闻网<i>·</i>21:40<a href="https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>湖北发布农业低温雨雪冰冻灾害风险预警</h3>
+  <p class="sum">湖北省气象局、省农业农村厅12月10日联合发布农业低温雨雪冰冻灾害风险预警，预计13日至16日全省将出现低温雨雪冰冻天气，过程雨雪量大、极端气温低、冰冻时间长，对设施农业、油菜、露地蔬菜和畜禽水产等有不利影响。</p>
+  <p class="meta">中国新闻网<i>·</i>19:59<a href="https://www.chinanews.com.cn/sh/2026/12-10/10746415.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>广州出台首部跨境电商地方性促进法规</h3>
+  <p class="sum">广州市人大常委会12月10日发布《广州市跨境电子商务促进条例》，这是广州获批建设跨境电商综合试验区十年来出台的首部跨境电商领域地方性促进法规，为行业规范发展提供制度保障。</p>
+  <p class="meta">中国新闻网<i>·</i>23:42<a href="https://www.chinanews.com.cn/cj/2026/12-10/10746577.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>天津推进老年人意定监护制度落地</h3>
+  <p class="sum">天津市民政局表示，天津正探索建立老年人意定监护实施机制，明确“确认条件、选定监护人”“签订书面《意定监护协议》”“选择公证或见证路径”三步办理路径，以应对失能失智老人面临的现实难题。</p>
+  <p class="meta">中国新闻网<i>·</i>23:41<a href="https://www.chinanews.com.cn/gn/2026/12-10/10746576.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>20 条</span></h2>
+  <article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美联储加息25个基点 利率升至4%至4.25%</h3>
+  <p class="sum">北京时间12月10日凌晨，美国联邦储备委员会在货币政策会议后宣布，将联邦基金利率目标区间上调25个基点，至4%至4.25%。市场关注后续紧缩路径及对全球金融市场的传导影响。</p>
+  <p class="meta">中国新闻网<i>·</i>16:04<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746165.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美国11月CPI环比下降0.1% 同比涨3.7%</h3>
+  <p class="sum">美国劳工部12月10日发布数据，11月消费者价格指数环比下降0.1%，同比上涨3.7%。该数据在美联储加息后公布，成为判断后续货币政策走向的重要参考。</p>
+  <p class="meta">中国新闻网<i>·</i>23:56<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746604.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>王毅同法国外长巴罗举行会谈</h3>
+  <p class="sum">12月10日，中共中央政治局委员、外交部长王毅在北京同法国外长巴罗举行会谈。双方就中法关系、中欧合作及共同关心的国际和地区问题交换意见。</p>
+  <p class="meta">中国新闻网<i>·</i>01:05<a href="https://www.chinanews.com.cn/gn/2026/12-11/10746607.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>普京：发展对华关系是俄外交优先方向</h3>
+  <p class="sum">俄罗斯总统普京12月10日在“年度盘点”活动中回答新华社记者提问时表示，发展对华关系是俄罗斯外交优先方向。他还高度评价中国国家主席习近平在组织三方峰会中发挥的作用。</p>
+  <p class="meta">中国新闻网<i>·</i>19:47<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746402.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>普京称泽连斯基可赴莫斯科举行会晤</h3>
+  <p class="sum">俄罗斯总统普京12月10日表示，如果乌克兰总统泽连斯基希望举行会晤，可以前往莫斯科，俄方将确保其安全。普京在年度盘点活动中还就俄乌冲突、俄美关系与北约关系等议题作出表态，但未给出结束冲突的时间表。</p>
+  <p class="meta">中国新闻网<i>·</i>20:36<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746441.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>乌军袭击俄塔甘罗格致14死 百余人受伤</h3>
+  <p class="sum">据塔斯社报道，乌克兰对俄罗斯塔甘罗格发动袭击，死亡人数升至14人，另有9人失踪，伤者增至101人，救援人员仍在搜救。俄方称将继续对乌国防和后勤设施实施报复性打击。</p>
+  <p class="meta">塔斯社<i>·</i>00:59<a href="https://tass.com/politics/2233205" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>以色列政坛或变局 内塔尼亚胡面临下台压力</h3>
+  <p class="sum">以色列看守政府总理内塔尼亚胡被要求腾出议会办公室，艾森科特领导的新政府即将接受信任投票。以色列政坛可能迎来变局，内塔尼亚胡的总理职位进入倒计时。</p>
+  <p class="meta">中国新闻网<i>·</i>20:41<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746445.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>韩国国会通过最高法院院长弹劾动议案</h3>
+  <p class="sum">韩国国会12月10日表决通过弹劾大法院（最高法院）院长曹喜大的动议案，曹喜大当晚被暂停职务，等候宪法法院审理并作出最终裁决。该案由执政党共同民主党主导发起。</p>
+  <p class="meta">中国新闻网<i>·</i>00:26<a href="https://www.chinanews.com.cn/gj/2026/12-11/10746606.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美国会公布2027财年国防授权法案妥协版</h3>
+  <p class="sum">美国国会12月8日晚公布拨款规模达1.15万亿美元的2027财年国防授权法案妥协版本。该法案含涉华消极条款，中国商务部已就此表示强烈不满和坚决反对。</p>
+  <p class="meta">中国新闻网<i>·</i>15:59<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746181.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>美众议院通过法案禁止高官买卖股票</h3>
+  <p class="sum">美国众议院12月9日以296票赞成、126票反对通过法案，禁止国会议员、总统、副总统和最高法院大法官购买股票，以回应选民对高级官员利用内幕信息交易的担忧。</p>
+  <p class="meta">中国新闻网<i>·</i>15:56<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746188.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>北海道民众集会反对日本推进“战时体制”</h3>
+  <p class="sum">围绕日本政府谋求突破“无核三原则”等动向，日本多地持续举行抗议集会，数万名民众联合签名反对。北海道和平团体与民众8日晚集会，反对在陆上自卫队上富良野驻屯地部署“25式高速滑翔弹”。</p>
+  <p class="meta">中国新闻网<i>·</i>16:55<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746286.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>印度特伦甘纳邦尼帕病毒已致5人死亡</h3>
+  <p class="sum">印度南部特伦甘纳邦卫生部门12月9日通报，该邦累计报告6例尼帕病毒感染确诊病例，其中5人死亡，1人正在接受治疗。当地正加强监测和防控。</p>
+  <p class="meta">中国新闻网<i>·</i>17:08<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746244.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>英伟达补交季报 黄仁勋将再赴国会山</h3>
+  <p class="sum">英伟达延迟提交季度财报后股价上涨，公司称此举消除了“最坏情形”。但首席执行官黄仁勋仍面临调查压力，将再次前往国会山就相关问题接受问询。</p>
+  <p class="meta">CNBC<i>·</i>23:41<a href="https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>谷歌三星合作智能眼镜在美韩上市</h3>
+  <p class="sum">谷歌与三星电子联合推出的智能眼镜12月10日正式上市，首发市场为美国和韩国。整机重约41克，内置谷歌Gemini人工智能助手，支持语音交互、实时翻译、导航及视觉识别，美国市场起售价395美元。</p>
+  <p class="meta">IT之家<i>·</i>23:04<a href="https://www.ithome.com/1/040/182.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>欧洲央行加码AI风险审查 聚焦银行信贷敞口</h3>
+  <p class="sum">欧洲央行正加强对银行人工智能行业风险敞口的评估，重点关注数据中心贷款等信贷敞口及应对黑客攻击的准备情况。数据显示，截至第二季度末，狭义定义的人工智能相关贷款规模为620亿欧元，占银行企业信贷总敞口的1.2%。</p>
+  <p class="meta">36氪<i>·</i>20:16<a href="https://36kr.com/newsflashes/4106357734426372?f=rss" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>欧盟峰会12月议程删除追加援乌资金议题</h3>
+  <p class="sum">据塔斯社报道，欧盟12月16日布鲁塞尔领导人会议议程已删除追加乌克兰资金议题，会议将缩减为一天。此举反映欧盟内部在对乌援助问题上的分歧。</p>
+  <p class="meta">塔斯社<i>·</i>00:46<a href="https://tass.com/world/2233197" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>鲁比奥称泽连斯基对特朗普“不知感恩”</h3>
+  <p class="sum">美国国务卿鲁比奥称乌克兰总统泽连斯基对特朗普政府的支持“不知感恩”，并对结束俄乌冲突的谈判前景作出悲观评估。泽连斯基则称不确定特朗普的立场，并指责美方对基辅施压多于对莫斯科。</p>
+  <p class="meta">CNBC<i>·</i>00:30<a href="https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>英国暂停向厄立特里亚公民发放访客签证</h3>
+  <p class="sum">英国内政部12月10日宣布，暂停向厄立特里亚公民签发访客签证，以施压厄方配合接收遣返移民。这是英国首次针对单一国家实施全覆盖访客签证暂停措施。</p>
+  <p class="meta">中国新闻网<i>·</i>23:55<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746602.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>英国起诉一名涉嫌为伊朗从事间谍活动男子</h3>
+  <p class="sum">英国检方12月9日表示，一名拥有英国和伊朗双重国籍的男子涉嫌受伊朗境内人员指使，在英国针对外交部工作人员开展间谍活动，当天出庭并被控触犯英国国家安全法律。</p>
+  <p class="meta">中国新闻网<i>·</i>13:18<a href="https://www.chinanews.com.cn/gj/2026/12-10/10746087.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>亚美尼亚与阿塞拜疆就飞地问题达成政治协议</h3>
+  <p class="sum">亚美尼亚总理帕什尼扬表示，亚美尼亚与阿塞拜疆已就边境飞地问题达成政治协议。此前帕什尼扬称，双方边境不应存在飞地或外飞地。</p>
+  <p class="meta">塔斯社<i>·</i>22:11<a href="https://tass.com/world/2233099" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：政治外交 13 · 经济金融 7 · 社会民生 4 · 军事安全 4 · 科技 2</p>
+<div class="foot"><a href="2026-12-10.html">前一天 2026-12-10</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
