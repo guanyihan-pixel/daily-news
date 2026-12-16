@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-17 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-17 · 共 30 条 · 12-17 00:26 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>20</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>习近平结束出席G20迈阿密峰会返回北京</h3>
+  <p class="sum">当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开美国迈阿密返回北京。峰会期间，习近平发表重要讲话，并会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩及德国、英国、法国领导人。</p>
+  <p class="meta">中国新闻网<i>·</i>23:06<a href="https://www.chinanews.com.cn/gn/2026/12-16/10750060.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中美元首一年四次会晤，习近平出席特朗普晚宴</h3>
+  <p class="sum">当地时间12月15日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴。这是中美元首今年第四次会晤，双方就中美关系及共同关心的问题交换意见。</p>
+  <p class="meta">中国新闻网<i>·</i>22:12<a href="https://www.chinanews.com.cn/gn/2026/12-16/10750045.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>习近平对高校思想政治工作作出重要指示</h3>
+  <p class="sum">国家主席习近平就高校思想政治工作作出重要指示，强调高校思想政治工作关系培养什么人、怎样培养人、为谁培养人的根本问题，要求加强和改进新时代高校思想政治工作。</p>
+  <p class="meta">中国新闻网<i>·</i>18:20<a href="https://www.chinanews.com.cn/gn/2026/12-16/10749876.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>甘肃会宁5.8级地震后近2万件救灾物资调出</h3>
+  <p class="sum">据中国地震台网测定，12月14日5时13分甘肃白银市会宁县发生5.8级地震，震源深度10公里。地震发生后，近2万件救灾物资从储备库调出运往灾区，当地正开展抢险救援和群众安置工作。</p>
+  <p class="meta">中国新闻网<i>·</i>21:35<a href="https://www.chinanews.com.cn/gn/2026/12-16/10750031.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>工信部通报26款APP涉诈，15款被约谈</h3>
+  <p class="sum">据工信微报消息，公安机关通报显示，26款APP被不法分子利用实施电信网络诈骗活动，15款被约谈。主管部门要求相关互联网服务提供者按反电信网络诈骗法承担风险防控责任，及时整改，整改不到位的将依法处理。</p>
+  <p class="meta">中国新闻网<i>·</i>18:12<a href="https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>国内首例海底超大直径盾构机原位拆解在青岛完成</h3>
+  <p class="sum">承担青岛胶州湾第二隧道部分海底掘进任务的超大直径盾构机“海天号”，16日在海平面下近百米施工现场完成拆解。这是国内首个海底超大直径盾构机原位拆解案例，标志中国长距离海底隧道建设技术取得新突破。</p>
+  <p class="meta">中国新闻网<i>·</i>21:05<a href="https://www.chinanews.com.cn/cj/2026/12-16/10749993.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>海南洋浦国际集装箱枢纽港扩建一阶段交工</h3>
+  <p class="sum">海南洋浦国际集装箱枢纽港扩建工程一阶段16日交工，新增年通过能力300万标箱。该工程将服务海南自贸港建设和西部陆海新通道等国家战略。</p>
+  <p class="meta">中国新闻网<i>·</i>21:29<a href="https://www.chinanews.com.cn/cj/2026/12-16/10750017.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>四川部署医保“十五五”任务，长护险覆盖全部统筹区</h3>
+  <p class="sum">四川省政府新闻办16日举行发布会，介绍“十五五”时期医疗保障事业发展目标及重点任务，涉及全民参保、待遇保障、医保基金监管和便民服务等方面，并将推动长期护理保险覆盖全部统筹区。</p>
+  <p class="meta">中国新闻网<i>·</i>19:42<a href="https://www.chinanews.com.cn/sh/2026/12-16/10749943.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>浙皖闽赣四省边际城市发布条例协同应对气象灾害</h3>
+  <p class="sum">浙皖闽赣四省边际城市16日发布条例，协同应对气象灾害，破解长期存在的防灾“断档”难题。条例以法治方式推动跨区域气象灾害监测预警和应急联动。</p>
+  <p class="meta">中国新闻网<i>·</i>21:07<a href="https://www.chinanews.com.cn/gn/2026/12-16/10749997.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中央宣讲团在澳门宣讲二十届五中全会精神</h3>
+  <p class="sum">12月15日至16日，学习贯彻党的二十届五中全会精神中央宣讲团在澳门特区为中央驻澳机构和中资企业代表、澳门特区管治团队及社会各界代表进行两场宣讲，并赴政府综合服务中心调研交流。</p>
+  <p class="meta">中国新闻网<i>·</i>22:07<a href="https://www.chinanews.com.cn/dwq/2026/12-16/10750022.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>20 条</span></h2>
+  <article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>特朗普称泽连斯基不想达成协议，乌克兰问题主导G20</h3>
+  <p class="sum">G20峰会期间，乌克兰战争成为主导议题，但最终宣言未提及乌克兰问题，引发欧洲领导人不满。美国总统特朗普表示，他认为泽连斯基不想达成结束战争的协议。</p>
+  <p class="meta">France 24<i>·</i>22:07<a href="https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>马克龙回应特朗普：想要和平的是乌克兰</h3>
+  <p class="sum">法国总统马克龙在与泽连斯基会面后回应特朗普，称“如果有一个国家想要和平，那就是乌克兰”，反驳特朗普关于泽连斯基不想达成协议的言论。马克龙还表示，乌方盟友计划今冬加快向乌克兰交付防空系统。</p>
+  <p class="meta">France 24<i>·</i>22:26<a href="https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>俄乌交换战俘进入第二天，双方各换502人</h3>
+  <p class="sum">俄乌战俘交换进入第二天，双方各交换502名战俘。美国总统特使威特科夫和库什纳前往白俄罗斯观察交换。俄方称年底前双方还计划各交换约700名军人。</p>
+  <p class="meta">塔斯社<i>·</i>22:43<a href="https://tass.com/politics/2236343" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>日本推进修订“安保三文件”，多方反对松动无核三原则</h3>
+  <p class="sum">日本政府计划本月完成修订“安保三文件”，是否坚持“无核三原则”成为焦点。日本长崎包括核爆受害者团体在内的71个民间组织发表联合声明，反对为“无核三原则”设置例外规定，并反对日本拥有核动力潜艇。</p>
+  <p class="meta">中国新闻网<i>·</i>21:26<a href="https://www.chinanews.com.cn/gj/2026/12-16/10750024.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>日本在野党批高市扩军：肆意扩军是亡国之路</h3>
+  <p class="sum">日本首相高市早苗宣布拟将2027财年起5年的防卫预算总额定为约66.3万亿日元。日本共产党书记局长小池晃批评称，这是未明确财源的肆意扩军，是一条亡国之路。</p>
+  <p class="meta">中国新闻网<i>·</i>09:54<a href="https://www.chinanews.com.cn/gj/2026/12-16/10749474.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>印度西孟加拉邦煤矿爆炸已致18人遇难，约40人被困</h3>
+  <p class="sum">印度媒体16日报道，东部西孟加拉邦煤矿13日晚发生爆炸事故，已造成至少18人遇难，约40名矿工仍被困井下。救援工作仍在进行。</p>
+  <p class="meta">中国新闻网<i>·</i>16:30<a href="https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>美国四州联合起诉OpenAI、Anthropic、谷歌等AI公司</h3>
+  <p class="sum">美国四名州检察长联合提起联邦诉讼，指控OpenAI、Anthropic、谷歌、Meta等AI企业明知产品存在安全隐患仍推进研发，要求法院暂时叫停新一代AI模型的训练和开发。诉讼由两名共和党籍和两名民主党籍州检察长共同发起。</p>
+  <p class="meta">IT之家<i>·</i>20:10<a href="https://www.ithome.com/1/043/119.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>谷歌推出最强网络安全AI模型Titanium</h3>
+  <p class="sum">谷歌发布其最强网络安全AI模型Titanium，将仅向少数合作伙伴开放，并通过其收购的网络安全公司向客户提供相关能力。此举正值竞争对手实验室评估AI被用于黑客攻击的风险。</p>
+  <p class="meta">CNBC<i>·</i>00:00<a href="https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>苹果将Siri高级AI功能与iCloud+订阅绑定</h3>
+  <p class="sum">苹果将最先进的Siri AI功能使用权限与付费iCloud+订阅绑定，通过现有服务业务为AI变现开辟新途径，同时对Siri AI使用设置上限。</p>
+  <p class="meta">CNBC<i>·</i>22:58<a href="https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>OpenAI上市前寻求扩大信贷额度，遭部分银行抵制</h3>
+  <p class="sum">据路透社报道，OpenAI寻求在IPO前获得更多信贷支持，但遭部分银行抵制。该公司今年3月曾将循环信贷额度增至约52亿美元。部分银行担忧投资者对长期不盈利企业的谨慎情绪，不愿进一步增加对OpenAI的风险敞口。</p>
+  <p class="meta">IT之家<i>·</i>23:32<a href="https://www.ithome.com/1/043/180.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>大众批准奥迪投资40亿美元在美国佐治亚州建厂</h3>
+  <p class="sum">大众汽车集团监事会一致批准奥迪在美国佐治亚州建设制造工厂，投资约40亿美元，年产能约20万辆，创造约4500个就业岗位。奥迪目前在美国销售车辆全部依赖进口，每年面临约10亿欧元关税负担。</p>
+  <p class="meta">IT之家<i>·</i>20:31<a href="https://www.ithome.com/1/043/135.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>波兰总统：拦截乌克兰上空导弹可能使波兰卷入冲突</h3>
+  <p class="sum">波兰总统纳夫罗茨基表示，北约不会批准在乌克兰上空拦截导弹的提议，此举可能使波兰卷入与俄罗斯的冲突。他还排除了向乌克兰部署波兰军队的可能性。</p>
+  <p class="meta">塔斯社<i>·</i>22:24<a href="https://tass.com/world/2236329" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>马克龙：乌欧联合研发的Freya拦截弹2027年初首次测试</h3>
+  <p class="sum">法国总统马克龙表示，乌克兰与欧洲联合研发的Freya拦截弹将于2027年初进行首次测试，旨在保护乌克兰城市免受俄罗斯弹道导弹袭击。</p>
+  <p class="meta">France 24<i>·</i>23:49<a href="https://www.france24.com/en/video/20261216-what-is-europe-s-freya-missile-system-for-ukraine" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>欧盟在西非萨赫勒地区发起安全与防务倡议</h3>
+  <p class="sum">欧盟15日宣布在西非萨赫勒地区发起安全与防务倡议，向毛里塔尼亚、乍得等国提供安全与防务援助。</p>
+  <p class="meta">中国新闻网<i>·</i>07:59<a href="https://www.chinanews.com.cn/gj/2026/12-16/10749402.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>韩美拟明年初宣布战时作战指挥权移交目标年份</h3>
+  <p class="sum">韩国国防部表示，韩美计划在明年初举行的韩美安保会议（SCM）上宣布战时作战指挥权移交的目标年份。</p>
+  <p class="meta">韩联社<i>·</i>23:11<a href="https://en.yna.co.kr/view/AEN20261216011400315" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>勒庞在法国大选前等待关键法院裁决</h3>
+  <p class="sum">法国极右翼领导人勒庞在明年总统选举前等待关键法院裁决。多数民调显示她很有希望赢得选举，但她因挪用欧洲议会资金两次被判有罪，正寻求推翻定罪。</p>
+  <p class="meta">France 24<i>·</i>23:48<a href="https://www.france24.com/en/video/20261216-le-pen-awaits-key-court-ruling-ahead-of-french-vote" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>澳大利亚最大连锁超市Woolworths遭大规模网络攻击</h3>
+  <p class="sum">澳大利亚最大连锁超市Woolworths本月遭遇两次网络攻击，悉尼门店货架出现空缺，系统恢复仍在进行中。超市方面称攻击为“犯罪性网络攻击”。</p>
+  <p class="meta">France 24<i>·</i>23:25<a href="https://www.france24.com/en/video/20261216-australian-retailer-woolworths-hit-by-huge-cyber-attack" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>南美一国家一口气与两国断交</h3>
+  <p class="sum">南美一国家宣布与两个国家断交，引发地区外交震动。</p>
+  <p class="meta">中国新闻网<i>·</i>09:54<a href="https://www.chinanews.com.cn/gj/2026/12-16/10749472.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>美国四州起诉OpenAI、Meta、SpaceX等公司涉AI安全</h3>
+  <p class="sum">美国四个州的检察长联合起诉Anthropic、OpenAI、Meta、SpaceX、Alphabet等公司，要求强制独立安全监督并保护举报人，指控这些公司明知产品存在安全隐患仍推进研发。</p>
+  <p class="meta">CNBC<i>·</i>22:37<a href="https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>欧洲每日LNG进口量接近历史最高</h3>
+  <p class="sum">截至12月14日，欧洲地下储气库填充率为57.16%，欧洲每日液化天然气进口量已接近历史最高水平。</p>
+  <p class="meta">塔斯社<i>·</i>21:39<a href="https://tass.com/economy/2236287" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：政治外交 10 · 社会民生 6 · 科技 5 · 军事安全 5 · 经济金融 4</p>
+<div class="foot"><a href="2026-12-16.html">前一天 2026-12-16</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
