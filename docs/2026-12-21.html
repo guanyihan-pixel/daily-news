@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-21 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-21 · 共 30 条 · 12-21 00:44 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>20</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>两部门调度部署低温雨雪冰冻灾害防范应对</h3>
+  <p class="sum">12月20日上午，国家防灾减灾救灾委员会办公室、应急管理部组织专题会商，视频调度安徽、湖北、湖南、广西等省份，部署低温雨雪冰冻灾害防范应对工作。会商指出，本轮中东部雨雪天气趋于结束，但部分省份保交通安全通畅、保电力供应及次生灾害防范等任务依然繁重。</p>
+  <p class="meta">界面新闻<i>·</i>21:02<a href="https://www.jiemian.com/article/15467848.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>王毅在泉州会见吉尔吉斯斯坦外长</h3>
+  <p class="sum">12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。双方就双边关系及共同关心的议题交换意见。</p>
+  <p class="meta">中国新闻网<i>·</i>22:59<a href="https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>王毅在泉州会见乌兹别克斯坦外长</h3>
+  <p class="sum">12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。此次会晤是中国—中亚外长第七次会晤期间的双边活动之一。</p>
+  <p class="meta">中国新闻网<i>·</i>22:58<a href="https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>商务部：2027年把扩大内需和就业优先摆在突出位置</h3>
+  <p class="sum">商务部表示，2027年要把实施扩大内需战略和就业优先战略摆在突出位置，推动消费扩容提质。相关部署着眼于稳定经济增长、扩大国内需求并促进就业。</p>
+  <p class="meta">界面新闻<i>·</i>22:14<a href="https://www.jiemian.com/article/15467937.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>韩文秀：地方隐性债务2028年底前清零</h3>
+  <p class="sum">中央财办分管日常工作的副主任、中央农办主任韩文秀在北京举行的第18届中国经济年会上表示，要扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债。地方政府隐性债务于2028年底之前清零，地方政府融资平台于2027年6月底之前退出。</p>
+  <p class="meta">中国新闻网<i>·</i>21:00<a href="https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>市场监管总局发布700项重要国家标准</h3>
+  <p class="sum">市场监管总局（国家标准委）批准发布700项重要国家标准及国家标准化指导性技术文件，其中强制性国家标准21项、推荐性国家标准614项、指导性技术文件65项。标准涉及高新技术、产业发展、安全生产和百姓生活等领域，将在推动产业高质量发展、提升生活品质、保障生命财产安全等方面发挥作用。</p>
+  <p class="meta">中国新闻网<i>·</i>18:07<a href="https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>甘肃会宁震区搭建完成2200套板房</h3>
+  <p class="sum">据会宁“12·14”地震抗震救灾前方指挥部，截至20日18时，会宁5.8级地震震区已设置79个集中安置点，搭建完成2200套板房，入住群众2608人。安置点水电暖厕到位，物资分发和干部包点工作同步落实。</p>
+  <p class="meta">中国新闻网<i>·</i>23:23<a href="https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>黑龙江对哈尔滨宰销濒死病猪问题提级调查</h3>
+  <p class="sum">黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查。该事件涉及病死猪屠宰销售，引发社会关注，调查进展受到关注。</p>
+  <p class="meta">中国新闻网<i>·</i>17:04<a href="https://www.chinanews.com.cn/sh/2026/12-20/10752012.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>全球首条无FMM技术8.6代AMOLED生产线点亮</h3>
+  <p class="sum">12月20日，全球首条搭载无FMM（ViP）技术的第8.6代AMOLED生产线在安徽合肥点亮。该生产线采用无精细金属掩模版技术，被视为显示面板制造工艺的重要进展。</p>
+  <p class="meta">中国新闻网<i>·</i>21:37<a href="https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>中国红外望远镜半分钟内响应伽马暴</h3>
+  <p class="sum">位于青海冷湖赛什腾山的中山大学80厘米红外望远镜，在收到中法天文卫星伽马暴警报后15秒内开始获取近红外数据，并在约20秒内响应中国天关卫星警报。团队在近红外J、K波段捕捉到两次伽马暴余辉，填补了北天近红外快速观测空白。</p>
+  <p class="meta">中国新闻网<i>·</i>21:14<a href="https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>20 条</span></h2>
+  <article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>乌军再次袭击克里米亚大桥</h3>
+  <p class="sum">乌克兰方面20日袭击连接俄罗斯与克里米亚的大桥，导致交通暂时中断。该桥是乌方关键军事目标，此前已多次遭袭。此次袭击发生在美方斡旋的三天停火安排之前。</p>
+  <p class="meta">France 24<i>·</i>18:45<a href="https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>胡塞武装称将袭击沙特所有红海港口</h3>
+  <p class="sum">也门胡塞武装军事发言人萨雷亚19日发表声明称，包括吉达港在内的沙特阿拉伯所有红海沿岸港口将成为其打击目标。这一表态加剧红海航运安全担忧。</p>
+  <p class="meta">中国新闻网<i>·</i>12:05<a href="https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美媒称情报评估伊朗或策划袭击华盛顿高官</h3>
+  <p class="sum">美国有线电视新闻网19日报道，多份情报显示伊朗可能正在制定计划，考虑使用化学武器、生物武器甚至“脏弹”袭击华盛顿特区的高级官员。相关评估引发美方安全关注。</p>
+  <p class="meta">中国新闻网<i>·</i>19:16<a href="https://www.chinanews.com.cn/gj/2026/12-20/10752062.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>伊朗德黑兰省发生两辆汽车爆炸事件</h3>
+  <p class="sum">据伊朗媒体20日报道，德黑兰省马拉德地区发生两辆汽车爆炸事件，造成人员伤亡。伊朗方面称事件造成两人死亡，其中一人为附近私营企业经理，另一人为该企业司机，事故原因正在调查。</p>
+  <p class="meta">中国新闻网<i>·</i>19:54<a href="https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>日本新版“安保三文件”引发民众抗议</h3>
+  <p class="sum">日本政府日前通过新版“安保三文件”，随后日本多地民众举行集会，抗议政府扩大军事力量、增加防卫开支，呼吁将更多财政资源用于民生。相关争议聚焦扩军与增税对民生的挤压。</p>
+  <p class="meta">中国新闻网<i>·</i>10:49<a href="https://www.chinanews.com.cn/gj/2026/12-20/10751867.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>日本将在冲绳新建雷达基地</h3>
+  <p class="sum">日本计划在冲绳新建雷达基地。此举被视为日本强化西南方向警戒监视能力的一部分，相关部署动向受到关注。</p>
+  <p class="meta">界面新闻<i>·</i>21:01<a href="https://www.jiemian.com/article/15467847.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>美参议院确认百余名特朗普提名官员</h3>
+  <p class="sum">美国参议院20日确认了总统特朗普提名的100多名行政部门官员，共和党赶在明年1月失去参议院控制权前加快填补职位。民主党方面尚未公开应对策略。</p>
+  <p class="meta">France 24<i>·</i>22:28<a href="https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>法国称挫败针对政界人士和媒体的袭击图谋</h3>
+  <p class="sum">法国内政部长表示，法国当局挫败了一起针对政治人物和媒体机构的袭击图谋。相关调查正在进行，安全部门加强了对潜在目标的防范。</p>
+  <p class="meta">France 24<i>·</i>21:44<a href="https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>法国以恐怖罪名起诉两名涉袭图谋青少年</h3>
+  <p class="sum">法国检方以恐怖主义罪名起诉两名青少年，他们涉嫌策划袭击包括极左翼“不屈法国”党总部在内的目标。司法消息人士披露了这一进展。</p>
+  <p class="meta">France 24<i>·</i>23:35<a href="https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>以色列特拉维夫爆发反新政府示威</h3>
+  <p class="sum">以色列中部城市特拉维夫19日晚爆发大规模反对新政府的示威活动，造成43名以色列警察受伤，另有45名抗议者被捕。示威反映以色列国内对新政府的争议。</p>
+  <p class="meta">中国新闻网<i>·</i>15:08<a href="https://www.chinanews.com.cn/gj/2026/12-20/10751927.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>贝鲁特真主党支持者遭枪击至少1人死亡</h3>
+  <p class="sum">贝鲁特发生针对真主党支持者的枪击事件，至少1人死亡。事发时真主党支持者正从反对黎巴嫩当局的大规模抗议活动返回，局势紧张。</p>
+  <p class="meta">France 24<i>·</i>23:37<a href="https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>真主党支持者在贝鲁特举行反政府抗议</h3>
+  <p class="sum">数千名真主党支持者20日在贝鲁特举行数周来最大规模的反政府示威，黎巴嫩真主党与当局之间的权力斗争加剧。抗议活动使当地安全形势受到关注。</p>
+  <p class="meta">NPR<i>·</i>21:41<a href="https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>真主党领导人要求黎巴嫩驱逐美国大使</h3>
+  <p class="sum">真主党领导人纳伊姆·卡西姆称美国大使米歇尔·伊萨煽动内乱、试图挑起军队与民众冲突，要求黎巴嫩当局将其驱逐。相关言论加剧黎美关系紧张。</p>
+  <p class="meta">塔斯社<i>·</i>21:50<a href="https://tass.com/world/2238491" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>古巴总统警告入侵者将遭“地狱般”反击</h3>
+  <p class="sum">古巴总统承诺任何入侵者都将面临“地狱般”的反击。此前CNN报道称美国高级军官正计划可能在古巴采取的军事行动，相关表态使美古紧张关系受到关注。</p>
+  <p class="meta">塔斯社<i>·</i>21:58<a href="https://tass.com/world/2238493" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美军在东太平洋再打击“贩毒船”</h3>
+  <p class="sum">美军18日在东太平洋打击一艘所谓“贩毒船”，美军南方司令部发言人证实有三人在此次打击中幸存。报道称美军此类行动累计已致至少256人死亡。</p>
+  <p class="meta">中国新闻网<i>·</i>08:48<a href="https://www.chinanews.com.cn/gj/2026/12-20/10751840.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>伊拉克附近海域油轮遭无人机袭击</h3>
+  <p class="sum">英国海事机构报告称，伊拉克附近海域一艘油轮遭袭。据路透社报道，两艘油轮在伊拉克巴士拉港转运石油时遭无人机袭击，相关安全风险上升。</p>
+  <p class="meta">塔斯社<i>·</i>22:32<a href="https://tass.com/world/2238499" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>伊拉克附近海域一油轮遭不明物体撞击受损</h3>
+  <p class="sum">伊拉克附近海域一艘油轮遭不明物体撞击受损。事件发生在中东航运敏感区域，具体原因和损失情况仍在核实。</p>
+  <p class="meta">界面新闻<i>·</i>22:50<a href="https://www.jiemian.com/article/15467972.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>OpenAI被曝融资条件趋严贷款期限缩短</h3>
+  <p class="sum">据金融时报报道，由于亏损和支出膨胀，OpenAI面临更严苛的融资条件，贷款期限由5年缩短至3年。公司计划到2030年在芯片、算力和基础设施方面投入6000亿美元，预计今年亏损约450亿美元。</p>
+  <p class="meta">IT之家<i>·</i>19:19<a href="https://www.ithome.com/1/044/808.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>英伟达发文回应Anthropic限制AI研究</h3>
+  <p class="sum">英伟达官方账号发文称“试图限制研究让我们感到困惑”，并配发黄仁勋此前受访视频，强调开源对AI研究和创新的重要性。马斯克在帖下留言表示赞同。此前Anthropic宣布限制AI研究。</p>
+  <p class="meta">IT之家<i>·</i>22:45<a href="https://www.ithome.com/1/044/836.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>微软提前至2027年底迁移混合密码体系</h3>
+  <p class="sum">微软宣布将面向全球的关键产品和服务迁移至混合密码体系的目标时间从2029年提前至2027年底，以应对AI加速的密码分析风险。混合密码将经典算法与后量子密码并用，以增强数据保护。</p>
+  <p class="meta">IT之家<i>·</i>17:52<a href="https://www.ithome.com/1/044/787.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：军事安全 12 · 政治外交 7 · 科技 6 · 社会民生 3 · 经济金融 2</p>
+<div class="foot"><a href="2026-12-20.html">前一天 2026-12-20</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
