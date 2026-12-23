@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-24 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-24 · 共 30 条 · 12-24 00:38 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>20</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>国务院批复河北等9省区市自然保护地整合优化方案</h3>
+  <p class="sum">国务院近日批复河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案，要求各地坚持保护优先、科学规划，妥善处理历史遗留问题，确保自然保护地体系稳定运行。</p>
+  <p class="meta">中国政府网<i>·</i>01:00<a href="https://www.gov.cn/zhengce/content/202612/content_7089568.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>发改委向民企推介46个投资项目 总投资1931亿元</h3>
+  <p class="sum">国家发改委民营经济发展局围绕基础设施、制造业、服务业等领域，向民营企业公开推介第五批46个投资项目，预计总投资1931亿元，计划引入民间资本268亿元，旨在拓宽民间投资渠道。</p>
+  <p class="meta">中国新闻网<i>·</i>22:00<a href="https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>习近平主席重要讲话为澳门发展指明方向</h3>
+  <p class="sum">新华社报道，习近平主席重要讲话为澳门发展指明方向，澳门各界表示将把握机遇、勇担当，凝心聚力向未来，推动澳门更好融入国家发展大局。</p>
+  <p class="meta">中国新闻网<i>·</i>20:59<a href="https://www.chinanews.com.cn/gn/2026/12-23/10753737.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>习近平主席重要讲话凝聚香港各界奋进力量</h3>
+  <p class="sum">新华社报道，习近平主席重要讲话凝聚香港各界奋进力量，香港各界表示将落实好五年规划，开创高质量发展新局面，积极融入国家发展大局。</p>
+  <p class="meta">中国新闻网<i>·</i>18:40<a href="https://www.chinanews.com.cn/gn/2026/12-23/10753612.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>国务院食安办部署元旦春节期间食品安全工作</h3>
+  <p class="sum">国务院食安办印发通知，要求各地食安办提高政治站位，加强统筹协调，会同相关部门针对性部署元旦、春节期间食品安全工作，强化全链条监管合力，确保群众度过平安祥和的节日。</p>
+  <p class="meta">中国新闻网<i>·</i>18:18<a href="https://www.chinanews.com.cn/gn/2026/12-23/10753647.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>山西新绛一化工企业发生爆炸 处置正在进行</h3>
+  <p class="sum">12月23日22时10分左右，山西新绛县经济技术开发区德鑫化工有限公司发生爆炸，现场伴随较大火势与浓烟，周围多个建筑窗户被震碎，当地消防应急部门调集周边救援力量赶赴现场处置。</p>
+  <p class="meta">中国新闻网<i>·</i>00:27<a href="https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>首个藏语底层全链路适配大模型新版完成研发</h3>
+  <p class="sum">西藏大学与北京智谱华章科技有限公司联合研发的“阳光清言V1.0”迎来全新版本升级，完成阳光清言V1.0-flash版本研发，这是首个藏语底层全链路适配大模型。</p>
+  <p class="meta">中国新闻网<i>·</i>22:08<a href="https://www.chinanews.com.cn/gn/2026/12-23/10753718.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>三名中外航天员天外归来首次亮相</h3>
+  <p class="sum">神舟二十三号飞行任务乘组航天员返回地球后首次公开亮相，其中包括中国载人航天工程首位外籍航天员，三名中外航天员分享了在轨驻留和联合飞行的经历与感受。</p>
+  <p class="meta">中国新闻网<i>·</i>21:53<a href="https://www.chinanews.com.cn/gn/2026/12-23/10753788.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>债券通“南向通”正式辐射澳门债券市场</h3>
+  <p class="sum">澳门金融管理局表示，债券通“南向通”正式辐射澳门债券市场，进一步拓宽澳门债券市场投资者基础、提升二级市场活跃度，助力澳门现代金融业发展。</p>
+  <p class="meta">中国新闻网<i>·</i>20:56<a href="https://www.chinanews.com.cn/cj/2026/12-23/10753740.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>重庆市委原副书记、市政府原市长胡衡华被“双开”</h3>
+  <p class="sum">经中共中央批准，中央纪委国家监委对第二十届中央委员，重庆市委原副书记、市政府原市长胡衡华严重违纪违法问题进行了立案审查调查，决定给予其开除党籍和公职处分。</p>
+  <p class="meta">中国新闻网<i>·</i>18:25<a href="https://www.chinanews.com.cn/gn/2026/12-23/10753631.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>20 条</span></h2>
+  <article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>与特朗普通话后 泽连斯基预计乌克兰将获新一批防空弹药</h3>
+  <p class="sum">据路透社报道，乌克兰总统泽连斯基表示，在与美国总统特朗普通话后，乌克兰预计将在近期获得新一批关键防空弹药，以应对俄军持续袭击。</p>
+  <p class="meta">中国新闻网<i>·</i>14:15<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753454.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>泽连斯基：俄军对乌克兰发动大规模袭击</h3>
+  <p class="sum">乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。</p>
+  <p class="meta">中国新闻网<i>·</i>17:02<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753628.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡</h3>
+  <p class="sum">巴基斯坦军方12月23日对阿富汗境内的“巴基斯坦塔利班”目标发动空袭，巴方称打死19名“恐怖分子”。阿富汗方面表示，此次空袭造成30多名平民伤亡。</p>
+  <p class="meta">中国新闻网<i>·</i>17:33<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753635.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>日本新“安保三文件”为扩军备战猛踩油门</h3>
+  <p class="sum">日本政府18日召开内阁会议，正式通过新修订的《国家安全保障战略》等“安保三文件”。新版文件在安全观念、经济基础和军事战略三个层面同时转向，释放出值得高度警惕的危险信号。</p>
+  <p class="meta">中国新闻网<i>·</i>16:48<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>特朗普与以色列新总理首次会晤 谈伊朗加沙</h3>
+  <p class="sum">当地时间12月22日，美国总统特朗普与以色列新任总理艾森科特举行首次面对面会谈，双方讨论了伊朗、加沙等问题，特朗普还收到一份特殊礼物。</p>
+  <p class="meta">中国新闻网<i>·</i>13:16<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753385.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>维森特·索托出任菲律宾副总统</h3>
+  <p class="sum">菲律宾国会参众两院12月23日分别通过决议，确认参议员维森特·索托出任副总统，接替此前遭弹劾定罪并被免职的莎拉·杜特尔特。</p>
+  <p class="meta">中国新闻网<i>·</i>16:44<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753558.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>韩国计划将央行等174家机构迁离首都</h3>
+  <p class="sum">韩国政府12月23日公布第二轮公共机构向地方迁移计划，韩国银行、大韩贸易投资振兴公社等174家机构将搬离首尔迁往地方城市，迁移工作预计于2027年下半年启动。</p>
+  <p class="meta">中国新闻网<i>·</i>16:43<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>特朗普未明确是否签署AI芯片出口管制法案</h3>
+  <p class="sum">美国总统特朗普被问及是否会签署收紧对华先进AI芯片出口管制的两党法案时表示“拭目以待”。此前有报道称，特朗普警告相关立法可能引发“大规模贸易战”。</p>
+  <p class="meta">CNBC<i>·</i>00:04<a href="https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>ASML计划游说反对针对英伟达的美国AI芯片法案</h3>
+  <p class="sum">荷兰光刻机巨头ASML正推动反对美国一项可能限制其在中国销售和维护部分芯片制造设备的立法，该法案主要针对英伟达等AI芯片企业。</p>
+  <p class="meta">CNBC<i>·</i>00:24<a href="https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>英伟达今年投资至少700亿美元 参与148轮融资</h3>
+  <p class="sum">据CNBC报道，英伟达2026年投入至少700亿美元，主要投向AI热潮中的企业，并参与148轮企业融资，较2025年的97轮大幅增长，巩固了其作为行业芯片供应商及核心融资引擎的地位，被称为“AI央行”。</p>
+  <p class="meta">IT之家<i>·</i>20:09<a href="https://www.ithome.com/1/046/558.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美国10年期国债收益率升破5.02%</h3>
+  <p class="sum">美国10年期国债收益率升破5.02%，投资者评估美联储偏好的通胀指标，该数据高于预期，显示通胀仍处高位。</p>
+  <p class="meta">CNBC<i>·</i>00:05<a href="https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美国11月新屋销售降至四年多低点</h3>
+  <p class="sum">美国11月新屋销售环比下降11.1%，降至四年多来最低水平，显示高利率环境下美国房地产市场持续承压。</p>
+  <p class="meta">CNBC<i>·</i>00:29<a href="https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>以军宣布打死一名哈马斯军事指挥人员</h3>
+  <p class="sum">据以色列媒体报道，以色列国防军12月22日宣布，打死巴勒斯坦伊斯兰抵抗运动（哈马斯）军事分支的指挥官穆罕默德·萨拉赫·阿里·艾迪。</p>
+  <p class="meta">中国新闻网<i>·</i>14:27<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753462.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美军称在加勒比海打击“贩毒船” 已致2人死亡</h3>
+  <p class="sum">美军南方司令部12月22日发布声明称，美军“西半球联合特遣部队”当天在加勒比海对一艘沿“既定贩毒路线”航行的快艇发动打击，已致两人死亡。</p>
+  <p class="meta">中国新闻网<i>·</i>13:32<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753419.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>胡塞武装称沙特空袭也门萨那附近四处工业设施</h3>
+  <p class="sum">胡塞武装报告称，沙特对也门萨那附近四处工业设施发动空袭，其中一处设施遇袭造成三名平民受伤。</p>
+  <p class="meta">塔斯社<i>·</i>23:20<a href="https://tass.com/world/2240133" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>巴西就1964年军政府时期9名中国公民遭迫害正式道歉</h3>
+  <p class="sum">巴西高等军事法院和司法与公共安全部12月22日在巴西利亚就9名中国公民于1964年遭军政府逮捕、监禁并于次年被驱逐一事，向9名受害者及其家人正式道歉，并向中国驻巴西大使递交道歉文书。</p>
+  <p class="meta">中国新闻网<i>·</i>13:26<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753398.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>法国2027年总统选举提前至4月举行</h3>
+  <p class="sum">法国爱丽舍宫12月23日宣布，法国2027年总统选举两轮投票提前至4月11日和25日举行，以避免第二轮投票安排在五一劳动节游行次日。</p>
+  <p class="meta">France 24<i>·</i>00:23<a href="https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>菲律宾坎拉翁火山喷发风险上升 警戒级别升至3级</h3>
+  <p class="sum">菲律宾火山地震研究所12月22日晚将中部坎拉翁火山警戒级别由2级上调至3级，警告火山岩浆活动加剧，岩浆喷发风险上升，可能对周边社区构成生命威胁。</p>
+  <p class="meta">中国新闻网<i>·</i>14:51<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753475.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>世界气象组织：厄尔尼诺现象预计明年1月达峰</h3>
+  <p class="sum">世界气象组织12月22日表示，当前厄尔尼诺现象预计将于2027年1月左右达到峰值，随后逐渐减弱，但其对全球气候的影响将持续至2027年。</p>
+  <p class="meta">中国新闻网<i>·</i>14:49<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753435.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>马拉多纳死亡案宣判：6名医护人员获刑 最高10年</h3>
+  <p class="sum">据英国广播公司等外媒报道，阿根廷一法院12月22日公布足球名宿迭戈·马拉多纳死亡案件6名被告的判罚，6名医护人员获刑，最高被判10年。</p>
+  <p class="meta">中国新闻网<i>·</i>16:44<a href="https://www.chinanews.com.cn/gj/2026/12-23/10753607.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：政治外交 10 · 军事安全 6 · 社会民生 5 · 科技 5 · 经济金融 4</p>
+<div class="foot"><a href="2026-12-23.html">前一天 2026-12-23</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
