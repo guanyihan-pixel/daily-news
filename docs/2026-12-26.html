@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-26 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-26 · 共 28 条 · 12-26 00:33 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>18</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中共中央政治局召开民主生活会 习近平主持并讲话</h3>
+  <p class="sum">中共中央政治局召开民主生活会，习近平主持会议并发表重要讲话。会议围绕加强政治建设、改进工作作风等主题开展对照检查与批评和自我批评，强调以严实作风推动党中央决策部署落实。</p>
+  <p class="meta">中国新闻网<i>·</i>21:30<a href="https://www.chinanews.com.cn/gn/2026/12-25/10755021.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>商务部：美拟签出口管制法案 中方必将坚决反制</h3>
+  <p class="sum">就美国拟签署《2026年出口管制现代化法案》，中国商务部新闻发言人25日答记者问时表示，中方必将坚决反制，坚定维护国家主权、安全、发展利益。该法案将限制中国获取先进计算芯片等关键技术。</p>
+  <p class="meta">中国新闻网<i>·</i>22:14<a href="https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>证监会与央行等会商 将谋划出台更多增量政策</h3>
+  <p class="sum">据中国证监会25日消息，证监会主席吴清近日带队赴中国人民银行、国务院国资委、国家金融监管总局，与主要负责人就完善资本市场稳市机制、深化投融资综合改革等深入交流。下一步各方将谋划出台更多增量政策。</p>
+  <p class="meta">中国新闻网<i>·</i>22:10<a href="https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>央行发布多用途预付卡新规 记名卡限额5000元</h3>
+  <p class="sum">中国人民银行25日发布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》，自2027年6月1日起施行。办法规定单张记名预付卡资金限额不超过5000元，不记名卡不超过1000元，预付卡不得具备透支功能，记名卡可挂失、可赎回。</p>
+  <p class="meta">IT之家<i>·</i>17:53<a href="https://www.ithome.com/1/047/644.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>生态环境部等四部门印发县城黑臭水体治理攻坚行动计划</h3>
+  <p class="sum">生态环境部联合住房城乡建设部、水利部、农业农村部等部门印发《县城黑臭水体治理攻坚行动计划》。计划聚焦县城建成区黑臭水体，明确治理目标、重点任务和保障措施，推动水环境质量持续改善。</p>
+  <p class="meta">中国新闻网<i>·</i>18:26<a href="https://www.chinanews.com.cn/gn/2026/12-25/10754890.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>国家邮政局就安全管理等问题约谈中通快递</h3>
+  <p class="sum">国家邮政局25日就中通快递相关经营机构存在协议客户安全管理不严格、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求迅速排查整改隐患、健全寄递流程信息管控措施，切实保障消费者合法权益。中通表示将严格落实监管要求。</p>
+  <p class="meta">中国新闻网<i>·</i>18:53<a href="https://www.chinanews.com.cn/gn/2026/12-25/10754934.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中组部通知要求元旦春节期间走访慰问困难党员</h3>
+  <p class="sum">中共中央组织部近日下发通知，要求各级党组织在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动，体现党中央的关心关怀，帮助解决实际困难，把温暖送到基层。</p>
+  <p class="meta">中国新闻网<i>·</i>20:25<a href="https://www.chinanews.com.cn/gn/2026/12-25/10755001.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>“深海一号”携“蛟龙”号起航执行大洋101航次</h3>
+  <p class="sum">据自然资源部消息，“深海一号”船携“蛟龙”号载人潜水器25日从深圳起航，执行中国大洋101航次科学考察任务，赴中印度洋开展深海典型生境和生态环境综合调查。</p>
+  <p class="meta">中国新闻网<i>·</i>22:09<a href="https://www.chinanews.com.cn/gn/2026/12-25/10754965.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>水利部会商部署黄河封河期防凌工作</h3>
+  <p class="sum">截至12月25日10时，黄河干流封河长度630.8千米，封河过程总体平稳，未发生较大险情。水利部会商指出，本年度凌汛期冷空气活动可能偏多，冰凌易在河道狭窄处形成冰塞、冰坝，防凌形势复杂严峻，要求加强监测预警和应急处置。</p>
+  <p class="meta">中国新闻网<i>·</i>17:13<a href="https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>国务院安委办、应急管理部调度岁末年初安全防范</h3>
+  <p class="sum">12月25日上午，国务院安委办、应急管理部视频调度岁末年初安全防范工作，要求各地各部门紧盯重点行业领域和薄弱环节，强化隐患排查整治，坚决防范遏制重特大事故发生，确保群众安全过节。</p>
+  <p class="meta">中国新闻网<i>·</i>17:28<a href="https://www.chinanews.com.cn/gn/2026/12-25/10754829.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>18 条</span></h2>
+  <article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>俄乌圣诞停火首日互指违规 双方各称对方违约数百次</h3>
+  <p class="sum">俄乌为期48小时的圣诞停火于当地时间24日生效。停火首日前线大部分地区相对平静，但双方均指责对方违反停火协议：乌方记录俄方超百次违规，俄方称乌方违规346次。这是计划在节日期间实施的三次停火中的第一次，结束战争的谈判仍陷僵局。</p>
+  <p class="meta">中国新闻网<i>·</i>11:21<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754637.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>特朗普称将通过北约向乌克兰提供“爱国者”拦截弹</h3>
+  <p class="sum">美国总统特朗普24日表示，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统拦截弹，相关费用由北约承担。此举正值俄乌圣诞停火期间，双方互相指责对方违反停火协议。</p>
+  <p class="meta">中国新闻网<i>·</i>11:27<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754655.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>芬兰就领空被侵犯召见俄大使 称击落疑似俄巡航导弹</h3>
+  <p class="sum">芬兰外交部25日召见俄罗斯大使，就本周发生的“严重且异常”的领空侵犯事件提出交涉。芬兰战机此前击落一个疑似俄罗斯Kh-101巡航导弹的物体，芬兰总统称该物体“极有可能”是携带爆炸物的俄巡航导弹。北约秘书长吕特称此举是俄乌战争的“危险”后果。</p>
+  <p class="meta">France 24<i>·</i>22:42<a href="https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>日本内阁通过2027财年预算案 防卫费13.3891万亿日元创新高</h3>
+  <p class="sum">日本内阁会议25日通过2027财年预算案，其中防卫费达13.3891万亿日元，连续第15年创下新高。预算显示日本将进一步谋求远程打击能力，鼓吹“新型作战方式”。高市早苗政府强军扩武动向持续引发日本国内多方批评和反对。</p>
+  <p class="meta">中国新闻网<i>·</i>13:20<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>日本民众在首相官邸前集会 反对修宪扩军</h3>
+  <p class="sum">日本政府24日敲定强化海上保安能力的新方针，包括更新高性能巡逻船、扩大无人机等无人装备使用等。首相高市早苗表示计划到2031财年将海上保安厅初始预算从约3000亿日元增至约5000亿日元。当晚部分民众自发聚集在首相官邸前集会，反对修宪扩军。</p>
+  <p class="meta">中国新闻网<i>·</i>13:20<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754673.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>特朗普称将签署法案限制中国获取美国先进计算芯片</h3>
+  <p class="sum">美国总统特朗普表示将签署一项限制中国获取美国先进计算芯片的法案，同时将行使法案赋予的总统裁量权，决定哪些芯片可以出售。该法案与中方此前表态将坚决反制的《2026年出口管制现代化法案》相关。</p>
+  <p class="meta">NPR<i>·</i>18:56<a href="https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>特朗普拒绝排除对古巴动武 中方敦促停止武力威胁</h3>
+  <p class="sum">美古紧张关系升级，美国总统特朗普被问及推翻古巴政府是否为美方目标时称“拭目以待”，并表示将在未来几周内决定是否对古巴采取军事行动。中国外交部25日敦促美方停止一切武力威胁，表示将坚定支持古巴维护国家主权。</p>
+  <p class="meta">France 24<i>·</i>17:37<a href="https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>特朗普平安夜谈伊朗和委内瑞拉 称正取得巨大胜利</h3>
+  <p class="sum">据美联社25日报道，美国总统特朗普在平安夜与美军官兵通话时谈到委内瑞拉和伊朗，称美国正在伊朗“取得一场巨大的胜利”。相关表态引发外界对美国对伊、对委政策走向的关注。</p>
+  <p class="meta">中国新闻网<i>·</i>16:10<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754813.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>秘鲁泥石流冲击公路遇难人数升至64人</h3>
+  <p class="sum">据秘鲁RPP电台24日报道，秘鲁南部普诺省圣加班区21日晚发生的泥石流冲击公路事故遇难人数已升至64人，另有61人受伤。救援工作仍在进行。</p>
+  <p class="meta">中国新闻网<i>·</i>11:03<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754620.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>刚果（金）金沙萨洪灾致至少115人死亡</h3>
+  <p class="sum">刚果（金）首都金沙萨连日暴雨引发洪水和山体滑坡，当局称至少115人死亡，至少5600户家庭受影响，12人失踪。强降雨自周一开始持续至周四，城市排水系统不堪重负。</p>
+  <p class="meta">France 24<i>·</i>18:38<a href="https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>韩国海关申报网站遭黑客攻击 约86万人信息或泄露</h3>
+  <p class="sum">韩国关税厅25日表示，旅客携带物品海关申报网站遭疑似由人工智能驱动的网络攻击，约86万名用户的个人信息可能泄露，包括姓名、出生日期、护照号码前三位及海关申报详情。该机构已采取紧急安全措施阻断异常访问，仍在调查泄露规模和入侵方式。</p>
+  <p class="meta">中国新闻网<i>·</i>17:32<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754883.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>韩国西南部海域两船相撞致重油泄漏</h3>
+  <p class="sum">当地时间25日凌晨4时20分许，韩国西南部海域发生两船相撞事故，造成重油泄漏入海，事故未造成人员伤亡。韩国总统李在明已指示有关部门全力防止海洋污染扩散。</p>
+  <p class="meta">中国新闻网<i>·</i>17:38<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>荷兰法院叫停Meta智能眼镜销售 担忧隐蔽拍摄侵犯隐私</h3>
+  <p class="sum">荷兰一家法院24日裁定，美国元宇宙平台公司（Meta）必须立即停止在荷兰销售智能眼镜。法院认定，这类设备能够进行大范围隐蔽拍摄，对个人隐私构成不可接受的威胁。</p>
+  <p class="meta">中国新闻网<i>·</i>19:48<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754949.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>中缅泰联合打击电诈 在缅甸妙瓦底抓获478人</h3>
+  <p class="sum">据中国公安部25日消息，在国际打击电信网络诈骗联盟框架下，中国和缅甸、泰国警方密切开展执法合作，持续打击清剿缅甸妙瓦底地区电诈园区，成功抓获478名涉诈犯罪嫌疑人，并解救多名失联人员。</p>
+  <p class="meta">中国新闻网<i>·</i>22:16<a href="https://www.chinanews.com.cn/sh/2026/12-25/10755069.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>日本新政党“自由党”正式成立</h3>
+  <p class="sum">据日本共同社报道，当地时间25日，日本新政党“自由党”正式成立，参议员羽田次郎担任党首，前众议员小泽一郎担任干事长。该党成立正值日本政坛围绕修宪扩军议题争论升温之际。</p>
+  <p class="meta">中国新闻网<i>·</i>17:31<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754882.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>利比亚的黎波里国际机场时隔12年重新开放</h3>
+  <p class="sum">据利比亚媒体24日报道，关闭12年的利比亚的黎波里国际机场当天重新开放。该机场的恢复运营被视为利比亚局势趋稳和航空交通恢复的重要标志。</p>
+  <p class="meta">中国新闻网<i>·</i>12:58<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754687.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>美加宇航员太空行走更换空间站故障泵模块未完成</h3>
+  <p class="sum">美国航空航天局24日表示，国际空间站两名宇航员当天进行约6小时20分钟的太空行走，以更换空间站一个故障泵模块，但因拆卸过程中设备卡滞，模块更换工作未能完成。</p>
+  <p class="meta">中国新闻网<i>·</i>11:25<a href="https://www.chinanews.com.cn/gj/2026/12-25/10754653.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>柬埔寨多家银行系统遭入侵 国家银行实施临时转账限额</h3>
+  <p class="sum">柬埔寨多家银行系统遭入侵后，柬埔寨国家银行实施临时转账限额。ABA银行25日起将手机银行跨行转账单笔金额上限设为500美元，本行账户间转账不受此限。相关安全事件引发对当地金融系统网络安全的关注。</p>
+  <p class="meta">中国新闻网<i>·</i>21:24<a href="https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：政治外交 9 · 科技 5 · 社会民生 5 · 军事安全 5 · 经济金融 4</p>
+<div class="foot"><a href="2026-12-25.html">前一天 2026-12-25</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
