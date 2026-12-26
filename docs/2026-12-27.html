@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2026-12-27 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2026-12-27 · 共 30 条 · 12-27 00:24 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>20</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>住建部：2027年落实土地供应与库存挂钩机制</h3>
+  <p class="sum">住房城乡建设部26日表示，2027年将落实土地供应与房地产库存挂钩机制，以“一项目一策”推动库存处置，支持城市出让“好地块”、企业建设“好房子”。同时完善住房需求支持政策，支持城市因城施策，畅通新房和二手房交易链条，并规范发展住房租赁市场，培育市场化、专业化住房租赁企业。</p>
+  <p class="meta">中国新闻网<i>·</i>21:10<a href="https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>中纪委印发通知部署元旦春节期间正风肃纪</h3>
+  <p class="sum">中共中央纪委12月25日印发《关于做好2027年元旦春节期间正风肃纪工作的通知》，对节日期间纠治“四风”、严明纪律作风作出部署。通知要求各级纪检监察机关紧盯节日期间易发多发问题，强化监督检查，营造风清气正的节日氛围。</p>
+  <p class="meta">中国新闻网<i>·</i>17:20<a href="https://www.chinanews.com.cn/gn/2026/12-26/10755298.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>中国成功发射遥感五十六号04-09星</h3>
+  <p class="sum">据中国航天科技集团消息，北京时间12月26日19时40分，中国在酒泉卫星发射中心使用长征四号乙运载火箭，将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。</p>
+  <p class="meta">中国新闻网<i>·</i>21:29<a href="https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>航行警告：渤海部分海域开展军事活动禁止驶入</h3>
+  <p class="sum">12月26日发布航行警告，渤海部分海域将开展军事活动，期间禁止船舶驶入。相关海域的航行安全由海事部门发布通告予以提示。</p>
+  <p class="meta">界面新闻<i>·</i>21:35<a href="https://www.jiemian.com/article/15491867.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>四川泸县发生4.5级地震 中国地震局启动四级响应</h3>
+  <p class="sum">12月26日16时58分，四川省泸州市泸县发生4.5级地震，震源深度10公里。地震发生后，中国地震局迅速启动四级应急响应，四川省地震局已派出工作组赶赴震区。据泸州市应急管理局消息，此次地震暂无人员伤亡。</p>
+  <p class="meta">中国新闻网<i>·</i>19:22<a href="https://www.chinanews.com.cn/sh/2026/12-26/10755338.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>安徽铜陵“12·25”事故系检修时转炉喷爆致人死亡</h3>
+  <p class="sum">记者12月26日从铜陵市消防救援局等部门了解到，铜陵市“12·25”事故系检修时转炉喷爆致人员死亡。事故具体原因和伤亡情况仍在进一步调查核实中。</p>
+  <p class="meta">界面新闻<i>·</i>22:56<a href="https://www.jiemian.com/article/15491930.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>寒潮继续东移南下 中央气象台发布蓝色预警</h3>
+  <p class="sum">中央气象台26日晨继续发布寒潮蓝色预警，预计至27日8时，我国东部部分地区气温将下降6至8℃，福建东部、广东东北部等地部分地区降温8至10℃，局地可达12℃以上。27日早晨最低气温0℃线将南压至云南东部、贵州南部至华南北部一带，中东部地区及东部、南部海域风力较大，中央气象台同时发布大风蓝色预警。各地正停航巡查、护航设施农业，全力保安全保民生。</p>
+  <p class="meta">中国新闻网<i>·</i>21:01<a href="https://www.chinanews.com.cn/sh/2026/12-26/10755397.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>“个人所得税”APP更名为“个人税费”</h3>
+  <p class="sum">12月26日，苹果应用商店中“个人所得税”APP更新至2.3.8版本，并同步更名为“个人税费”。该APP由国家税务总局主办，支持个人所得税综合所得年度汇算、专项附加扣除信息填报、收入纳税明细查询、异议申诉等涉税业务办理，并提供在线咨询等功能。</p>
+  <p class="meta">界面新闻<i>·</i>22:47<a href="https://www.jiemian.com/article/15491909.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>福建首座27万立方米超大容积LNG储罐顶升完成</h3>
+  <p class="sum">记者从中核集团获悉，12月26日，国内单罐容量最大的液化天然气储罐之一、福建省首座27万立方米超大容积LNG储罐——福建LNG接收站7号储罐气压顶升作业圆满完成。</p>
+  <p class="meta">界面新闻<i>·</i>21:22<a href="https://www.jiemian.com/article/15491849.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>优必选工业人形机器人累计下线突破5000台</h3>
+  <p class="sum">12月26日消息，优必选工业人形机器人累计下线突破5000台，显示中国人形机器人产业化落地加速推进。此前有报道称，2026年中国人形机器人出货量占全球九成以上。</p>
+  <p class="meta">界面新闻<i>·</i>21:24<a href="https://www.jiemian.com/article/15491854.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>20 条</span></h2>
+  <article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>俄乌圣诞停火结束 俄恢复对乌空袭</h3>
+  <p class="sum">俄乌48小时圣诞停火到期后，俄罗斯恢复对乌克兰的空袭。乌克兰方面称，基辅夜间遭袭至少1人死亡、13人受伤，基辅超过3000栋住宅楼失去供暖。俄国防部称停火期间乌方仍有零星炮击和无人机袭击。</p>
+  <p class="meta">France 24<i>·</i>22:18<a href="https://www.france24.com/en/russia-restarts-strikes-across-ukraine" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>日本2027财年防卫预算再创新高 民众抗议扩军</h3>
+  <p class="sum">日本政府25日在内阁会议上通过2027财年预算案，其中防卫费接近13.4万亿日元，连续第15年创下新高，约为2026财年的1.5倍。此举引发日本社会广泛批评和担忧，民众集会抗议扩军备武，舆论担忧影响经济民生。</p>
+  <p class="meta">中国新闻网<i>·</i>17:33<a href="https://www.chinanews.com.cn/gj/2026/12-26/10755301.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>普京签署总统令 2027年征召28.6万人入伍</h3>
+  <p class="sum">俄罗斯总统普京25日签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役。俄法律信息网站当天已公布相应文件。</p>
+  <p class="meta">中国新闻网<i>·</i>06:05<a href="https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>也门两港口遭沙特空袭 胡塞武装媒体称</h3>
+  <p class="sum">据胡塞武装控制的马西拉电视台报道，当地时间26日凌晨，也门西部荷台达省拉斯伊萨港和萨利夫港遭沙特阿拉伯空袭。此前一天，一艘试图在拉斯伊萨港卸载燃料的船只遇袭致2人死亡。</p>
+  <p class="meta">中国新闻网<i>·</i>13:22<a href="https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>胡塞武装袭击利雅得致2死24伤</h3>
+  <p class="sum">沙特民防部门发言人称，胡塞武装对利雅得的袭击造成2人死亡、24人受伤，伤者包括也门、叙利亚、埃及、孟加拉国、菲律宾、印度和埃塞俄比亚等国公民。</p>
+  <p class="meta">塔斯社<i>·</i>00:02<a href="https://tass.com/world/2241521" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>伊朗革命卫队称霍尔木兹海峡两艘油轮触雷</h3>
+  <p class="sum">伊朗伊斯兰革命卫队海军称，两艘受美军战机护航的油轮在霍尔木兹海峡触雷。革命卫队海军警告船东和航运公司，整个霍尔木兹海峡处于伊朗军方控制之下。</p>
+  <p class="meta">塔斯社<i>·</i>21:44<a href="https://tass.com/world/2241505" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美国大使馆受威胁 伊拉克加强巴格达安保</h3>
+  <p class="sum">伊拉克内政部26日发表声明说，内政部长已指示安全单位在首都巴格达全境部署，加强安保措施。当天早些时候，伊拉克什叶派武装组织“真主旅”警告巴格达居民远离美国驻伊拉克大使馆，该组织多名成员在搜捕行动中被捕。</p>
+  <p class="meta">界面新闻<i>·</i>22:50<a href="https://www.jiemian.com/article/15491921.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>伊拉克与伊朗外长通话 强调避免局势升级</h3>
+  <p class="sum">当地时间12月26日，据伊拉克外交部声明，伊拉克外长侯赛因与伊朗外长阿拉格齐通电话。阿拉格齐对巴格达当前局势及事态发展表示关切，强调伊朗致力于避免局势升级，随时准备向伊拉克方面提供帮助。</p>
+  <p class="meta">界面新闻<i>·</i>22:51<a href="https://www.jiemian.com/article/15491922.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美拟签芯片出口管制法案 商务部坚决反对</h3>
+  <p class="sum">12月25日，商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问时重申，美国国会推动的相关立法严重干涉他国主权，破坏国际经贸秩序，冲击全球产供链稳定，阻碍科技普惠发展与良性竞争，中方坚决反对。发言人表示，美相关立法如若实施，必将引发国际产供链巨大震荡和混乱，美方应承担全部责任。</p>
+  <p class="meta">中国新闻网<i>·</i>17:01<a href="https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美舰现身古巴近海 美古紧张关系升温</h3>
+  <p class="sum">美国海军舰艇“赫尔谢尔·伍迪·威廉姆斯”号在圣诞节假期被邮轮乘客发现现身古巴近海，距古巴海岸约12公里。此前美国总统特朗普表示将在未来几天内作出决定，美古紧张关系持续升温，外界猜测可能出现军事干预。</p>
+  <p class="meta">France 24<i>·</i>19:11<a href="https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>芬兰称俄军机一周内第二次侵犯其领空</h3>
+  <p class="sum">芬兰指控俄罗斯一周内第二次侵犯其领空。芬兰国防部称，在芬兰湾靠近南部城市波尔沃一带发现一架俄罗斯军机。此前数小时，芬兰总统斯图布称有物体被击落。</p>
+  <p class="meta">France 24<i>·</i>17:31<a href="https://www.france24.com/en/suspected-russian-plane-near-porvoo" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>孟加拉国前总理哈西娜将回国 面临死刑判决</h3>
+  <p class="sum">孟加拉国前总理哈西娜计划于周一返回该国，其支持者已上街，部分示威者投掷燃烧瓶。哈西娜过去两年流亡印度，因相关指控在孟加拉国面临死刑判决。</p>
+  <p class="meta">France 24<i>·</i>17:36<a href="https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>塞尔维亚举行总统选举 武契奇政党抵制投票</h3>
+  <p class="sum">塞尔维亚约640万选民周日前往投票站参加总统选举，此前数周该国一家军工厂发生致命爆炸。改革派“学生名单”候选人、化学教授拉多米尔·赛契奇领跑选情，主张推进塞尔维亚融入欧洲。武契奇领导的塞尔维亚进步党抵制此次投票。</p>
+  <p class="meta">France 24<i>·</i>17:34<a href="https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>韩国总统李在明呼吁反对党停止阻挠民生法案</h3>
+  <p class="sum">韩国总统李在明26日呼吁主要反对党放弃阻挠关键民生法案的冗长辩论，推动相关立法进程。</p>
+  <p class="meta">韩联社<i>·</i>15:35<a href="https://en.yna.co.kr/view/AEN20261226001352315" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>韩国总统李在明力推全民AI 称命脉不能交他国</h3>
+  <p class="sum">韩国总统李在明26日在社交平台发文，就政府全民AI服务ModuAI表态，称AI已是日常生活的必需生存工具，国家命脉不能完全依赖他国民营企业。他表示，外国AI虽暂时免费，但随时可能被封锁、转为付费或大幅涨价，主权AI是必需的。</p>
+  <p class="meta">IT之家<i>·</i>22:00<a href="https://www.ithome.com/1/047/982.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>刚果（金）埃博拉疫情死亡人数超7000</h3>
+  <p class="sum">据刚果（金）政府数据，该国埃博拉疫情已造成超过7000人死亡。这是该国第17次疫情，也是迄今最严重的一次，于5月15日宣布，由一种尚无获批疫苗或治疗方法的埃博拉病毒引起。</p>
+  <p class="meta">Sky News<i>·</i>18:42<a href="https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>秘鲁泥石流死亡人数升至73人</h3>
+  <p class="sum">与厄尔尼诺现象相关的秘鲁东南部泥石流灾害死亡人数已升至73人，仍有数十人失踪。灾害发生于周一夜间，在利马东南约1400公里处的高速公路沿线冲毁、掀翻并掩埋多辆车辆。</p>
+  <p class="meta">France 24<i>·</i>17:37<a href="https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>厄瓜多尔强降雨致至少17人死亡</h3>
+  <p class="sum">厄瓜多尔官员称，与厄尔尼诺现象相关的暴雨引发山体滑坡，造成至少17人死亡。邻国秘鲁的泥石流已致70多人死亡，巴拉圭河在首都达到历史最高水位。</p>
+  <p class="meta">France 24<i>·</i>22:17<a href="https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>日本多地大雪致117个航班取消 400多趟列车停运</h3>
+  <p class="sum">据日本媒体12月26日报道，日本北部和西部地区当天遭遇大雪天气，已导致117个航班取消、400多趟列车停运，位于北海道的新千岁机场暂时停止航班进港。</p>
+  <p class="meta">界面新闻<i>·</i>21:18<a href="https://www.jiemian.com/article/15491831.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>博科圣地袭击致数十名乍得士兵死亡</h3>
+  <p class="sum">博科圣地武装发动袭击，造成数十名乍得士兵死亡。乍得是面临尼日利亚境内武装组织跨境袭击威胁的国家之一。</p>
+  <p class="meta">NPR<i>·</i>19:32<a href="https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：军事安全 11 · 社会民生 7 · 政治外交 5 · 科技 4 · 经济金融 3</p>
+<div class="foot"><a href="2026-12-26.html">前一天 2026-12-26</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
