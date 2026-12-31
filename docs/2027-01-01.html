@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2027-01-01 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2027-01-01 · 共 30 条 · 01-01 00:39 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>20</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>习近平发表二〇二七年新年贺词</h3>
+  <p class="sum">新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词。贺词指出，我国经济在风浪中顶压前行，国内生产总值预计约148万亿元；运载火箭海陆双双回收成功，平陆运河通江达海；人工智能迅猛发展，国产智算集群拔地而起，大模型迭代精进。</p>
+  <p class="meta">中国新闻网<i>·</i>19:23<a href="https://www.chinanews.com.cn/gn/2026/12-31/10758129.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>全国人大常委会通过金融法，明年4月1日起施行</h3>
+  <p class="sum">十四届全国人大常委会第二十六次会议12月31日表决通过金融法，自2027年4月1日起施行。该法旨在推动金融高质量发展，为金融领域基础性制度提供法律依据。</p>
+  <p class="meta">中国新闻网<i>·</i>19:45<a href="https://www.chinanews.com.cn/gn/2026/12-31/10758124.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>全国人大常委会修改中国人民银行法，充实央行金融稳定职能</h3>
+  <p class="sum">十四届全国人大常委会第二十六次会议12月31日表决通过关于修改中国人民银行法的决定。修改健全了货币政策和宏观审慎政策双支柱调控框架，充实中央银行维护金融稳定职能。</p>
+  <p class="meta">中国新闻网<i>·</i>20:59<a href="https://www.chinanews.com.cn/gn/2026/12-31/10758199.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>新修订银行业监督管理法通过，强化风险处置规定</h3>
+  <p class="sum">十四届全国人大常委会第二十六次会议12月31日表决通过新修订的银行业监督管理法。新法重点强化风险处置相关规定，完善银行业监管制度。</p>
+  <p class="meta">中国新闻网<i>·</i>20:19<a href="https://www.chinanews.com.cn/cj/2026/12-31/10758179.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>国家消防救援人员法通过，2027年1月1日起施行</h3>
+  <p class="sum">十四届全国人大常委会第二十六次会议12月31日表决通过国家消防救援人员法，自2027年1月1日起施行。该法规定国家实行与国家消防救援人员职业特点相适应的职业保障制度，保障其享有与其职责使命和贡献相称的荣誉和权益。</p>
+  <p class="meta">中国新闻网<i>·</i>21:37<a href="https://www.chinanews.com.cn/gn/2026/12-31/10758234.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>国务院决定修改和废止部分行政法规</h3>
+  <p class="sum">国务院发布关于修改和废止部分行政法规的决定，对现行行政法规进行清理，以适应经济社会发展需要。</p>
+  <p class="meta">中国政府网<i>·</i>01:01<a href="https://www.gov.cn/zhengce/content/202612/content_7090197.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>国务院办公厅部署开展第三次全国污染源普查</h3>
+  <p class="sum">国务院办公厅印发关于开展第三次全国污染源普查的通知，部署在全国范围内开展污染源普查工作，为生态环境治理提供基础数据支撑。</p>
+  <p class="meta">中国政府网<i>·</i>01:00<a href="https://www.gov.cn/zhengce/content/202612/content_7090195.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>李强主持召开国务院常务会议</h3>
+  <p class="sum">国务院总理李强主持召开国务院常务会议，研究部署有关工作。</p>
+  <p class="meta">中国新闻网<i>·</i>19:59<a href="https://www.chinanews.com.cn/gn/2026/12-31/10758163.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>百万元CAR-T抗癌药首张医保处方在瑞金医院开出</h3>
+  <p class="sum">新版国家医保目录正式执行后，全国首张CAR-T抗癌药瑞基奥仑赛注射液医保处方由上海交通大学医学院附属瑞金医院开出。此前该药单剂价格约百万元，纳入医保后将大幅降低患者负担。</p>
+  <p class="meta">界面新闻<i>·</i>00:12<a href="https://www.jiemian.com/article/15512723.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>国产商用飞机C909和C919累计载客超5000万人次</h3>
+  <p class="sum">2026年国产商用飞机迎来多个里程碑：大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线；支线客机C909迎来商业运营十周年。C909和C919累计载客已超5000万人次。</p>
+  <p class="meta">中国新闻网<i>·</i>23:21<a href="https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>20 条</span></h2>
+  <article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>俄乌进入两天新年停火，将交换更多战俘</h3>
+  <p class="sum">在美国斡旋下，俄乌自莫斯科时间午夜起进入48小时新年停火，这是继上周圣诞停火后的第二次节日休战。第三次停火定于1月6日至8日东正教圣诞节期间。停火前双方互相指责发动致命袭击，造成20多人死亡。</p>
+  <p class="meta">NPR<i>·</i>17:56<a href="https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>俄乌在美国斡旋下各交换350名战俘</h3>
+  <p class="sum">俄罗斯与乌克兰12月31日在美国斡旋下各交换350名战俘。美方称这是同类交换中规模最大的一次，最终将涉及3404人。此前双方在阿布扎比会谈中达成相关协议。</p>
+  <p class="meta">France 24<i>·</i>18:25<a href="https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>特朗普称已就对古巴军事打击致函国会</h3>
+  <p class="sum">美国总统特朗普已就对古巴发动军事打击致函国会，称这些打击“有限、审慎且经过策划”。此前美军对哈瓦那军事目标实施空袭，古巴总统迪亚斯-卡内尔誓言绝不向美国“下跪”。</p>
+  <p class="meta">中国新闻网<i>·</i>11:26<a href="https://www.chinanews.com.cn/gj/2026/12-31/10757807.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美情报评估与特朗普对古巴动武理由相矛盾</h3>
+  <p class="sum">美国情报评估似乎与特朗普总统为打击古巴所给出的理由相矛盾。特朗普称下令行动是为摧毁一个秘密项目，但情报界评估并不支持这一说法。袭击在美国国内引发抗议和争议。</p>
+  <p class="meta">France 24<i>·</i>22:52<a href="https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>报道称特朗普考虑对伊朗发动新打击，油价跳涨6%</h3>
+  <p class="sum">《纽约时报》报道称特朗普总统正考虑对伊朗发动重大新打击，布伦特和WTI原油期货应声上涨，油价单日跳涨6%，并有望创下五年来最大年度涨幅。</p>
+  <p class="meta">CNBC<i>·</i>23:12<a href="https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>沙特拦截胡塞武装弹道导弹，也门政府军发动48次空袭</h3>
+  <p class="sum">也门胡塞武装称继续对沙特发动打击并威胁红海沿岸港口。沙特主导的多国联军通报拦截并摧毁一枚射向利雅得的弹道导弹。也门政府军当天对胡塞武装发动48次空袭。</p>
+  <p class="meta">中国新闻网<i>·</i>16:37<a href="https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>联合国驻黎巴嫩维和任务结束，近50年后撤军</h3>
+  <p class="sum">联合国驻黎巴嫩临时部队（UNIFIL）授权于12月31日到期，这支约7500人、由72国派员的维和力量将在近50年后撤出。联合国秘书长古特雷斯称赞其“挽救了无数生命”。</p>
+  <p class="meta">France 24<i>·</i>22:50<a href="https://www.france24.com/en/video/20261231-un-mandate-in-lebanon-ends-peacekeeing-forces-to-withdraw-after-nearly-50-years" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>美国正式退出联合国教科文组织</h3>
+  <p class="sum">2026年最后一天，美国正式退出联合国教科文组织。这是特朗普“美国优先”政策的体现，背后动机包括经济利益、迎合国内民粹主义以及重构美国霸权路径。</p>
+  <p class="meta">界面新闻<i>·</i>23:25<a href="https://www.jiemian.com/article/15512674.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>美国民主党拟推动决议阻止政府对古巴动武</h3>
+  <p class="sum">美国国会众参两院民主党人表示将推动一份联合决议案，阻止特朗普政府继续对古巴动用武力。此前美军对古巴实施空袭，引发国内反对声浪。</p>
+  <p class="meta">中国新闻网<i>·</i>12:34<a href="https://www.chinanews.com.cn/gj/2026/12-31/10757829.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>五角大楼报告称中国演练阻止美军介入台海冲突</h3>
+  <p class="sum">美国五角大楼报告称，中国演练了阻止美军介入台海冲突的方式，并扩大了打击、封锁或夺取台湾的选项。</p>
+  <p class="meta">CNBC<i>·</i>22:38<a href="https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美国国会通过2026年出口管制现代化法案</h3>
+  <p class="sum">美国国会审议通过《2026年出口管制现代化法案》，整合了硬件技术控制多边协同、人工智能监管、芯片安全等多项法案内容，进一步收紧技术出口管制。</p>
+  <p class="meta">中国新闻网<i>·</i>14:35<a href="https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美联储年内两次加息，金价年末大幅下跌</h3>
+  <p class="sum">据彭博社报道，受中东冲突引发能源价格飙升影响，由凯文·沃什领导的美联储年内两次加息，并暗示2027年将继续加息。金价在2026年末大幅下跌。</p>
+  <p class="meta">塔斯社<i>·</i>22:58<a href="https://tass.com/economy/2243957" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美国10年期国债收益率升至5.175%</h3>
+  <p class="sum">美国10年期国债收益率升至5.175%，反映市场对美联储继续加息和通胀压力的预期。</p>
+  <p class="meta">界面新闻<i>·</i>22:34<a href="https://www.jiemian.com/article/15512637.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>印尼东爪哇附近海域发生6.8级地震</h3>
+  <p class="sum">印度尼西亚东爪哇省附近海域12月31日上午发生6.8级地震，震感波及东爪哇、中爪哇、日惹及巴厘岛等地。地震造成多处建筑受损，15趟列车临时停运，暂无人员伤亡报告。</p>
+  <p class="meta">中国新闻网<i>·</i>15:19<a href="https://www.chinanews.com.cn/gj/2026/12-31/10757881.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>土耳其旅游大巴坠崖致23死25伤</h3>
+  <p class="sum">12月31日凌晨，一辆从土耳其迪亚巴克尔驶往格鲁吉亚第比利斯的旅游大巴在埃尔祖鲁姆至阿尔特温公路上坠入约50米深的山崖，造成23人死亡、25人受伤。伤者已送医治疗。</p>
+  <p class="meta">中国新闻网<i>·</i>13:01<a href="https://www.chinanews.com.cn/gj/2026/12-31/10757833.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>风暴“埃里克”将袭法国，元旦铁路交通大面积受阻</h3>
+  <p class="sum">强冬季风暴“埃里克”将于元旦凌晨起袭击法国，带来强风暴雨，布列塔尼和诺曼底铁路停运，巴黎大区和北部上法兰西地区交通受阻。政府呼吁民众避免非必要出行。</p>
+  <p class="meta">France 24<i>·</i>22:59<a href="https://www.france24.com/en/france/20261231-storm-eric-to-disrupt-new-year-day-rail-travel-across-swathes-of-france" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>日本宫崎县拟设外国人“监视员”引发批评</h3>
+  <p class="sum">日本宫崎县候任知事东国原英夫表示，有意掌握县内外国人实际生活状况及刑事犯罪案件数量，讨论设置“生活监视员”和“指导员”。该提议引发日本网民强烈批评，称其“赤裸裸的歧视”。</p>
+  <p class="meta">中国新闻网<i>·</i>12:48<a href="https://www.chinanews.com.cn/gj/2026/12-31/10757832.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>美国重申朝鲜无核化目标</h3>
+  <p class="sum">在美国总统特朗普与朝鲜领导人金正恩互释善意之际，美国重申致力于实现朝鲜无核化的目标。</p>
+  <p class="meta">韩联社<i>·</i>22:53<a href="https://en.yna.co.kr/view/AEN20261231008200315" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>普京承认俄巡航导弹进入芬兰领空</h3>
+  <p class="sum">俄罗斯总统普京本周首次承认一枚俄罗斯巡航导弹进入北约成员国芬兰领空。他向芬兰总统斯图布称导弹偏离系“技术故障”所致。</p>
+  <p class="meta">France 24<i>·</i>00:26<a href="https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>美国五部门点名4类高危加密算法，2027年底后禁用</h3>
+  <p class="sum">美国国家安全局联合国家情报总监办公室、国家网络总监办公室、网络安全和基础设施安全局及国家标准与技术研究院发布联合声明，正式点名需加速迁移至后量子密码的4类脆弱加密算法，包括DSA、已弃用的Diffie-Hellman群等，2027年底后禁用。</p>
+  <p class="meta">IT之家<i>·</i>20:19<a href="https://www.ithome.com/1/050/635.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：政治外交 9 · 军事安全 9 · 经济金融 6 · 社会民生 4 · 科技 2</p>
+<div class="foot"><a href="2026-12-31.html">前一天 2026-12-31</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
