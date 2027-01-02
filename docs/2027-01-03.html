@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="每日要闻：国内与国外重要新闻，每天 08:00 更新。">
+<meta name="theme-color" content="#4d6bfe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14161a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="今日要闻">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>2027-01-03 今日要闻</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f5f7; --card: #fff; --ink: #14161a; --muted: #5a6170; --faint: #8b91a0;
+    --line: #e4e7ed; --accent: #4d6bfe; --shadow: 0 1px 2px rgba(16,24,40,.05);
+    --safe-top: env(safe-area-inset-top, 0px); --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #101216; --card: #171a20; --ink: #e9edf5; --muted: #a3abb9; --faint: #79818f;
+            --line: #262b34; --accent: #8b9dff; --shadow: none; }
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body { font: 16px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+         padding-bottom: calc(28px + var(--safe-bottom)); }
+  a { color: inherit; }
+  .top { position: sticky; top: 0; z-index: 10; padding: calc(10px + var(--safe-top)) 16px 10px;
+         background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(180%) blur(14px);
+         border-bottom: 1px solid var(--line); }
+  .top h1 { margin: 0; font-size: 20px; letter-spacing: .01em; }
+  .top .sub { margin: 2px 0 0; color: var(--faint); font-size: 12.5px; }
+  .pills { display: flex; gap: 8px; margin-top: 10px; }
+  .pills a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+             min-height: 40px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line);
+             background: var(--card); color: var(--muted); text-decoration: none; font-size: 14px; }
+  .pills a b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .wrap { padding: 14px 16px 0; max-width: 720px; margin: 0 auto; }
+  section { margin: 6px 0 26px; scroll-margin-top: 128px; }
+  h2 { display: flex; align-items: baseline; gap: 8px; margin: 0 0 10px; font-size: 16px; }
+  h2 span { color: var(--faint); font-size: 12px; font-weight: 400; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+            padding: 13px 14px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .chip { display: inline-block; margin-bottom: 7px; padding: 2px 9px; border-radius: 999px;
+          font-size: 11.5px; font-weight: 600; }
+  h3 { margin: 0; font-size: 16.5px; line-height: 1.45; }
+  h3 a { text-decoration: none; }
+  h3 a:active { color: var(--accent); }
+  p.sum { margin: 7px 0 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin: 9px 0 0; color: var(--faint); font-size: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .meta i { font-style: normal; opacity: .5; }
+.meta a { color: var(--accent); text-decoration: none; }
+  .empty { margin: 24px 0; padding: 36px 18px; text-align: center; color: var(--muted);
+           background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+  .empty strong { display: block; margin-bottom: 6px; color: var(--ink); font-size: 16px; }
+  .cover { margin: 14px 0 0; color: var(--faint); font-size: 12px; line-height: 1.7; }
+  .foot { margin: 10px 0 0; padding: 16px 2px 0; border-top: 1px solid var(--line);
+          color: var(--faint); font-size: 12px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .foot .right { margin-left: auto; }
+  .list { list-style: none; margin: 0; padding: 0; }
+  .list li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-bottom: 10px; }
+  .list a { display: flex; align-items: center; gap: 10px; padding: 14px 16px; min-height: 52px;
+            text-decoration: none; }
+  .list a span { color: var(--faint); font-size: 13px; margin-left: auto; }
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>今日要闻</h1>
+  <p class="sub">2027-01-03 · 共 23 条 · 01-03 03:49 生成 · 模型整理</p>
+  <nav class="pills"><a href="#domestic"><span>国内</span> <b>10</b></a><a href="#world"><span>国外</span> <b>13</b></a></nav>
+</div>
+<div class="wrap">
+<section id="domestic">
+  <h2>国内<span>10 条</span></h2>
+  <article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>习近平发表二〇二七年新年贺词</h3>
+  <p class="sum">新年前夕，国家主席习近平通过中央广播电视总台和互联网发表二〇二七年新年贺词，回顾“十五五”开局之年的奋斗历程与成就，寄语全国人民奋进新征程，并强调中国愿同各国携手同行、推动构建人类命运共同体。</p>
+  <p class="meta">中国新闻网<i>·</i>21:18<a href="https://www.chinanews.com.cn/gn/2027/01-02/10759076.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>习近平同乌兹别克斯坦总统互致贺电</h3>
+  <p class="sum">1月2日，国家主席习近平同乌兹别克斯坦总统米尔济约耶夫互致贺电，庆祝两国建交35周年。双方回顾双边关系发展成果，表示将继续深化各领域合作。</p>
+  <p class="meta">中国新闻网<i>·</i>14:46<a href="https://www.chinanews.com.cn/gn/2027/01-02/10758943.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>外交部提醒中国公民暂勿前往伊朗</h3>
+  <p class="sum">鉴于伊朗当地时间1月2日遭受军事打击、安全形势严峻，外交部领事司提醒中国公民暂勿前往伊朗，在当地中国公民加强安全防范并尽快转移至安全地区，遇突发情况可联系驻伊朗使馆或驻阿巴斯总领馆。</p>
+  <p class="meta">中国新闻网<i>·</i>19:42<a href="https://www.chinanews.com.cn/gn/2027/01-02/10759054.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>外交部发言人就美以再次打击伊朗答记者问</h3>
+  <p class="sum">1月2日，中国外交部发言人就美国和以色列再次对伊朗发动军事打击答记者问，表明中方立场，呼吁有关各方保持克制，通过对话协商解决分歧，避免地区局势进一步升级。</p>
+  <p class="meta">中国新闻网<i>·</i>18:06<a href="https://www.chinanews.com.cn/gn/2027/01-02/10759013.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>个人消费贷等4类贷款延续财政贴息政策</h3>
+  <p class="sum">工商银行、农业银行、中国银行等多家银行发布个人消费贷款贴息实施细则，自1月1日起，居民申请个人消费贷款和信用卡分期业务，符合条件的消费可享受最长1年的财政贴息，贴息比例为年化1个百分点，已签协议的客户无需重新签订。</p>
+  <p class="meta">中国新闻网<i>·</i>09:19<a href="https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>三部门联合印发网络交易小程序平台合规指引</h3>
+  <p class="sum">市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》，为小程序平台经营者规范化发展提供制度框架和行为准则，明确平台在交易、税务、信息等方面的合规要求。</p>
+  <p class="meta">中国新闻网<i>·</i>12:09<a href="https://www.chinanews.com.cn/cj/2027/01-02/10758877.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>新修订商标法施行首日收到动态标志商标申请</h3>
+  <p class="sum">新修订的《中华人民共和国商标法》1月1日正式施行，当日商标网上申请系统共收到商标注册申请2066件，其中包含新增的动态标志商标申请35件。</p>
+  <p class="meta">中国新闻网<i>·</i>20:57<a href="https://www.chinanews.com.cn/cj/2027/01-02/10759088.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>前11个月黄河流域九省区外贸增长19.3%</h3>
+  <p class="sum">海关统计显示，2026年前11个月黄河流域九省区进出口总值6.99万亿元，已超2025年全年规模，同比增长19.3%，占全国外贸总值14%，连续7个月保持两位数增长。</p>
+  <p class="meta">中国新闻网<i>·</i>21:27<a href="https://www.chinanews.com.cn/cj/2027/01-02/10759107.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>西昭高速通车 大凉山三河村通高速</h3>
+  <p class="sum">1月1日0时，西昭高速正式通车，一条东西向高速公路穿越崇山峻岭，将四川昭觉县三河村与山外世界紧密相连，改善大凉山腹地交通条件。</p>
+  <p class="meta">中国新闻网<i>·</i>19:39<a href="https://www.chinanews.com.cn/sh/2027/01-02/10759016.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>文蒙铁路高风险隧道新寨隧道贯通</h3>
+  <p class="sum">1月2日，云南文山至蒙自铁路新寨隧道顺利贯通，该隧道为项目安全风险最高的控制性工程，由中铁大桥局承建，标志着项目建设取得关键性突破。</p>
+  <p class="meta">中国新闻网<i>·</i>20:16<a href="https://www.chinanews.com.cn/cj/2027/01-02/10759068.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<section id="world">
+  <h2>国外<span>13 条</span></h2>
+  <article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美以空袭伊朗已致161人死亡 最高领袖下落不明</h3>
+  <p class="sum">美国和以色列1月2日对伊朗多地发动新一轮大规模空袭，伊朗媒体称已造成至少161人死亡、765人受伤。伊朗最高领袖穆杰塔巴·哈梅内伊生死说法不一，特朗普称其已身亡，伊朗方面予以否认。</p>
+  <p class="meta">界面新闻<i>·</i>23:34<a href="https://www.jiemian.com/article/15515650.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美军称已打击伊朗1000多个目标</h3>
+  <p class="sum">美军参谋长联席会议主席凯恩2日称，美军在此次针对伊朗的军事行动中使用近1000枚弹药打击伊朗1000多个目标，行动“第一枪”是发动太空和网络攻击，干扰伊朗通信、港口作业和国防工业设施。</p>
+  <p class="meta">中国新闻网<i>·</i>23:31<a href="https://www.chinanews.com.cn/gj/2027/01-02/10759124.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>特朗普宣称美军将继续打击伊朗</h3>
+  <p class="sum">美国总统特朗普2日宣称美军将继续打击伊朗，直至实现所有军事目标，并称此次行动规模远超“史诗怒火”行动初期，已对伊朗构成严重破坏。他同时表示不会放弃战争。</p>
+  <p class="meta">中国新闻网<i>·</i>22:50<a href="https://www.chinanews.com.cn/gj/2027/01-02/10759118.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>以色列总理称打击伊朗核能力行动才刚开始</h3>
+  <p class="sum">以色列总理表示，以美旨在打击伊朗核能力，行动才刚开始。以军称出动200多架战机和无人机打击伊朗，包括轰炸核设施。以色列方面称军事行动预计至少持续一周。</p>
+  <p class="meta">界面新闻<i>·</i>21:55<a href="https://www.jiemian.com/article/15515619.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#4d6bfe;background:#4d6bfe1f">政治外交</span>
+  <h3>俄外交部强烈谴责美以对伊朗军事打击</h3>
+  <p class="sum">俄罗斯外交部2日发表声明，强烈谴责美国和以色列对伊朗实施新一轮军事打击，表示当前军事升级将导致中东地区局势急剧恶化，呼吁通过政治外交途径解决危机。</p>
+  <p class="meta">中国新闻网<i>·</i>22:21<a href="https://www.chinanews.com.cn/gj/2027/01-02/10759109.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>新年停火协议结束 俄军继续打击乌军目标</h3>
+  <p class="sum">俄罗斯国防部1月2日通报，俄防空系统过去一夜在俄境内多地及黑海水域上空拦截并摧毁91架乌克兰无人机。新年停火协议结束后，俄军继续对乌军多个目标实施打击。</p>
+  <p class="meta">中国新闻网<i>·</i>19:07<a href="https://www.chinanews.com.cn/gj/2027/01-02/10759042.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>美国对华汽车禁令生效 被批保护主义</h3>
+  <p class="sum">特朗普签署《2026年网联汽车安全法案》，自2027年起与中国相关的机动车及相关软件将被禁止进入美国市场，禁令期限长达15年且可延长。多家外媒指出，该禁令最终损害的是美国消费者。</p>
+  <p class="meta">中国新闻网<i>·</i>00:32<a href="https://www.chinanews.com.cn/gj/2027/01-03/10759136.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#c07d10;background:#c07d101f">经济金融</span>
+  <h3>伊拉克因地区局势恶化停止南部港口石油出口</h3>
+  <p class="sum">伊拉克宣布因地区局势恶化，全面停止南部港口石油出口。此前伊朗打击沙特和阿联酋石化设施，中东局势升级波及能源供应与航运。</p>
+  <p class="meta">界面新闻<i>·</i>21:32<a href="https://www.jiemian.com/article/15515594.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>伊朗打击沙特阿联酋石化设施</h3>
+  <p class="sum">伊朗对沙特阿拉伯和阿联酋的石化设施实施打击，沙特首都利雅得2日上午传出爆炸声，美国驻巴林大使馆所在区域也传出爆炸声，中东冲突外溢风险上升。</p>
+  <p class="meta">界面新闻<i>·</i>21:39<a href="https://www.jiemian.com/article/15515604.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>美驻伊拉克使馆遭7轮无人机袭击</h3>
+  <p class="sum">美国驻伊拉克大使馆遭到7轮无人机袭击。与此同时，中东局势升级波及中亚多国航空运输，部分往返中东航班被取消或延误，欧洲多家航空公司暂停部分中东航班。</p>
+  <p class="meta">界面新闻<i>·</i>21:00<a href="https://www.jiemian.com/article/15515550.html" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#d64545;background:#d645451f">军事安全</span>
+  <h3>巴基斯坦军方反恐行动击毙30名恐怖分子</h3>
+  <p class="sum">巴基斯坦军方2日表示，在该国开伯尔-普什图省开展的系列反恐行动中，共计30名恐怖分子被先后击毙。</p>
+  <p class="meta">中国新闻网<i>·</i>21:00<a href="https://www.chinanews.com.cn/gj/2027/01-02/10759064.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#7a5af8;background:#7a5af81f">科技</span>
+  <h3>OpenAI允许AI智能体自主探索科研难题</h3>
+  <p class="sum">据《纽约时报》报道，OpenAI在2026年秋季改变AI智能体科研方式，不再指定具体数学或计算机科学难题，而是让其自主探索、寻找突破机会。此前OpenAI曾宣布“解决”纳维-斯托克斯千禧年难题。</p>
+  <p class="meta">IT之家<i>·</i>23:54<a href="https://www.ithome.com/1/051/009.htm" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+<article>
+  <span class="chip" style="color:#3f8f5f;background:#3f8f5f1f">灾害与社会</span>
+  <h3>泰国元旦假期交通事故致165人死亡</h3>
+  <p class="sum">泰国道路安全指挥中心2日公布，2026年12月29日至2027年1月1日，泰国共发生762起交通事故，造成165人死亡、710人受伤。</p>
+  <p class="meta">中国新闻网<i>·</i>23:45<a href="https://www.chinanews.com.cn/gj/2027/01-02/10759127.shtml" target="_blank" rel="noopener noreferrer">原文 ↗</a></p>
+</article>
+</section>
+<p class="cover">今日覆盖：军事安全 8 · 经济金融 6 · 政治外交 5 · 社会民生 3 · 科技 1</p>
+<div class="foot"><a href="2027-01-02.html">前一天 2027-01-02</a><a href="archive.html">全部日期</a><a href="install.html">装到手机</a><span class="right">每天 08:00 云端更新</span></div>
+</div>
+</body>
+</html>
